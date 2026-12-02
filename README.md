@@ -24,7 +24,7 @@ The numbers are cumulative prompt coverage. The sequence is selected for its com
 
 The six-string coverage value is **proved optimal within the 49,490 evaluated compact inputs**. It is not proved optimal over every possible input. All 720 orders of the selected six-set were checked. Both headline results are described as **best found**, not guaranteed global optima.
 
-These are modeled opportunities to reach a Deep cut, not measured live-game acceptance rates. The server's choice among competing suggestions is not simulated. Actual literal collisions are recorded separately; for example, `mares` is a Rare literal answer on the archived Wordle prompt.
+These are modeled opportunities to reach a Deep cut, not measured live-game acceptance rates.
 
 ## Quick start
 
