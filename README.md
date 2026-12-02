@@ -22,7 +22,13 @@ marlings → salas → chippers → mares → colouros → campoons
 
 The numbers are cumulative prompt coverage. The sequence is selected for its combined coverage, so its first string need not be the best standalone string.
 
-The six-string coverage value is **proved optimal within the 49,490 evaluated compact inputs**. It is not proved optimal over every possible input. All 720 orders of the selected six-set were checked. Both headline results are described as **best found**, not guaranteed global optima.
+The six-string coverage value is **proved optimal within the 49,490 evaluated compact inputs**. A compact input is the label for a guess that:
+- Is 1–8 typed characters long.
+- Is lowercase.
+- Contains no spaces or other whitespace.
+It does not have to be a real word. For example, maras and blackcks both qualify.
+
+It is not proved optimal over every possible input. All 720 orders of the selected six-set were checked. Both headline results are described as **best found**, not guaranteed global optima.
 
 These are modeled opportunities to reach a Deep cut, not measured live-game acceptance rates.
 
