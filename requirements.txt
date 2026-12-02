@@ -1,0 +1,3 @@
+RapidFuzz==3.14.5
+highspy==1.16.0
+numpy==2.4.4

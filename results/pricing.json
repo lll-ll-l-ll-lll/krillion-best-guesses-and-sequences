@@ -1,0 +1,7990 @@
+{
+  "status": "optimal_restricted_lp",
+  "solver": "HiGHS",
+  "solver_version": "1.16.0",
+  "k": 6,
+  "prompt_count": 993,
+  "group_count": 15542,
+  "lp_objective": 370.3581557308273,
+  "prompt_weights": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.5192985400234968,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.8508558482966835,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.06792247021312647,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    0.7562930021815666,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.8986407115287773,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    0.6553952005370007,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.18555965766068283,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.28800973317671263,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.7865833193488854,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.5842842758852139,
+    1.0,
+    1.0,
+    0.9744504111428189,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    0.5788303406611848,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.3508978016445752,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    0.3473317670750173,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.9309867427420717,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    0.4095066286289679,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.6840493371371039,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    0.38429266655480676,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    0.35144319516698797,
+    1.0,
+    0.17578452760530094,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.6856435643564366,
+    1.0,
+    1.0,
+    0.0,
+    0.10362476925658393,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.3709934552777292,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0005453935224030149,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.37707669071991917,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.5696425574760883,
+    0.02974492364490189,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.8144403423393172,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.8180063769088652,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.44344688706159174,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    0.712367846954183,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.655395200537001,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0
+  ],
+  "prompt_weights_exact": [
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 2338712711343863,
+      "denominator": 4503599627370496,
+      "approximate": 0.5192985400234968
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 3831914081334951,
+      "denominator": 4503599627370496,
+      "approximate": 0.8508558482966835
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 9559237860685,
+      "denominator": 140737488355328,
+      "approximate": 0.06792247021312647
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 3406040882807817,
+      "denominator": 4503599627370496,
+      "approximate": 0.7562930021815666
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 4047117973580959,
+      "denominator": 4503599627370496,
+      "approximate": 0.8986407115287773
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 46119337201857,
+      "denominator": 70368744177664,
+      "approximate": 0.6553952005370007
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 26115200159239,
+      "denominator": 140737488355328,
+      "approximate": 0.18555965766068283
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1297080527013719,
+      "denominator": 4503599627370496,
+      "approximate": 0.28800973317671263
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 110701760747359,
+      "denominator": 140737488355328,
+      "approximate": 0.7865833193488854
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 5262764894310179,
+      "denominator": 9007199254740992,
+      "approximate": 0.5842842758852139
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 2194267254256913,
+      "denominator": 2251799813685248,
+      "approximate": 0.9744504111428189
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 2606820106512449,
+      "denominator": 4503599627370496,
+      "approximate": 0.5788303406611848
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1580303208731635,
+      "denominator": 4503599627370496,
+      "approximate": 0.3508978016445752
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 6256972867091935,
+      "denominator": 18014398509481984,
+      "approximate": 0.3473317670750173
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 2096395773850033,
+      "denominator": 2251799813685248,
+      "approximate": 0.9309867427420717
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 57632934378099,
+      "denominator": 140737488355328,
+      "approximate": 0.4095066286289679
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 96271385619803,
+      "denominator": 140737488355328,
+      "approximate": 0.6840493371371039
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 865350154948721,
+      "denominator": 2251799813685248,
+      "approximate": 0.38429266655480676
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 3165518885591887,
+      "denominator": 9007199254740992,
+      "approximate": 0.35144319516698797
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 197915783255183,
+      "denominator": 1125899906842624,
+      "approximate": 0.17578452760530094
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 6175728201889253,
+      "denominator": 9007199254740992,
+      "approximate": 0.6856435643564366
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 466684472210305,
+      "denominator": 4503599627370496,
+      "approximate": 0.10362476925658393
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 835402993472837,
+      "denominator": 2251799813685248,
+      "approximate": 0.3709934552777292
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 4912468128529,
+      "denominator": 9007199254740992,
+      "approximate": 0.0005453935224030149
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 6792809775265311,
+      "denominator": 18014398509481984,
+      "approximate": 0.37707669071991917
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 5130884019167375,
+      "denominator": 9007199254740992,
+      "approximate": 0.5696425574760883
+    },
+    {
+      "numerator": 8372451690209,
+      "denominator": 281474976710656,
+      "approximate": 0.02974492364490189
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 114622288196089,
+      "denominator": 140737488355328,
+      "approximate": 0.8144403423393172
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 3683973214233455,
+      "denominator": 4503599627370496,
+      "approximate": 0.8180063769088652
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1997107235329191,
+      "denominator": 4503599627370496,
+      "approximate": 0.44344688706159174
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 3208219570093581,
+      "denominator": 4503599627370496,
+      "approximate": 0.712367846954183
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 2951637580918849,
+      "denominator": 4503599627370496,
+      "approximate": 0.655395200537001
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 0,
+      "denominator": 1,
+      "approximate": 0.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    },
+    {
+      "numerator": 1,
+      "denominator": 1,
+      "approximate": 1.0
+    }
+  ],
+  "cardinality_price": 26.7865833193489,
+  "cardinality_price_exact": {
+    "numerator": 241272093311096903,
+    "denominator": 9007199254740992,
+    "approximate": 26.7865833193489
+  },
+  "raw_solver_cardinality_price": 26.786583319348885,
+  "pool_maximum_candidate_weight": 26.7865833193489,
+  "coverage_cap_dual_z": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.48070145997650315,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.14914415170331652,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.9320775297868735,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.2437069978184334,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.10135928847122266,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.34460479946299927,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.8144403423393172,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.7119902668232874,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.21341668065111463,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.4157157241147861,
+    0.0,
+    0.0,
+    0.02554958885718106,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    0.4211696593388152,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    0.6491021983554248,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.6526682329249827,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.06901325725792828,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.5904933713710321,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.3159506628628961,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    0.6157073334451932,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.648556804833012,
+    0.0,
+    0.8242154723946991,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.3143564356435634,
+    0.0,
+    0.0,
+    1.0,
+    0.8963752307434161,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    0.6290065447222708,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.999454606477597,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.6229233092800808,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    0.4303574425239117,
+    0.9702550763550981,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.18555965766068283,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    0.18199362309113476,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    0.5565531129384083,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.287632153045817,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    0.34460479946299905,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0
+  ],
+  "pool_dual_upper_bound_exact": {
+    "numerator": 208493106517872301,
+    "denominator": 562949953421312,
+    "approximate": 370.3581557308274
+  },
+  "pool_integer_upper_bound": 370,
+  "integer_oracle_scale": 1000000,
+  "integer_oracle_weights": [
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    519299,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    0,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    0,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    850856,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    0,
+    1000000,
+    1000000,
+    0,
+    1000000,
+    0,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    67923,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    0,
+    1000000,
+    1000000,
+    1000000,
+    0,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    0,
+    1000000,
+    1000000,
+    1000000,
+    0,
+    1000000,
+    1000000,
+    0,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    0,
+    1000000,
+    756294,
+    1000000,
+    1000000,
+    0,
+    1000000,
+    0,
+    1000000,
+    898641,
+    1000000,
+    0,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    0,
+    0,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    0,
+    0,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    0,
+    1000000,
+    1000000,
+    1000000,
+    0,
+    1000000,
+    655396,
+    1000000,
+    1000000,
+    1000000,
+    0,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    0,
+    185560,
+    0,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    0,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    0,
+    288010,
+    1000000,
+    1000000,
+    0,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    786584,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    0,
+    1000000,
+    1000000,
+    0,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    584285,
+    1000000,
+    1000000,
+    974451,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    0,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    0,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    0,
+    0,
+    578831,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    0,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    0,
+    0,
+    1000000,
+    350898,
+    1000000,
+    1000000,
+    0,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    0,
+    1000000,
+    1000000,
+    347332,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    0,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    0,
+    1000000,
+    1000000,
+    0,
+    1000000,
+    1000000,
+    0,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    0,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    0,
+    1000000,
+    0,
+    0,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    0,
+    0,
+    1000000,
+    1000000,
+    0,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    930987,
+    1000000,
+    1000000,
+    0,
+    1000000,
+    1000000,
+    1000000,
+    0,
+    1000000,
+    0,
+    0,
+    0,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    0,
+    1000000,
+    1000000,
+    0,
+    1000000,
+    1000000,
+    1000000,
+    0,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    0,
+    1000000,
+    1000000,
+    0,
+    1000000,
+    1000000,
+    0,
+    0,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    0,
+    1000000,
+    1000000,
+    0,
+    0,
+    1000000,
+    0,
+    1000000,
+    1000000,
+    409507,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    0,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    684050,
+    0,
+    1000000,
+    1000000,
+    0,
+    0,
+    0,
+    1000000,
+    0,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    0,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    0,
+    1000000,
+    1000000,
+    1000000,
+    0,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    0,
+    0,
+    1000000,
+    1000000,
+    1000000,
+    0,
+    0,
+    1000000,
+    1000000,
+    1000000,
+    0,
+    0,
+    384293,
+    0,
+    1000000,
+    1000000,
+    1000000,
+    0,
+    0,
+    0,
+    1000000,
+    1000000,
+    1000000,
+    351444,
+    1000000,
+    175785,
+    0,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    0,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    0,
+    1000000,
+    0,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    0,
+    0,
+    0,
+    1000000,
+    1000000,
+    0,
+    1000000,
+    1000000,
+    0,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    685644,
+    1000000,
+    1000000,
+    0,
+    103625,
+    0,
+    0,
+    1000000,
+    0,
+    370994,
+    1000000,
+    1000000,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1000000,
+    0,
+    1000000,
+    0,
+    546,
+    0,
+    0,
+    0,
+    0,
+    377077,
+    0,
+    1000000,
+    1000000,
+    0,
+    1000000,
+    0,
+    0,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    0,
+    0,
+    1000000,
+    0,
+    1000000,
+    1000000,
+    1000000,
+    0,
+    1000000,
+    0,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    0,
+    0,
+    1000000,
+    569643,
+    29745,
+    0,
+    1000000,
+    0,
+    1000000,
+    1000000,
+    0,
+    0,
+    1000000,
+    0,
+    1000000,
+    1000000,
+    0,
+    1000000,
+    0,
+    0,
+    0,
+    1000000,
+    814441,
+    1000000,
+    0,
+    0,
+    1000000,
+    1000000,
+    0,
+    1000000,
+    1000000,
+    0,
+    1000000,
+    0,
+    0,
+    1000000,
+    0,
+    1000000,
+    1000000,
+    0,
+    0,
+    1000000,
+    818007,
+    1000000,
+    0,
+    0,
+    0,
+    1000000,
+    0,
+    1000000,
+    0,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    0,
+    0,
+    0,
+    1000000,
+    0,
+    1000000,
+    0,
+    0,
+    443447,
+    0,
+    1000000,
+    1000000,
+    1000000,
+    0,
+    0,
+    1000000,
+    0,
+    1000000,
+    1000000,
+    0,
+    1000000,
+    0,
+    0,
+    0,
+    1000000,
+    0,
+    1000000,
+    1000000,
+    0,
+    1000000,
+    1000000,
+    0,
+    712368,
+    1000000,
+    0,
+    0,
+    1000000,
+    1000000,
+    0,
+    1000000,
+    1000000,
+    0,
+    0,
+    1000000,
+    0,
+    1000000,
+    0,
+    1000000,
+    1000000,
+    1000000,
+    0,
+    0,
+    1000000,
+    0,
+    1000000,
+    0,
+    0,
+    0,
+    1000000,
+    0,
+    0,
+    1000000,
+    0,
+    0,
+    1000000,
+    1000000,
+    1000000,
+    0,
+    1000000,
+    0,
+    0,
+    0,
+    1000000,
+    1000000,
+    0,
+    0,
+    0,
+    0,
+    1000000,
+    1000000,
+    0,
+    0,
+    0,
+    1000000,
+    0,
+    1000000,
+    0,
+    0,
+    1000000,
+    0,
+    1000000,
+    1000000,
+    0,
+    0,
+    1000000,
+    0,
+    655396,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    0,
+    1000000,
+    1000000
+  ],
+  "integer_pool_cardinality_price": 26786588,
+  "integer_oracle_z_sum": 209638641,
+  "integer_repaired_pool_bound_exact": {
+    "numerator": 370358169,
+    "denominator": 1000000,
+    "approximate": 370.358169
+  },
+  "integer_oracle_rounding": "Ceil each exact rational dual prompt weight times scale, then recompute pool price and coverage-cap duals with exact integers.",
+  "global_bound_from_oracle": "(k*U + integer_oracle_z_sum)/integer_oracle_scale, where U is a certified upper bound on maximum weighted coverage of every eligible string, not just a pool maximum.",
+  "dual_repair": "Clip prompt weights to[0,1], then increase cardinality price to the exact maximum pool-column weight if necessary. Clipping above1 leaves coverage-cap deficits unchanged and cannot worsen global pricing bounds.",
+  "pricing_gain": "sum(prompt_weights[q] for covered q) - cardinality_price",
+  "global_bound_certified": false,
+  "scope": "Exact rational feasible dual for supplied pool only. It becomes a whole-universe upper bound only after a complete weighted search proves every eligible candidate weight <= cardinality_price.",
+  "seconds": 2.984612000058405
+}

@@ -1,0 +1,604 @@
+{
+  "status": "passed",
+  "created_utc": "2026-12-01T21:03:08.018771+00:00",
+  "oracle_self_test": {
+    "status": "passed",
+    "assertions": 3885,
+    "rapidfuzz_version": "3.14.5",
+    "scope": "Unrestricted Damerau versus independent scalar oracle, score cutoffs, normalization once, raw eight-codepoint cap, profile gates, Unicode expansion, punctuation and adjacent transpositions."
+  },
+  "native_protocol_audit": {
+    "status": "passed",
+    "native_sha256": "708475bc6461095f2d84c22c0498d90eabaf295eee546da3f5f94988784ae301",
+    "synthetic_targets": 137,
+    "queries_checked": 411,
+    "target_query_pairs": 56307,
+    "elapsed_seconds": 0.05885239993222058,
+    "scope": "Native target IDs versus independent full-distance oracle, including empty cores, mixed transpose/insert, punctuation, Unicode and long targets."
+  },
+  "index_audit": {
+    "status": "passed",
+    "target_count": 2212709,
+    "posting_count": 2597971,
+    "prompt_count": 993,
+    "prompts_with_no_deepcuts": [
+      45,
+      77,
+      230,
+      391,
+      985
+    ],
+    "prompts_with_no_target_postings": [
+      45,
+      77,
+      230,
+      391,
+      985
+    ],
+    "normalized_targets_longer_than_ten_retained": 1523050,
+    "file_sha256": {
+      "targets.bin": "eb01c59d6f92696324a32c63dac16c40635f4667fea6420cd0f614145f2e584c",
+      "memberships.bin": "7463fb0a3131fe4fc0e98424627c6b347906c925edb73786d0019a6bb010be21",
+      "questions.json": "ee40c587f17f9f1b055c79f61295e115c04bf8bdd3768dfd8254b22bb8bfba26"
+    },
+    "elapsed_seconds": 5.112459899974056
+  },
+  "source_audit": {
+    "status": "passed",
+    "source_sha256": "9ae71de46997b48b8c1617f91b6a73e6254cdd63624c0cd5924df9a4f8b92557",
+    "source_rows_scanned": 2751877,
+    "deepcut_rows": 2604513,
+    "all_target_prompt_postings_reconciled": 2597971,
+    "source_case_expanding_characters": [
+      "\u0130"
+    ],
+    "elapsed_seconds": 25.06778949999716,
+    "scope": "Every official Deep-cut row maps to its stored normalized target and prompt; every stored target/prompt posting has a source witness. Original answer spellings remain in the hashed source, not duplicated in this index."
+  },
+  "cache_audit": {
+    "status": "passed",
+    "cache_sha256": "874a7be0c9495d005262b1cb48bf656612ff9725b8b18eee0403179378bc53e1",
+    "metadata": {
+      "source_sha256": "9ae71de46997b48b8c1617f91b6a73e6254cdd63624c0cd5924df9a4f8b92557",
+      "index_identity": "3f8bd879194f6aea957956cf9c77e9d32aa50a54ff01468d37e63ac6d4e1b6fa",
+      "model_version": "global-deepcut-full-damerau-max8-v1",
+      "rules": {
+        "aliases": "No inferred aliases.",
+        "allowance": "Raw Unicode codepoints: lengths1-4=>0,5-7=>1,8=>2.",
+        "compact": "Raw input is lowercase and contains no whitespace.",
+        "coverage": "Count a prompt once if any indexed Deep-cut target matches.",
+        "distance": "Unrestricted Damerau-Levenshtein, unit insertion/deletion/substitution/adjacent transposition, including mixed edits.",
+        "ideal_normalization": "Allow case, The and whitespace; ignored characters count toward raw length. Padding behavior is conditional, not live verified.",
+        "index_scope": "All normalized Deep-cut targets, with no target-length truncation. This preserves Unicode lowercase expansions.",
+        "normalization": "Apply once: strip outer whitespace, lowercase, remove leading whole-word the followed by whitespace, remove all whitespace, remove one final s.",
+        "raw_length_limit": 8,
+        "source": "official only",
+        "target_tier": "deepcut"
+      },
+      "engine_sha256": "708475bc6461095f2d84c22c0498d90eabaf295eee546da3f5f94988784ae301",
+      "prompt_count": 993,
+      "max_raw_length": 8
+    },
+    "queries_checked": 56,
+    "unique_core_budget_pairs_scored": 54,
+    "mask_bytes": 125,
+    "mask_encoding": "qid i is bit i in a little-endian 125-byte BLOB",
+    "queries": [
+      {
+        "raw": "&-rooves",
+        "profile": "compact",
+        "core": "&-roove",
+        "budget": 2,
+        "coverage_count": 8,
+        "matched_target_count": 4,
+        "length_eligible_targets": 494565
+      },
+      {
+        "raw": "&allouts",
+        "profile": "compact",
+        "core": "&allout",
+        "budget": 2,
+        "coverage_count": 22,
+        "matched_target_count": 18,
+        "length_eligible_targets": 494565
+      },
+      {
+        "raw": "&tasters",
+        "profile": "compact",
+        "core": "&taster",
+        "budget": 2,
+        "coverage_count": 52,
+        "matched_target_count": 31,
+        "length_eligible_targets": 494565
+      },
+      {
+        "raw": "-goroves",
+        "profile": "compact",
+        "core": "-gorove",
+        "budget": 2,
+        "coverage_count": 21,
+        "matched_target_count": 7,
+        "length_eligible_targets": 494565
+      },
+      {
+        "raw": "abc",
+        "profile": "compact",
+        "core": "abc",
+        "budget": 0,
+        "coverage_count": 5,
+        "matched_target_count": 1,
+        "length_eligible_targets": 6468
+      },
+      {
+        "raw": "abcdefgh",
+        "profile": "compact",
+        "core": "abcdefgh",
+        "budget": 2,
+        "coverage_count": 1,
+        "matched_target_count": 1,
+        "length_eligible_targets": 607962
+      },
+      {
+        "raw": "aisingle",
+        "profile": "compact",
+        "core": "aisingle",
+        "budget": 2,
+        "coverage_count": 9,
+        "matched_target_count": 8,
+        "length_eligible_targets": 607962
+      },
+      {
+        "raw": "andys",
+        "profile": "compact",
+        "core": "andy",
+        "budget": 1,
+        "coverage_count": 61,
+        "matched_target_count": 34,
+        "length_eligible_targets": 80770
+      },
+      {
+        "raw": "angos",
+        "profile": "compact",
+        "core": "ango",
+        "budget": 1,
+        "coverage_count": 83,
+        "matched_target_count": 58,
+        "length_eligible_targets": 80770
+      },
+      {
+        "raw": "annas",
+        "profile": "compact",
+        "core": "anna",
+        "budget": 1,
+        "coverage_count": 81,
+        "matched_target_count": 74,
+        "length_eligible_targets": 80770
+      },
+      {
+        "raw": "armas",
+        "profile": "compact",
+        "core": "arma",
+        "budget": 1,
+        "coverage_count": 101,
+        "matched_target_count": 68,
+        "length_eligible_targets": 80770
+      },
+      {
+        "raw": "arons",
+        "profile": "compact",
+        "core": "aron",
+        "budget": 1,
+        "coverage_count": 81,
+        "matched_target_count": 76,
+        "length_eligible_targets": 80770
+      },
+      {
+        "raw": "barndies",
+        "profile": "compact",
+        "core": "barndie",
+        "budget": 2,
+        "coverage_count": 58,
+        "matched_target_count": 41,
+        "length_eligible_targets": 494565
+      },
+      {
+        "raw": "betataes",
+        "profile": "compact",
+        "core": "betatae",
+        "budget": 2,
+        "coverage_count": 25,
+        "matched_target_count": 27,
+        "length_eligible_targets": 494565
+      },
+      {
+        "raw": "blackcks",
+        "profile": "compact",
+        "core": "blackck",
+        "budget": 2,
+        "coverage_count": 77,
+        "matched_target_count": 36,
+        "length_eligible_targets": 494565
+      },
+      {
+        "raw": "ca",
+        "profile": "compact",
+        "core": "ca",
+        "budget": 0,
+        "coverage_count": 1,
+        "matched_target_count": 1,
+        "length_eligible_targets": 890
+      },
+      {
+        "raw": "camps",
+        "profile": "compact",
+        "core": "camp",
+        "budget": 1,
+        "coverage_count": 84,
+        "matched_target_count": 37,
+        "length_eligible_targets": 80770
+      },
+      {
+        "raw": "cd-gs",
+        "profile": "compact",
+        "core": "cd-g",
+        "budget": 1,
+        "coverage_count": 3,
+        "matched_target_count": 5,
+        "length_eligible_targets": 80770
+      },
+      {
+        "raw": "cd-ir",
+        "profile": "compact",
+        "core": "cd-ir",
+        "budget": 1,
+        "coverage_count": 1,
+        "matched_target_count": 2,
+        "length_eligible_targets": 151356
+      },
+      {
+        "raw": "comro",
+        "profile": "compact",
+        "core": "comro",
+        "budget": 1,
+        "coverage_count": 45,
+        "matched_target_count": 18,
+        "length_eligible_targets": 151356
+      },
+      {
+        "raw": "cvideocs",
+        "profile": "compact",
+        "core": "cvideoc",
+        "budget": 2,
+        "coverage_count": 8,
+        "matched_target_count": 8,
+        "length_eligible_targets": 494565
+      },
+      {
+        "raw": "dades",
+        "profile": "compact",
+        "core": "dade",
+        "budget": 1,
+        "coverage_count": 72,
+        "matched_target_count": 44,
+        "length_eligible_targets": 80770
+      },
+      {
+        "raw": "dinldisc",
+        "profile": "compact",
+        "core": "dinldisc",
+        "budget": 2,
+        "coverage_count": 2,
+        "matched_target_count": 3,
+        "length_eligible_targets": 607962
+      },
+      {
+        "raw": "graclers",
+        "profile": "compact",
+        "core": "gracler",
+        "budget": 2,
+        "coverage_count": 69,
+        "matched_target_count": 53,
+        "length_eligible_targets": 494565
+      },
+      {
+        "raw": "hacds",
+        "profile": "compact",
+        "core": "hacd",
+        "budget": 1,
+        "coverage_count": 25,
+        "matched_target_count": 12,
+        "length_eligible_targets": 80770
+      },
+      {
+        "raw": "hdqcd",
+        "profile": "compact",
+        "core": "hdqcd",
+        "budget": 1,
+        "coverage_count": 1,
+        "matched_target_count": 2,
+        "length_eligible_targets": 151356
+      },
+      {
+        "raw": "jame",
+        "profile": "compact",
+        "core": "jame",
+        "budget": 0,
+        "coverage_count": 8,
+        "matched_target_count": 1,
+        "length_eligible_targets": 22768
+      },
+      {
+        "raw": "james",
+        "profile": "compact",
+        "core": "jame",
+        "budget": 1,
+        "coverage_count": 64,
+        "matched_target_count": 49,
+        "length_eligible_targets": 80770
+      },
+      {
+        "raw": "karas",
+        "profile": "compact",
+        "core": "kara",
+        "budget": 1,
+        "coverage_count": 136,
+        "matched_target_count": 117,
+        "length_eligible_targets": 80770
+      },
+      {
+        "raw": "laras",
+        "profile": "compact",
+        "core": "lara",
+        "budget": 1,
+        "coverage_count": 119,
+        "matched_target_count": 91,
+        "length_eligible_targets": 80770
+      },
+      {
+        "raw": "loudball",
+        "profile": "compact",
+        "core": "loudball",
+        "budget": 2,
+        "coverage_count": 21,
+        "matched_target_count": 14,
+        "length_eligible_targets": 607962
+      },
+      {
+        "raw": "mabrinas",
+        "profile": "compact",
+        "core": "mabrina",
+        "budget": 2,
+        "coverage_count": 96,
+        "matched_target_count": 122,
+        "length_eligible_targets": 494565
+      },
+      {
+        "raw": "magntius",
+        "profile": "compact",
+        "core": "magntiu",
+        "budget": 2,
+        "coverage_count": 37,
+        "matched_target_count": 24,
+        "length_eligible_targets": 494565
+      },
+      {
+        "raw": "malas",
+        "profile": "compact",
+        "core": "mala",
+        "budget": 1,
+        "coverage_count": 141,
+        "matched_target_count": 97,
+        "length_eligible_targets": 80770
+      },
+      {
+        "raw": "malius",
+        "profile": "compact",
+        "core": "maliu",
+        "budget": 1,
+        "coverage_count": 43,
+        "matched_target_count": 26,
+        "length_eligible_targets": 151356
+      },
+      {
+        "raw": "manas",
+        "profile": "compact",
+        "core": "mana",
+        "budget": 1,
+        "coverage_count": 142,
+        "matched_target_count": 105,
+        "length_eligible_targets": 80770
+      },
+      {
+        "raw": "maras",
+        "profile": "compact",
+        "core": "mara",
+        "budget": 1,
+        "coverage_count": 154,
+        "matched_target_count": 130,
+        "length_eligible_targets": 80770
+      },
+      {
+        "raw": "maris",
+        "profile": "compact",
+        "core": "mari",
+        "budget": 1,
+        "coverage_count": 150,
+        "matched_target_count": 109,
+        "length_eligible_targets": 80770
+      },
+      {
+        "raw": "ollys",
+        "profile": "compact",
+        "core": "olly",
+        "budget": 1,
+        "coverage_count": 59,
+        "matched_target_count": 27,
+        "length_eligible_targets": 80770
+      },
+      {
+        "raw": "palas",
+        "profile": "compact",
+        "core": "pala",
+        "budget": 1,
+        "coverage_count": 137,
+        "matched_target_count": 98,
+        "length_eligible_targets": 80770
+      },
+      {
+        "raw": "rurns",
+        "profile": "compact",
+        "core": "rurn",
+        "budget": 1,
+        "coverage_count": 46,
+        "matched_target_count": 21,
+        "length_eligible_targets": 80770
+      },
+      {
+        "raw": "sakarais",
+        "profile": "compact",
+        "core": "sakarai",
+        "budget": 2,
+        "coverage_count": 90,
+        "matched_target_count": 122,
+        "length_eligible_targets": 494565
+      },
+      {
+        "raw": "salas",
+        "profile": "compact",
+        "core": "sala",
+        "budget": 1,
+        "coverage_count": 147,
+        "matched_target_count": 96,
+        "length_eligible_targets": 80770
+      },
+      {
+        "raw": "sanas",
+        "profile": "compact",
+        "core": "sana",
+        "budget": 1,
+        "coverage_count": 126,
+        "matched_target_count": 93,
+        "length_eligible_targets": 80770
+      },
+      {
+        "raw": "tame",
+        "profile": "compact",
+        "core": "tame",
+        "budget": 0,
+        "coverage_count": 3,
+        "matched_target_count": 1,
+        "length_eligible_targets": 22768
+      },
+      {
+        "raw": "tames",
+        "profile": "compact",
+        "core": "tame",
+        "budget": 1,
+        "coverage_count": 63,
+        "matched_target_count": 58,
+        "length_eligible_targets": 80770
+      },
+      {
+        "raw": "teesheot",
+        "profile": "compact",
+        "core": "teesheot",
+        "budget": 2,
+        "coverage_count": 2,
+        "matched_target_count": 4,
+        "length_eligible_targets": 607962
+      },
+      {
+        "raw": "zzzzzzzz",
+        "profile": "compact",
+        "core": "zzzzzzzz",
+        "budget": 2,
+        "coverage_count": 0,
+        "matched_target_count": 0,
+        "length_eligible_targets": 607962
+      },
+      {
+        "raw": "JAMES",
+        "profile": "ideal_normalization",
+        "core": "jame",
+        "budget": 1,
+        "coverage_count": 64,
+        "matched_target_count": 49,
+        "length_eligible_targets": 80770
+      },
+      {
+        "raw": "b etatae",
+        "profile": "ideal_normalization",
+        "core": "betatae",
+        "budget": 2,
+        "coverage_count": 25,
+        "matched_target_count": 27,
+        "length_eligible_targets": 494565
+      },
+      {
+        "raw": "s   pren",
+        "profile": "ideal_normalization",
+        "core": "spren",
+        "budget": 2,
+        "coverage_count": 187,
+        "matched_target_count": 364,
+        "length_eligible_targets": 260087
+      },
+      {
+        "raw": "the   cd",
+        "profile": "ideal_normalization",
+        "core": "cd",
+        "budget": 2,
+        "coverage_count": 295,
+        "matched_target_count": 1954,
+        "length_eligible_targets": 30163
+      },
+      {
+        "raw": "the  aes",
+        "profile": "ideal_normalization",
+        "core": "ae",
+        "budget": 2,
+        "coverage_count": 417,
+        "matched_target_count": 3019,
+        "length_eligible_targets": 30163
+      },
+      {
+        "raw": "the  oes",
+        "profile": "ideal_normalization",
+        "core": "oe",
+        "budget": 2,
+        "coverage_count": 392,
+        "matched_target_count": 2653,
+        "length_eligible_targets": 30163
+      },
+      {
+        "raw": "the  sae",
+        "profile": "ideal_normalization",
+        "core": "sae",
+        "budget": 2,
+        "coverage_count": 413,
+        "matched_target_count": 2345,
+        "length_eligible_targets": 81696
+      },
+      {
+        "raw": "\u0130\u0130\u0130\u0130\u0130\u0130\u0130\u0130",
+        "profile": "ideal_normalization",
+        "core": "i\u0307i\u0307i\u0307i\u0307i\u0307i\u0307i\u0307i\u0307",
+        "budget": 2,
+        "coverage_count": 0,
+        "matched_target_count": 0,
+        "length_eligible_targets": 534554
+      }
+    ],
+    "elapsed_seconds": 11.010572400060482,
+    "scope": "Every saved query scored against every length-eligible normalized target with independent full Damerau distance; masks, popcounts and distinct matched-target counts agree. This does not prove that the queried candidate pool contains a global optimum."
+  },
+  "validation_elapsed_seconds": 41.38495610002428,
+  "literal_collision_report": {
+    "path": "original-workspace\\outputs\\global-deepcut-max8\\literal-collisions.json",
+    "sha256": "515237f98827bf91a9d3246af59df80806a73cf0e6bde69489f6510fc77e8ed9",
+    "raw_guesses_with_collisions": 4
+  },
+  "live_game_calls": 0,
+  "variants_saved": false,
+  "scope": "Source/index completeness and exact scoring of all benchmark queries, not exhaustive candidate search, global optimality or real-game behavior."
+}

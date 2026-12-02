@@ -1,0 +1,81 @@
+{
+  "status": "passed",
+  "created_utc": "2026-12-02T00:13:26.091288+00:00",
+  "scope": "Portable runtime publication validation. Known inputs were independently rescored against every length-eligible indexed target with RapidFuzz; this is not a new global optimality proof.",
+  "synthetic_tests": {
+    "command": "python -m unittest discover -s tests -v",
+    "passed": 18,
+    "failed": 0,
+    "elapsed_seconds_reported": 1.361
+  },
+  "real_data": {
+    "verification": "all manifest files, complete binary structure, SQLite integrity, model identity and all cache row/mask consistency passed",
+    "verified_manifest_files": 6,
+    "target_count": 2212709,
+    "target_prompt_memberships": 2597971,
+    "prompt_count": 993,
+    "cache_rows": 54232,
+    "cache_profiles": {
+      "compact": 49490,
+      "ideal_normalization": 4742
+    },
+    "independently_rescored_counts": {
+      "maras": 154,
+      "marlings": 151,
+      "salas": 147,
+      "chippers": 117,
+      "mares": 134,
+      "colouros": 72,
+      "campoons": 86
+    },
+    "six_sequence": [
+      "marlings",
+      "salas",
+      "chippers",
+      "mares",
+      "colouros",
+      "campoons"
+    ],
+    "six_prefixes": [
+      151,
+      221,
+      261,
+      297,
+      330,
+      357
+    ],
+    "uncached_control": {
+      "raw": "qjvzxkts",
+      "normalized_core": "qjvzxkt",
+      "typed_length": 8,
+      "edit_allowance": 2,
+      "cache_match": null,
+      "scoring_method": "rapidfuzz_unrestricted_damerau",
+      "coverage_count": 0,
+      "matched_normalized_targets": 0
+    },
+    "elapsed_seconds": 10.269972399924882
+  },
+  "source_sha256": "9ae71de46997b48b8c1617f91b6a73e6254cdd63624c0cd5924df9a4f8b92557",
+  "index_identity": "3f8bd879194f6aea957956cf9c77e9d32aa50a54ff01468d37e63ac6d4e1b6fa",
+  "model_version": "global-deepcut-full-damerau-max8-v1",
+  "index_file_hashes": {
+    "targets.bin": "eb01c59d6f92696324a32c63dac16c40635f4667fea6420cd0f614145f2e584c",
+    "memberships.bin": "7463fb0a3131fe4fc0e98424627c6b347906c925edb73786d0019a6bb010be21",
+    "questions.json": "ee40c587f17f9f1b055c79f61295e115c04bf8bdd3768dfd8254b22bb8bfba26"
+  },
+  "cache_sha256_before": "b2039bcc7c4d17592aa5b4e819b02e98d9667afedb74ced475d95d793b16a055",
+  "cache_sha256_after": "b2039bcc7c4d17592aa5b4e819b02e98d9667afedb74ced475d95d793b16a055",
+  "cache_unchanged": true,
+  "cache_writes": false,
+  "implementation_sha256": {
+    "krillion.py": "088d1dc5369f28b31e7daad83e8c5b884de030151a8906a4a466bd6d1885d496",
+    "tests/test_krillion.py": "4db72627460a77870adecb516ae61d84a2e8cf9ca0b18aec19e29c02459d0086",
+    "requirements.txt": "ebdd65a074f5756bd611867e552bb749c706ab0ee786e6df2ab83bd682f2abef"
+  },
+  "python_version": "3.12.10",
+  "rapidfuzz_version": "3.14.5",
+  "execution_evidence": "Recorded from this session: unittest exit0 and real-data full-index rescoring exit0, including an after-close assertion that cache SHA256 equals its pre-run value.",
+  "reproduce_known_inputs": "python krillion.py score --guess maras --guess marlings --guess salas --guess chippers --guess mares --guess colouros --guess campoons --matches --limit 0",
+  "reproduce_uncached_control": "python krillion.py score --guess qjvzxkts"
+}

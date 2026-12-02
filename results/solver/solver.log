@@ -1,0 +1,78 @@
+MIP krillion_maximum_potential_deepcut_coverage has 994 rows; 16535 cols; 691165 nonzeros; 16535 integer variables (16535 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+00]
+  Cost    [1e+00, 1e+00]
+  Bound   [1e+00, 1e+00]
+  RHS     [6e+00, 6e+00]
+Assessing feasibility of MIP solution using primal feasibility and integrality tolerances of 1e-06: feasible
+Presolving model
+994 rows, 16535 cols, 691165 nonzeros 0s
+862 rows, 16403 cols, 691016 nonzeros 4s
+Presolve reductions: rows 862(-132); columns 16403(-132); nonzeros 691016(-149) 
+
+MIP start solution is feasible: objective value is 357
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   862 rows
+   16403 cols (16403 binary, 0 integer, 0 implied int., 0 continuous, 0 domain fixed)
+   691016 nonzeros
+   Thread count: 8 available cores, 8 logical processors, using up to 1 workers across 1 threads.
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   878             357              145.94%        0      0      0         0    19.6s
+
+67.6% inactive integer columns, restarting
+Model after restart has 829 rows, 5319 cols (5319 bin., 0 int., 0 impl., 0 cont., 0 dom.fix.), and 254046 nonzeros
+
+         0       0         0   0.00%   370.3581557     357                3.74%        0      0      0      3149    25.5s
+         0       0         0   0.00%   370.3581557     357                3.74%        0      0      0      3641    25.6s
+         0       0         0   0.00%   370.2036875     357                3.70%        1      1      0     10482    42.6s
+
+6.5% inactive integer columns, restarting
+Model after restart has 820 rows, 4971 cols (4971 bin., 0 int., 0 impl., 0 cont., 0 dom.fix.), and 237336 nonzeros
+
+         0       0         0   0.00%   370.2036875     357                3.70%        1      0      0     10482    45.9s
+         0       0         0   0.00%   370.2036875     357                3.70%        1      1      0     10516    45.9s
+         0       0         0   0.00%   370.2036875     357                3.70%        1      1      0     15172    57.1s
+
+Symmetry detection completed in 0.1s
+Found 7 full orbitope(s) acting on 16 columns
+
+ T      25       0        11  24.02%   370.2036875     357                3.70%       12      1    105     42245    64.6s
+       183       0        92 100.00%   357             357                0.00%      105      3   1355     53661    69.1s
+
+Solving report
+  Model             krillion_maximum_potential_deepcut_coverage
+  Status            Optimal
+  Primal bound      357
+  Dual bound        357
+  Gap               0%
+  P-D integral      23.35
+  Solution status   feasible
+                    357 (objective)
+                    2.22044604925e-15 (integrality violation)
+  Timing            69.10
+                    23.20 (Presolve)
+                        MIP    time [calls] = 15.19 [1]
+                        subMIP time [calls] = 8.01 [34]
+                    45.90 (Solve)
+                        MIP    time [calls] = 26.51 [1]
+                        subMIP time [calls] = 19.39 [34]
+                    0.00 (Postsolve)
+                        MIP    time [calls] = 0.00 [1]
+                        subMIP time [calls] = 0.00 [34]
+  Max sub-MIP depth 12
+  Nodes             183
+  Repair LPs        0
+  LP iterations     53661
+                    26899 (strong br.)
+                    83 (separation)
+                    11463 (heuristics)

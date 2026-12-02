@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+runs/
+build/
+.env
+.env.*
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+*.exe
+*.dll
+*.pdb
+.DS_Store
+Thumbs.db

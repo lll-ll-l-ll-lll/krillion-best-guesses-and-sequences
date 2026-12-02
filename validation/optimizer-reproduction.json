@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "purpose": "Independent reproduction from the published cache using the portable published optimizer.",
+  "input_cache_sha256": "b2039bcc7c4d17592aa5b4e819b02e98d9667afedb74ced475d95d793b16a055",
+  "cache_unchanged": true,
+  "compact_candidates": 49490,
+  "distinct_global_masks": 29459,
+  "nondominated_global_masks": 15542,
+  "sequence_coverage": 357,
+  "pool_integer_upper_bound": 357,
+  "pool_optimal": true,
+  "global_optimal": false,
+  "source_sha256": "9ae71de46997b48b8c1617f91b6a73e6254cdd63624c0cd5924df9a4f8b92557",
+  "index_identity": "3f8bd879194f6aea957956cf9c77e9d32aa50a54ff01468d37e63ac6d4e1b6fa",
+  "snapshot_sha256": "b92352c14e4bc3769d060088064212158280457bc57af6e7018c9aeb98e95e0c",
+  "warm_start_identity_method": "exact_current_pool_logical_snapshot",
+  "highspy_version": "1.16.0",
+  "numpy_version": "2.4.4",
+  "elapsed_seconds": 65.90348949993495,
+  "unit_tests_run": 26,
+  "dependency_note": "The same installed HiGHS and NumPy packages were supplied through a local search path for this validation; no vendored dependency files are published.",
+  "implementation_sha256": {
+    "scripts/model.py": "9966b31aac452e4c73f25df303084074a4fe382c562de37807a7715cece7cd6d",
+    "scripts/optimize_coverage_groups.py": "2ee81500af5271940cdb270004d4831f81d5732b97e8176f547b46c8642f8a26",
+    "scripts/optimize_global_candidate_pool.py": "9bf3bdb32a0705c0f4bd0efa274719224597c930a92aa21a324bc1736ff2799a",
+    "scripts/order_optimized_sequence.py": "f7622dd2e4d1f461c2392d9b265ad2457b36453a92aa9802ccb841125e01201f"
+  },
+  "test_sha256": {
+    "tests/test_krillion.py": "4db72627460a77870adecb516ae61d84a2e8cf9ca0b18aec19e29c02459d0086",
+    "tests/test_optimizer.py": "393a70bc154c6640015bbaf975fabdeee77e18395ae401ab16abae5d15d6ed53"
+  }
+}

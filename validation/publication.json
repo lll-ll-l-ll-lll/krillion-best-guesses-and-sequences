@@ -1,0 +1,235 @@
+{
+  "status": "passed",
+  "created_utc": "2026-12-02T00:18:16.790917+00:00",
+  "scope": "Audit of the lean public repository before Git publication. Generated local runs, virtual environments, bytecode, and Git internals are excluded. No live game calls or new candidate search.",
+  "publication_files_except_this_receipt": 35,
+  "publication_bytes_except_this_receipt": 62810442,
+  "largest_file": {
+    "path": "data/index/targets.bin",
+    "bytes": 37678347
+  },
+  "all_files_below_100_mib": true,
+  "privacy_scan": {
+    "patterns": [
+      "Windows and Unix home paths",
+      "local machine username",
+      "private key headers",
+      "GitHub token prefixes",
+      "AWS access key IDs",
+      "OpenAI token patterns",
+      "JWT patterns"
+    ],
+    "files_scanned": 35,
+    "findings": [],
+    "limitations": "Pattern scan and manual review are not a proof that arbitrary secrets cannot exist. Historical research paths are deliberately relative, with original/published hashes distinguished."
+  },
+  "provenance": {
+    "manifest_files_verified": 6,
+    "original_and_published_artifact_pairs_verified": 17,
+    "source_sha256": "9ae71de46997b48b8c1617f91b6a73e6254cdd63624c0cd5924df9a4f8b92557",
+    "index_identity": "3f8bd879194f6aea957956cf9c77e9d32aa50a54ff01468d37e63ac6d4e1b6fa",
+    "model_version": "global-deepcut-full-damerau-max8-v1",
+    "data_source_note": "Official-only source and full membership proof reused by hash identity; the large original JSONL is not shipped or rescanned in this publication audit."
+  },
+  "cache": {
+    "sha256_before": "b2039bcc7c4d17592aa5b4e819b02e98d9667afedb74ced475d95d793b16a055",
+    "sha256_after": "b2039bcc7c4d17592aa5b4e819b02e98d9667afedb74ced475d95d793b16a055",
+    "unchanged": true,
+    "sqlite_integrity": "ok",
+    "rows_by_profile": {
+      "compact": 49490,
+      "ideal_normalization": 4742
+    },
+    "unique_core_budget_pairs": 53888,
+    "all_rows_normalization_budget_mask_and_equivalent_query_consistency_checked": true
+  },
+  "results": {
+    "best_evaluated_compact_single": {
+      "guess": "maras",
+      "coverage": 154
+    },
+    "six_guesses": [
+      "marlings",
+      "salas",
+      "chippers",
+      "mares",
+      "colouros",
+      "campoons"
+    ],
+    "six_prefix_coverage": [
+      151,
+      221,
+      261,
+      297,
+      330,
+      357
+    ],
+    "selected_set_orders_independently_checked": 720,
+    "pool_candidate_count": 49490,
+    "pool_optimum_reproduced": 357,
+    "pool_upper_bound_reproduced": 357,
+    "whole_universe_optimality_claimed": false,
+    "prior_independent_distance_audit_queries": 68,
+    "all_seven_headline_inputs_in_prior_distance_audit": true,
+    "new_runtime_distance_rescore_receipt": "validation/runtime.json",
+    "new_pool_reproduction_receipt": "validation/optimizer-reproduction.json",
+    "reproduction_seconds": 65.90348949993495,
+    "tests_passed": 26
+  },
+  "documentation": {
+    "relative_markdown_links_checked": true,
+    "broken_links": [],
+    "reviewed_claims": [
+      "Historical prompt occurrences are the objective",
+      "Potential Deep-cut coverage is not live suggestion probability",
+      "154 is best found and 357 is pool-only optimal",
+      "Conditional padding is separate",
+      "No popularity-inferred tiers",
+      "Rare literal collision for mares is retained",
+      "Old generated archive is excluded and its upstream source is identified",
+      "Readonly scoring and bounded candidate-pool reproduction commands"
+    ]
+  },
+  "files": {
+    ".gitattributes": {
+      "bytes": 112,
+      "sha256": "2d059ed2d1371a4bce2356a8baca718ca2889137ab0cf836e023f30fa3d40d0d"
+    },
+    ".gitignore": {
+      "bytes": 142,
+      "sha256": "a6287252860a69a8b59b820f44578295798f108dc0ace7ecabce771c1d93ba0e"
+    },
+    "data/coverage-cache.sqlite": {
+      "bytes": 14589952,
+      "sha256": "b2039bcc7c4d17592aa5b4e819b02e98d9667afedb74ced475d95d793b16a055"
+    },
+    "data/index/memberships.bin": {
+      "bytes": 9621376,
+      "sha256": "7463fb0a3131fe4fc0e98424627c6b347906c925edb73786d0019a6bb010be21"
+    },
+    "data/index/metadata.json": {
+      "bytes": 14507,
+      "sha256": "07af2919d3bfaf443a0b1a6f5c13c022fb82131ac462df31c1c45dc687073c57"
+    },
+    "data/index/questions.json": {
+      "bytes": 479033,
+      "sha256": "ee40c587f17f9f1b055c79f61295e115c04bf8bdd3768dfd8254b22bb8bfba26"
+    },
+    "data/index/targets.bin": {
+      "bytes": 37678347,
+      "sha256": "eb01c59d6f92696324a32c63dac16c40635f4667fea6420cd0f614145f2e584c"
+    },
+    "data/manifest.json": {
+      "bytes": 1188,
+      "sha256": "13b75e525edb72027a588171df44d4da66247f663f4512a1fec1a95c23fc3254"
+    },
+    "docs/METHOD.md": {
+      "bytes": 6674,
+      "sha256": "f3e3c1a15ba7dd2b668ea4793877f4c07492bdd930666d798ff0ea6b47cf61f2"
+    },
+    "docs/SOURCES.md": {
+      "bytes": 4457,
+      "sha256": "b4e94c129e21c3c6221971c3635742e1944aa997aa861b0bbbdaa170d4bee2bd"
+    },
+    "krillion.py": {
+      "bytes": 19826,
+      "sha256": "088d1dc5369f28b31e7daad83e8c5b884de030151a8906a4a466bd6d1885d496"
+    },
+    "native/global_deepcut_scorer.rs": {
+      "bytes": 14822,
+      "sha256": "03c49acd7e0e1ff64934ad185a7340f51e4cf67372b7940b2a2c78130b262764"
+    },
+    "provenance/artifacts.json": {
+      "bytes": 7934,
+      "sha256": "04ca9b5e656dd466b28efa111d2c05c29aff8b125ff0c6fcdfcbd12e820c9e54"
+    },
+    "provenance/upstream/DATA-NOTICE.md": {
+      "bytes": 1911,
+      "sha256": "9bbbf64c8ef9a0e8f5bfe10ec0ca59d786396939783aea352209faa0718442ae"
+    },
+    "provenance/upstream/LICENSE": {
+      "bytes": 1266,
+      "sha256": "f36dd1d96c6b7437330a33e23e94436a2671e59b2c1641d6c2d07d47aa1e9582"
+    },
+    "provenance/upstream-verification.json": {
+      "bytes": 1163,
+      "sha256": "ceab97d8c49919487665c9852908f8071a8133a140f4fffbbbbe5a654bc858cd"
+    },
+    "README.md": {
+      "bytes": 9396,
+      "sha256": "e4b13586721ac7a39844256cf9044476d5d0fe0af7ccd4dbf3e16473b8bd7a90"
+    },
+    "requirements.txt": {
+      "bytes": 47,
+      "sha256": "ebdd65a074f5756bd611867e552bb749c706ab0ee786e6df2ab83bd682f2abef"
+    },
+    "results/best.json": {
+      "bytes": 7798,
+      "sha256": "f04c73b469a9d51a76492f444246d9c09b177165513e8ca806c9381d5100f094"
+    },
+    "results/pool-result.json": {
+      "bytes": 70317,
+      "sha256": "57505a3bef8d82feaa810b8c3e65da27cba48e32c6cdf8b5bcc06864819699b8"
+    },
+    "results/pricing.json": {
+      "bytes": 125360,
+      "sha256": "1b1d59f3608f6976a3d3a4cdfdee4969cfebca89721080eed9de5f5da2714a26"
+    },
+    "results/pricing.weights.txt": {
+      "bytes": 7736,
+      "sha256": "a14c21f911dc3d1c6e680db21b624778b36b25edc7ac383973aa9fa35c6b57ed"
+    },
+    "results/solver/result.json": {
+      "bytes": 27725,
+      "sha256": "9b13d5f3e897d14e3c551f626369ae1e1b936ecf419f9d830e7f236e6431b1a5"
+    },
+    "results/solver/solver.log": {
+      "bytes": 4094,
+      "sha256": "7130ffb5703006106725a299804292b2f7354875c2d01a401930c5ffedbb396e"
+    },
+    "scripts/model.py": {
+      "bytes": 2305,
+      "sha256": "9966b31aac452e4c73f25df303084074a4fe382c562de37807a7715cece7cd6d"
+    },
+    "scripts/optimize_coverage_groups.py": {
+      "bytes": 16101,
+      "sha256": "2ee81500af5271940cdb270004d4831f81d5732b97e8176f547b46c8642f8a26"
+    },
+    "scripts/optimize_global_candidate_pool.py": {
+      "bytes": 25192,
+      "sha256": "9bf3bdb32a0705c0f4bd0efa274719224597c930a92aa21a324bc1736ff2799a"
+    },
+    "scripts/order_optimized_sequence.py": {
+      "bytes": 1736,
+      "sha256": "f7622dd2e4d1f461c2392d9b265ad2457b36453a92aa9802ccb841125e01201f"
+    },
+    "tests/test_krillion.py": {
+      "bytes": 12491,
+      "sha256": "4db72627460a77870adecb516ae61d84a2e8cf9ca0b18aec19e29c02459d0086"
+    },
+    "tests/test_optimizer.py": {
+      "bytes": 3951,
+      "sha256": "393a70bc154c6640015bbaf975fabdeee77e18395ae401ab16abae5d15d6ed53"
+    },
+    "validation/literal-collisions.json": {
+      "bytes": 1680,
+      "sha256": "78787ab80865256dd22b4181efb987afcc3a6a2e24a691ac18448c044d6e0855"
+    },
+    "validation/optimizer-reproduction.json": {
+      "bytes": 1816,
+      "sha256": "ce79cd7779c8d647b9462a905bb63af43800edd0892467b0e6febc181073aafc"
+    },
+    "validation/round-007.json": {
+      "bytes": 28553,
+      "sha256": "6624c93bd6108d727993c0300aaed7e423f0c26ae3ed62cbf4adaa5d59d62578"
+    },
+    "validation/runtime.json": {
+      "bytes": 3281,
+      "sha256": "0cafc267f701fe0a903b2f03e942eb8600f28721664587cc5e4692c1c89e5cab"
+    },
+    "validation/source-and-index.json": {
+      "bytes": 18153,
+      "sha256": "e78bd738855723266a938b7e03ecc7abaad895ac2971cf2deb99316095a1d576"
+    }
+  }
+}

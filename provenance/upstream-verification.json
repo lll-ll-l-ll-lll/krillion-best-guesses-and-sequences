@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "verified_on": "2026-12-01",
+  "upstream_repository": "https://github.com/Microhx/krillion-answers",
+  "upstream_commit": "a944f7ee7e3888d372d25c1eeb592d3b1eebf5ff",
+  "upstream_generated_at": "2026-12-01T08:53:52.343Z",
+  "upstream_jsonl_gzip_url": "https://raw.githubusercontent.com/Microhx/krillion-answers/a944f7ee7e3888d372d25c1eeb592d3b1eebf5ff/data/krillion-answers.jsonl.gz",
+  "compressed_bytes": 22078051,
+  "compressed_sha256": "7c472dc91eabda6823657350b8057e84557f076f4463d5c2b2b7c4652a36bf63",
+  "source_counts": {
+    "official": 2751877,
+    "popularity": 15973
+  },
+  "retained_predicate": "source == official",
+  "retained_original_jsonl_bytes_and_order": true,
+  "filtered_official_bytes": 674936552,
+  "filtered_official_sha256": "9ae71de46997b48b8c1617f91b6a73e6254cdd63624c0cd5924df9a4f8b92557",
+  "verification": "Fetched pinned gzip in memory, verified compressed hash, decompressed and parsed every JSONL row, hashed retained original lines, matched the local filtered source hash exactly. No source data was changed or copied into the publication.",
+  "elapsed_seconds": 14.286300000036135
+}

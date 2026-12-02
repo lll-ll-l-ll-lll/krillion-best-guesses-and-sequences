@@ -1,0 +1,4 @@
+# Preserve the exact bytes of checksum-bound research artifacts on every OS.
+* -text
+*.bin -diff
+*.sqlite -diff

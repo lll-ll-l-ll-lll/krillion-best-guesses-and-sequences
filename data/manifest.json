@@ -1,0 +1,32 @@
+{
+  "format_version": 1,
+  "model_version": "global-deepcut-full-damerau-max8-v1",
+  "source_sha256": "9ae71de46997b48b8c1617f91b6a73e6254cdd63624c0cd5924df9a4f8b92557",
+  "index_identity": "3f8bd879194f6aea957956cf9c77e9d32aa50a54ff01468d37e63ac6d4e1b6fa",
+  "files": {
+    "data/index/targets.bin": {
+      "sha256": "eb01c59d6f92696324a32c63dac16c40635f4667fea6420cd0f614145f2e584c",
+      "bytes": 37678347
+    },
+    "data/index/memberships.bin": {
+      "sha256": "7463fb0a3131fe4fc0e98424627c6b347906c925edb73786d0019a6bb010be21",
+      "bytes": 9621376
+    },
+    "data/index/questions.json": {
+      "sha256": "ee40c587f17f9f1b055c79f61295e115c04bf8bdd3768dfd8254b22bb8bfba26",
+      "bytes": 479033
+    },
+    "data/index/metadata.json": {
+      "sha256": "07af2919d3bfaf443a0b1a6f5c13c022fb82131ac462df31c1c45dc687073c57",
+      "bytes": 14507
+    },
+    "data/coverage-cache.sqlite": {
+      "sha256": "b2039bcc7c4d17592aa5b4e819b02e98d9667afedb74ced475d95d793b16a055",
+      "bytes": 14589952
+    },
+    "results/best.json": {
+      "sha256": "f04c73b469a9d51a76492f444246d9c09b177165513e8ca806c9381d5100f094",
+      "bytes": 7798
+    }
+  }
+}

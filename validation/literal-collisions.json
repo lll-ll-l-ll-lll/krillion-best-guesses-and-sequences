@@ -1,0 +1,66 @@
+{
+  "status": "passed",
+  "created_utc": "2026-12-01T22:14:02.456311+00:00",
+  "source_sha256": "9ae71de46997b48b8c1617f91b6a73e6254cdd63624c0cd5924df9a4f8b92557",
+  "source_rows": 2751877,
+  "selected_strings": 7,
+  "queries": [
+    {
+      "raw": "campoons",
+      "pools": [
+        "outputs\\global-search-max8\\pool-round-007\\compact"
+      ],
+      "collisions": []
+    },
+    {
+      "raw": "chippers",
+      "pools": [
+        "outputs\\global-search-max8\\pool-round-007\\compact"
+      ],
+      "collisions": []
+    },
+    {
+      "raw": "colouros",
+      "pools": [
+        "outputs\\global-search-max8\\pool-round-007\\compact"
+      ],
+      "collisions": []
+    },
+    {
+      "raw": "maras",
+      "pools": [
+        "outputs\\global-search-max8\\pool-round-007\\compact"
+      ],
+      "collisions": []
+    },
+    {
+      "raw": "mares",
+      "pools": [
+        "outputs\\global-search-max8\\pool-round-007\\compact"
+      ],
+      "collisions": [
+        {
+          "qid": 702,
+          "answer": "mares",
+          "tier": "rare",
+          "prompt": "Name a word that could be in Wordle (5 letters)"
+        }
+      ]
+    },
+    {
+      "raw": "marlings",
+      "pools": [
+        "outputs\\global-search-max8\\pool-round-007\\compact"
+      ],
+      "collisions": []
+    },
+    {
+      "raw": "salas",
+      "pools": [
+        "outputs\\global-search-max8\\pool-round-007\\compact"
+      ],
+      "collisions": []
+    }
+  ],
+  "scope": "Exact original or lowercase-original non-Deepcut literal answers only. No fuzzy tie-breaking or unverified normalized-literal precedence is inferred."
+}

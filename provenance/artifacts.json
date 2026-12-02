@@ -1,0 +1,125 @@
+{
+  "purpose": "Map published research payloads to original workspace artifacts; original workspace itself is not included.",
+  "path_redaction": "Historical receipt references beginning original-workspace/ identify original locations, not promised files in this lean repository. Original and publication hashes are distinguished.",
+  "records": [
+    {
+      "original_workspace_path": "outputs/global-deepcut-max8/index/targets.bin",
+      "original_sha256": "eb01c59d6f92696324a32c63dac16c40635f4667fea6420cd0f614145f2e584c",
+      "published_path": "data/index/targets.bin",
+      "published_sha256": "eb01c59d6f92696324a32c63dac16c40635f4667fea6420cd0f614145f2e584c",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-deepcut-max8/index/memberships.bin",
+      "original_sha256": "7463fb0a3131fe4fc0e98424627c6b347906c925edb73786d0019a6bb010be21",
+      "published_path": "data/index/memberships.bin",
+      "published_sha256": "7463fb0a3131fe4fc0e98424627c6b347906c925edb73786d0019a6bb010be21",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-deepcut-max8/index/questions.json",
+      "original_sha256": "ee40c587f17f9f1b055c79f61295e115c04bf8bdd3768dfd8254b22bb8bfba26",
+      "published_path": "data/index/questions.json",
+      "published_sha256": "ee40c587f17f9f1b055c79f61295e115c04bf8bdd3768dfd8254b22bb8bfba26",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-deepcut-max8/index/metadata.json",
+      "original_sha256": "6b185aa0a953f453260ee562a4135f6656b241c2d51d1f4c0983c14178bca192",
+      "published_path": "data/index/metadata.json",
+      "published_sha256": "07af2919d3bfaf443a0b1a6f5c13c022fb82131ac462df31c1c45dc687073c57",
+      "transformation": "Machine-local workspace path prefixes replaced; numerical evidence unchanged."
+    },
+    {
+      "original_workspace_path": "outputs/global-deepcut-max8/coverage-cache.sqlite",
+      "original_sha256": "b2039bcc7c4d17592aa5b4e819b02e98d9667afedb74ced475d95d793b16a055",
+      "published_path": "data/coverage-cache.sqlite",
+      "published_sha256": "b2039bcc7c4d17592aa5b4e819b02e98d9667afedb74ced475d95d793b16a055",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/pool-round-007/compact/result.json",
+      "original_sha256": "5763369e1c03b52b957cef72b67a78277308b2793f766d0c17eb7a7ab6b273da",
+      "published_path": "results/pool-result.json",
+      "published_sha256": "57505a3bef8d82feaa810b8c3e65da27cba48e32c6cdf8b5bcc06864819699b8",
+      "transformation": "Machine-local workspace path prefixes replaced; numerical evidence unchanged."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/pool-round-007/compact/solver/result.json",
+      "original_sha256": "9b13d5f3e897d14e3c551f626369ae1e1b936ecf419f9d830e7f236e6431b1a5",
+      "published_path": "results/solver/result.json",
+      "published_sha256": "9b13d5f3e897d14e3c551f626369ae1e1b936ecf419f9d830e7f236e6431b1a5",
+      "transformation": "Machine-local workspace path prefixes replaced; numerical evidence unchanged."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/pool-round-007/compact/pricing.json",
+      "original_sha256": "1b1d59f3608f6976a3d3a4cdfdee4969cfebca89721080eed9de5f5da2714a26",
+      "published_path": "results/pricing.json",
+      "published_sha256": "1b1d59f3608f6976a3d3a4cdfdee4969cfebca89721080eed9de5f5da2714a26",
+      "transformation": "Machine-local workspace path prefixes replaced; numerical evidence unchanged."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/validation/round-007-cache-validation.json",
+      "original_sha256": "eda2a69eab1dd18bf15393ef5502fcf408a6a5e2c7717b3ee273c02d44394bbd",
+      "published_path": "validation/round-007.json",
+      "published_sha256": "6624c93bd6108d727993c0300aaed7e423f0c26ae3ed62cbf4adaa5d59d62578",
+      "transformation": "Machine-local workspace path prefixes replaced; numerical evidence unchanged."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/validation/literal-collisions-round-007.json",
+      "original_sha256": "78787ab80865256dd22b4181efb987afcc3a6a2e24a691ac18448c044d6e0855",
+      "published_path": "validation/literal-collisions.json",
+      "published_sha256": "78787ab80865256dd22b4181efb987afcc3a6a2e24a691ac18448c044d6e0855",
+      "transformation": "Machine-local workspace path prefixes replaced; numerical evidence unchanged."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/pool-round-007/compact/solver/solver.log",
+      "original_sha256": "7130ffb5703006106725a299804292b2f7354875c2d01a401930c5ffedbb396e",
+      "published_path": "results/solver/solver.log",
+      "published_sha256": "7130ffb5703006106725a299804292b2f7354875c2d01a401930c5ffedbb396e",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/pool-round-007/compact/pricing.weights.txt",
+      "original_sha256": "a14c21f911dc3d1c6e680db21b624778b36b25edc7ac383973aa9fa35c6b57ed",
+      "published_path": "results/pricing.weights.txt",
+      "published_sha256": "a14c21f911dc3d1c6e680db21b624778b36b25edc7ac383973aa9fa35c6b57ed",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-deepcut-max8/validation.json",
+      "original_sha256": "ad6270b364dbb0d5915ffc61a1c9e11956d10e1d50e46b2c67da730cd2f6256c",
+      "published_path": "validation/source-and-index.json",
+      "published_sha256": "e78bd738855723266a938b7e03ecc7abaad895ac2971cf2deb99316095a1d576",
+      "transformation": "Machine-local workspace path prefixes replaced; numerical evidence unchanged."
+    },
+    {
+      "original_workspace_path": "scripts/global_deepcut_scorer.rs",
+      "original_sha256": "03c49acd7e0e1ff64934ad185a7340f51e4cf67372b7940b2a2c78130b262764",
+      "published_path": "native/global_deepcut_scorer.rs",
+      "published_sha256": "03c49acd7e0e1ff64934ad185a7340f51e4cf67372b7940b2a2c78130b262764",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "scripts/optimize_global_candidate_pool.py",
+      "original_sha256": "8051ecd4f11e113b7119539442fd8e1d63ad905bea281d9844a88d652216da70",
+      "published_path": "scripts/optimize_global_candidate_pool.py",
+      "published_sha256": "9bf3bdb32a0705c0f4bd0efa274719224597c930a92aa21a324bc1736ff2799a",
+      "transformation": "Portable data paths/imports and exact logical-snapshot warm-start verification for the compact publication; optimization and ordering algorithms retained. Original full-snapshot identity validation remains supported."
+    },
+    {
+      "original_workspace_path": "scripts/optimize_coverage_groups.py",
+      "original_sha256": "59f1c3c721d449f54280a408436347d93669389249cd953e2c8a866ef879b5cf",
+      "published_path": "scripts/optimize_coverage_groups.py",
+      "published_sha256": "2ee81500af5271940cdb270004d4831f81d5732b97e8176f547b46c8642f8a26",
+      "transformation": "Portable data paths/imports; unused historical helper CLIs removed. Optimization and ordering algorithms retained."
+    },
+    {
+      "original_workspace_path": "scripts/order_optimized_sequence.py",
+      "original_sha256": "a27e527b949df6d749b785440287843fa0d81e0061a55682f6a77fdb92968051",
+      "published_path": "scripts/order_optimized_sequence.py",
+      "published_sha256": "f7622dd2e4d1f461c2392d9b265ad2457b36453a92aa9802ccb841125e01201f",
+      "transformation": "Portable data paths/imports; unused historical helper CLIs removed. Optimization and ordering algorithms retained."
+    }
+  ]
+}
