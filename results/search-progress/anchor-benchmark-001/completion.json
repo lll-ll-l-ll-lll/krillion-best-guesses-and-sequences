@@ -1,0 +1,66 @@
+{
+  "status": "completed_and_independently_audited_bounded_benchmark",
+  "created_utc": "2026-12-02T06:15:27.516397+00:00",
+  "source_sha256": "9ae71de46997b48b8c1617f91b6a73e6254cdd63624c0cd5924df9a4f8b92557",
+  "index_identity": "3f8bd879194f6aea957956cf9c77e9d32aa50a54ff01468d37e63ac6d4e1b6fa",
+  "model_version": "global-deepcut-full-damerau-max8-v1",
+  "evidence": [
+    {
+      "path": "outputs/global-search-max8/anchor-benchmark-001/plan.json",
+      "sha256": "3ebc5cf35d432d3bfcc81e7f7b0d6c40ef7407f49f42554ca5e5f5c2cd8deaf8"
+    },
+    {
+      "path": "outputs/global-search-max8/anchor-benchmark-001/inputs/manifest.json",
+      "sha256": "1bd6255dfd315b258f2fe1a1b1a77f59d825ed1c3a120aa3b2661909ffe68fb2"
+    },
+    {
+      "path": "outputs/global-search-max8/anchor-benchmark-001/result.json",
+      "sha256": "a022909feaa7d8f4d7cb461b5a9b9130d27addc64a5ba25c3fb8378a8fced11a"
+    },
+    {
+      "path": "outputs/global-search-max8/anchor-benchmark-001/analysis.json",
+      "sha256": "fdb8da058c2cfd389995c05664e4d04ff6065a1e52c84690bf9b8c7a197bc99c"
+    },
+    {
+      "path": "outputs/global-search-max8/anchor-benchmark-001/validation/inputs-independent.json",
+      "sha256": "304edd5e880d08736cd4f934ef3bfd7ca0c9de36582e448c21456556faa7b229"
+    },
+    {
+      "path": "outputs/global-search-max8/anchor-benchmark-001/validation/generator-independent.json",
+      "sha256": "a8c9172830735dc10956b594284819787e8d23b121d30ec649eae5b8ffa2611a"
+    },
+    {
+      "path": "outputs/global-search-max8/anchor-benchmark-001/validation/native-generator-tests.json",
+      "sha256": "a1eb5c629975fa4a6a0eafb4d8a8c2cd491976873c6c9dcfe34aa06bc7ec8d3d"
+    },
+    {
+      "path": "outputs/global-search-max8/anchor-benchmark-001/validation/production-independent.json",
+      "sha256": "88dacf98d4c1695871920c62f6560525b1c85787b4d6c53902d458ad4fbbdb31"
+    },
+    {
+      "path": "outputs/global-search-max8/anchor-benchmark-001/validation/analysis-independent.json",
+      "sha256": "681ffbab779e57c727654481eb0da7a24c06be38f1476eb1efc24544a01eec81"
+    }
+  ],
+  "measured_cases": 20,
+  "sampled_inputs_globally_scored": 2202,
+  "independently_rescored_full_masks": 67,
+  "sample_safe_rejections": 1897,
+  "sample_rejection_fraction": 0.8614895549500454,
+  "sample_retained_for_full_scoring": 305,
+  "recommendation": "Do not scale naive enumeration plus global scoring of every variant. Next benchmark selected-bank generation with certified pre-scoring pruning and bounded cross-anchor reuse.",
+  "next_filtered_pipeline_implemented": false,
+  "full_rollout_started": false,
+  "new_global_bound_produced": false,
+  "best_verified_single": {
+    "raw": "maras",
+    "coverage": 154,
+    "denominator": 993
+  },
+  "certified_global_upper_bound_unchanged": 758,
+  "global_optimality_proven": false,
+  "full_variant_archive_saved": false,
+  "shared_cache_modified": false,
+  "published_github_snapshot_updated": false,
+  "scope": "Completed engineering benchmark, not completed global optimization. Aggregate per-anchor candidate counts may overlap; capped samples do not represent unvisited candidates. Independent full-score audit covers67inputs, not every sampled query."
+}

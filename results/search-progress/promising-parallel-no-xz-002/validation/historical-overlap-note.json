@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "created_utc": "2026-12-02T19:02:33.570846+00:00",
+  "prior_receipt": {
+    "path": "original-workspace\\outputs\\global-search-max8\\anchor-benchmark-001\\result.json",
+    "sha256": "a022909feaa7d8f4d7cb461b5a9b9130d27addc64a5ba25c3fb8378a8fced11a"
+  },
+  "prior_field": "controls[1]",
+  "current_result": {
+    "path": "original-workspace\\outputs\\global-search-max8\\promising-parallel-no-xz-002\\result.json",
+    "sha256": "803fbc04ff1083f6122c8e93f4d15cbbd0c4a92c1d07d94f053d531b5fec3dba"
+  },
+  "current_field": "batch_best",
+  "generation": {
+    "path": "original-workspace\\outputs\\global-search-max8\\promising-parallel-no-xz-002\\generation.json",
+    "sha256": "f58c4d93f2fa779e8bc03334f5dbcd0bcb182871dfb4bf3ef24f99be3f59fad1"
+  },
+  "known_overlap": {
+    "raw": "marianas",
+    "core": "mariana",
+    "budget": 2,
+    "coverage_count": 149,
+    "matched_target_count": 316
+  },
+  "full_prompt_masks_identical": true,
+  "absent_from_all_three_pinned_prior_caches": true,
+  "historical_results_only_artifacts_censused": false,
+  "scope": "This pins one known prior result, marianas149, that was saved outside the three caches used for novelty exclusion. The current batch is new to those pinned cache key sets; it is not established to consist of10000 never-before-evaluated inputs across all project history. No claim is made about the number of additional overlaps. No new scoring or cache mutation was performed."
+}

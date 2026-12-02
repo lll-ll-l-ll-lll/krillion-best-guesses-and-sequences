@@ -1,0 +1,605 @@
+{
+  "status": "passed",
+  "recorded_utc": "2026-12-02T19:18:20.290835+00:00",
+  "scope": "Three previously evaluated explicit inputs only; no candidate discovery or batch search. Published adapter uses all seven workers and bundled full index with freshly compiled published native source.",
+  "workers": 7,
+  "input_count": 3,
+  "checks": [
+    {
+      "raw": "maras",
+      "coverage_count": 154,
+      "matched_target_count": 130,
+      "prompt_mask_sha256": "91ec1b65fc13f2aaac8db35055fd850d292ccc67bc89a7382f4ecfd2617684cb",
+      "portable_independent_full_index_method": "rapidfuzz_unrestricted_damerau"
+    },
+    {
+      "raw": "marianas",
+      "coverage_count": 149,
+      "matched_target_count": 316,
+      "prompt_mask_sha256": "0dd6660df5fa32d117425a0787f0eb3ed47f13f46c43c9494edd578a67e1378a",
+      "portable_independent_full_index_method": "rapidfuzz_unrestricted_damerau"
+    },
+    {
+      "raw": "james",
+      "coverage_count": 64,
+      "matched_target_count": 49,
+      "prompt_mask_sha256": "7792acfb8bbae79c188ae04d1e91b4e00c28888028d471831e88026f0fa682b2",
+      "portable_independent_full_index_method": "rapidfuzz_unrestricted_damerau"
+    }
+  ],
+  "adapter_elapsed_seconds": 3.016918200068176,
+  "native_sha256": "16dce6231cbae8e9cd531d4d73ccbe8381bdc908f4d375f40e5977a6cd65bf72",
+  "compiler": "rustc 1.99.1 (58cf8f9c3 2026-10-13)",
+  "adapter_stdout": "{\"status\": \"complete\", \"scored\": 3, \"elapsed_seconds\": 2.636476800078526, \"output\": \"temporary/scores\"}\n",
+  "adapter_stderr": "",
+  "adapter_tests": {
+    "status": "passed",
+    "tests_run": 5,
+    "stdout": "",
+    "stderr": "test_cleanup_failure_never_claims_completion (test_publication_adapter.AdapterTests.test_cleanup_failure_never_claims_completion) ... ok\ntest_equivalent_key_deduplication_retains_distinct_budgets (test_publication_adapter.AdapterTests.test_equivalent_key_deduplication_retains_distinct_budgets) ... ok\ntest_failed_call_has_no_chunk_or_false_completion (test_publication_adapter.AdapterTests.test_failed_call_has_no_chunk_or_false_completion) ... ok\ntest_invalid_input_precedes_output_and_process_creation (test_publication_adapter.AdapterTests.test_invalid_input_precedes_output_and_process_creation) ... ok\ntest_malformed_mask_is_rejected_before_chunk_write (test_publication_adapter.AdapterTests.test_malformed_mask_is_rejected_before_chunk_write) ... ok\n\n----------------------------------------------------------------------\nRan 5 tests in 0.230s\n\nOK\n"
+  },
+  "pool_shutdown": {
+    "pool_version": "persistent-deepcut-pool-v1",
+    "workers": 7,
+    "task_size": 32,
+    "worker_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "python_pids": [
+      11760,
+      23708,
+      18288,
+      19420,
+      18160,
+      17380,
+      21908
+    ],
+    "native_pids": [
+      12588,
+      23116,
+      24440,
+      18992,
+      7856,
+      14360,
+      23772
+    ],
+    "startup_seconds": 2.4622011000756174,
+    "scoring_seconds": 0.034269000054337084,
+    "lifetime_seconds": 2.6216857000254095,
+    "score_call_count": 1,
+    "successful_call_count": 1,
+    "failed_call_count": 0,
+    "returned_query_count": 3,
+    "query_count": 3,
+    "task_count": 1,
+    "available_ram_bytes_before": 6400397312,
+    "required_available_ram_bytes": 4179623936,
+    "closed": true,
+    "broken": false,
+    "identity": {
+      "source_sha256": "9ae71de46997b48b8c1617f91b6a73e6254cdd63624c0cd5924df9a4f8b92557",
+      "index_identity": "3f8bd879194f6aea957956cf9c77e9d32aa50a54ff01468d37e63ac6d4e1b6fa",
+      "model_version": "global-deepcut-full-damerau-max8-v1",
+      "rules": {
+        "normalization": "Apply once: strip outer whitespace, lowercase, remove leading whole-word the followed by whitespace, remove all whitespace, remove one final s.",
+        "distance": "Unrestricted Damerau-Levenshtein, unit insertion/deletion/substitution/adjacent transposition, including mixed edits.",
+        "allowance": "Raw Unicode codepoints: lengths1-4=>0,5-7=>1,8=>2.",
+        "raw_length_limit": 8,
+        "target_tier": "deepcut",
+        "source": "official only",
+        "coverage": "Count a prompt once if any indexed Deep-cut target matches.",
+        "compact": "Raw input is lowercase and contains no whitespace.",
+        "ideal_normalization": "Allow case, The and whitespace; ignored characters count toward raw length. Padding behavior is conditional, not live verified.",
+        "aliases": "No inferred aliases.",
+        "index_scope": "All normalized Deep-cut targets, with no target-length truncation. This preserves Unicode lowercase expansions."
+      },
+      "engine_sha256": "16dce6231cbae8e9cd531d4d73ccbe8381bdc908f4d375f40e5977a6cd65bf72",
+      "prompt_count": 993,
+      "max_raw_length": 8
+    },
+    "bindings": {
+      "index_metadata": {
+        "path": "data/index/metadata.json",
+        "sha256": "07af2919d3bfaf443a0b1a6f5c13c022fb82131ac462df31c1c45dc687073c57"
+      },
+      "native": {
+        "path": "temporary/global_deepcut_scorer.exe",
+        "sha256": "16dce6231cbae8e9cd531d4d73ccbe8381bdc908f4d375f40e5977a6cd65bf72"
+      },
+      "index_files": {
+        "targets.bin": {
+          "path": "data/index/targets.bin",
+          "sha256": "eb01c59d6f92696324a32c63dac16c40635f4667fea6420cd0f614145f2e584c"
+        },
+        "memberships.bin": {
+          "path": "data/index/memberships.bin",
+          "sha256": "7463fb0a3131fe4fc0e98424627c6b347906c925edb73786d0019a6bb010be21"
+        },
+        "questions.json": {
+          "path": "data/index/questions.json",
+          "sha256": "ee40c587f17f9f1b055c79f61295e115c04bf8bdd3768dfd8254b22bb8bfba26"
+        }
+      }
+    },
+    "worker_stats": [
+      {
+        "worker_id": 0,
+        "python_pid": 11760,
+        "native_pid": 12588,
+        "ready": {
+          "event": "ready",
+          "worker_id": 0,
+          "python_pid": 11760,
+          "native_pid": 12588,
+          "identity": {
+            "source_sha256": "9ae71de46997b48b8c1617f91b6a73e6254cdd63624c0cd5924df9a4f8b92557",
+            "index_identity": "3f8bd879194f6aea957956cf9c77e9d32aa50a54ff01468d37e63ac6d4e1b6fa",
+            "model_version": "global-deepcut-full-damerau-max8-v1",
+            "rules": {
+              "aliases": "No inferred aliases.",
+              "allowance": "Raw Unicode codepoints: lengths1-4=>0,5-7=>1,8=>2.",
+              "compact": "Raw input is lowercase and contains no whitespace.",
+              "coverage": "Count a prompt once if any indexed Deep-cut target matches.",
+              "distance": "Unrestricted Damerau-Levenshtein, unit insertion/deletion/substitution/adjacent transposition, including mixed edits.",
+              "ideal_normalization": "Allow case, The and whitespace; ignored characters count toward raw length. Padding behavior is conditional, not live verified.",
+              "index_scope": "All normalized Deep-cut targets, with no target-length truncation. This preserves Unicode lowercase expansions.",
+              "normalization": "Apply once: strip outer whitespace, lowercase, remove leading whole-word the followed by whitespace, remove all whitespace, remove one final s.",
+              "raw_length_limit": 8,
+              "source": "official only",
+              "target_tier": "deepcut"
+            },
+            "engine_sha256": "16dce6231cbae8e9cd531d4d73ccbe8381bdc908f4d375f40e5977a6cd65bf72",
+            "prompt_count": 993,
+            "max_raw_length": 8
+          },
+          "native_ready": {
+            "ready": true,
+            "target_count": 2212709,
+            "normalized_codepoints": 33036092,
+            "length_buckets": 163,
+            "load_seconds": 0.8028724,
+            "estimated_index_payload_bytes": 274102272
+          },
+          "load_seconds": 1.9189470000565052,
+          "native_startup_seconds": 1.7865802999585867,
+          "private_metadata_only": true
+        },
+        "query_count": 3,
+        "task_count": 1,
+        "python_cpu_seconds": 0.0,
+        "task_wall_seconds": 0.03320079995319247,
+        "native_cpu_seconds": 0.59375,
+        "native_startup_cpu_seconds": 0.515625,
+        "native_scoring_cpu_seconds": 0.078125,
+        "cleanup": {
+          "forced": false,
+          "python_exited": true,
+          "python_exitcode": 0,
+          "native_exited": true
+        }
+      },
+      {
+        "worker_id": 1,
+        "python_pid": 23708,
+        "native_pid": 23116,
+        "ready": {
+          "event": "ready",
+          "worker_id": 1,
+          "python_pid": 23708,
+          "native_pid": 23116,
+          "identity": {
+            "source_sha256": "9ae71de46997b48b8c1617f91b6a73e6254cdd63624c0cd5924df9a4f8b92557",
+            "index_identity": "3f8bd879194f6aea957956cf9c77e9d32aa50a54ff01468d37e63ac6d4e1b6fa",
+            "model_version": "global-deepcut-full-damerau-max8-v1",
+            "rules": {
+              "aliases": "No inferred aliases.",
+              "allowance": "Raw Unicode codepoints: lengths1-4=>0,5-7=>1,8=>2.",
+              "compact": "Raw input is lowercase and contains no whitespace.",
+              "coverage": "Count a prompt once if any indexed Deep-cut target matches.",
+              "distance": "Unrestricted Damerau-Levenshtein, unit insertion/deletion/substitution/adjacent transposition, including mixed edits.",
+              "ideal_normalization": "Allow case, The and whitespace; ignored characters count toward raw length. Padding behavior is conditional, not live verified.",
+              "index_scope": "All normalized Deep-cut targets, with no target-length truncation. This preserves Unicode lowercase expansions.",
+              "normalization": "Apply once: strip outer whitespace, lowercase, remove leading whole-word the followed by whitespace, remove all whitespace, remove one final s.",
+              "raw_length_limit": 8,
+              "source": "official only",
+              "target_tier": "deepcut"
+            },
+            "engine_sha256": "16dce6231cbae8e9cd531d4d73ccbe8381bdc908f4d375f40e5977a6cd65bf72",
+            "prompt_count": 993,
+            "max_raw_length": 8
+          },
+          "native_ready": {
+            "ready": true,
+            "target_count": 2212709,
+            "normalized_codepoints": 33036092,
+            "length_buckets": 163,
+            "load_seconds": 0.8538815,
+            "estimated_index_payload_bytes": 274102272
+          },
+          "load_seconds": 1.9289624999510124,
+          "native_startup_seconds": 1.8177544000791386,
+          "private_metadata_only": true
+        },
+        "query_count": 0,
+        "task_count": 0,
+        "python_cpu_seconds": 0.0,
+        "task_wall_seconds": 0.0,
+        "native_cpu_seconds": 0.453125,
+        "native_startup_cpu_seconds": 0.4375,
+        "native_scoring_cpu_seconds": 0.015625,
+        "cleanup": {
+          "forced": false,
+          "python_exited": true,
+          "python_exitcode": 0,
+          "native_exited": true
+        }
+      },
+      {
+        "worker_id": 2,
+        "python_pid": 18288,
+        "native_pid": 24440,
+        "ready": {
+          "event": "ready",
+          "worker_id": 2,
+          "python_pid": 18288,
+          "native_pid": 24440,
+          "identity": {
+            "source_sha256": "9ae71de46997b48b8c1617f91b6a73e6254cdd63624c0cd5924df9a4f8b92557",
+            "index_identity": "3f8bd879194f6aea957956cf9c77e9d32aa50a54ff01468d37e63ac6d4e1b6fa",
+            "model_version": "global-deepcut-full-damerau-max8-v1",
+            "rules": {
+              "aliases": "No inferred aliases.",
+              "allowance": "Raw Unicode codepoints: lengths1-4=>0,5-7=>1,8=>2.",
+              "compact": "Raw input is lowercase and contains no whitespace.",
+              "coverage": "Count a prompt once if any indexed Deep-cut target matches.",
+              "distance": "Unrestricted Damerau-Levenshtein, unit insertion/deletion/substitution/adjacent transposition, including mixed edits.",
+              "ideal_normalization": "Allow case, The and whitespace; ignored characters count toward raw length. Padding behavior is conditional, not live verified.",
+              "index_scope": "All normalized Deep-cut targets, with no target-length truncation. This preserves Unicode lowercase expansions.",
+              "normalization": "Apply once: strip outer whitespace, lowercase, remove leading whole-word the followed by whitespace, remove all whitespace, remove one final s.",
+              "raw_length_limit": 8,
+              "source": "official only",
+              "target_tier": "deepcut"
+            },
+            "engine_sha256": "16dce6231cbae8e9cd531d4d73ccbe8381bdc908f4d375f40e5977a6cd65bf72",
+            "prompt_count": 993,
+            "max_raw_length": 8
+          },
+          "native_ready": {
+            "ready": true,
+            "target_count": 2212709,
+            "normalized_codepoints": 33036092,
+            "length_buckets": 163,
+            "load_seconds": 0.7649943,
+            "estimated_index_payload_bytes": 274102272
+          },
+          "load_seconds": 1.8415703000500798,
+          "native_startup_seconds": 1.713706500013359,
+          "private_metadata_only": true
+        },
+        "query_count": 0,
+        "task_count": 0,
+        "python_cpu_seconds": 0.0,
+        "task_wall_seconds": 0.0,
+        "native_cpu_seconds": 0.515625,
+        "native_startup_cpu_seconds": 0.484375,
+        "native_scoring_cpu_seconds": 0.03125,
+        "cleanup": {
+          "forced": false,
+          "python_exited": true,
+          "python_exitcode": 0,
+          "native_exited": true
+        }
+      },
+      {
+        "worker_id": 3,
+        "python_pid": 19420,
+        "native_pid": 18992,
+        "ready": {
+          "event": "ready",
+          "worker_id": 3,
+          "python_pid": 19420,
+          "native_pid": 18992,
+          "identity": {
+            "source_sha256": "9ae71de46997b48b8c1617f91b6a73e6254cdd63624c0cd5924df9a4f8b92557",
+            "index_identity": "3f8bd879194f6aea957956cf9c77e9d32aa50a54ff01468d37e63ac6d4e1b6fa",
+            "model_version": "global-deepcut-full-damerau-max8-v1",
+            "rules": {
+              "aliases": "No inferred aliases.",
+              "allowance": "Raw Unicode codepoints: lengths1-4=>0,5-7=>1,8=>2.",
+              "compact": "Raw input is lowercase and contains no whitespace.",
+              "coverage": "Count a prompt once if any indexed Deep-cut target matches.",
+              "distance": "Unrestricted Damerau-Levenshtein, unit insertion/deletion/substitution/adjacent transposition, including mixed edits.",
+              "ideal_normalization": "Allow case, The and whitespace; ignored characters count toward raw length. Padding behavior is conditional, not live verified.",
+              "index_scope": "All normalized Deep-cut targets, with no target-length truncation. This preserves Unicode lowercase expansions.",
+              "normalization": "Apply once: strip outer whitespace, lowercase, remove leading whole-word the followed by whitespace, remove all whitespace, remove one final s.",
+              "raw_length_limit": 8,
+              "source": "official only",
+              "target_tier": "deepcut"
+            },
+            "engine_sha256": "16dce6231cbae8e9cd531d4d73ccbe8381bdc908f4d375f40e5977a6cd65bf72",
+            "prompt_count": 993,
+            "max_raw_length": 8
+          },
+          "native_ready": {
+            "ready": true,
+            "target_count": 2212709,
+            "normalized_codepoints": 33036092,
+            "length_buckets": 163,
+            "load_seconds": 0.7715262,
+            "estimated_index_payload_bytes": 274102272
+          },
+          "load_seconds": 1.8335797000909224,
+          "native_startup_seconds": 1.711625500000082,
+          "private_metadata_only": true
+        },
+        "query_count": 0,
+        "task_count": 0,
+        "python_cpu_seconds": 0.0,
+        "task_wall_seconds": 0.0,
+        "native_cpu_seconds": 0.640625,
+        "native_startup_cpu_seconds": 0.609375,
+        "native_scoring_cpu_seconds": 0.03125,
+        "cleanup": {
+          "forced": false,
+          "python_exited": true,
+          "python_exitcode": 0,
+          "native_exited": true
+        }
+      },
+      {
+        "worker_id": 4,
+        "python_pid": 18160,
+        "native_pid": 7856,
+        "ready": {
+          "event": "ready",
+          "worker_id": 4,
+          "python_pid": 18160,
+          "native_pid": 7856,
+          "identity": {
+            "source_sha256": "9ae71de46997b48b8c1617f91b6a73e6254cdd63624c0cd5924df9a4f8b92557",
+            "index_identity": "3f8bd879194f6aea957956cf9c77e9d32aa50a54ff01468d37e63ac6d4e1b6fa",
+            "model_version": "global-deepcut-full-damerau-max8-v1",
+            "rules": {
+              "aliases": "No inferred aliases.",
+              "allowance": "Raw Unicode codepoints: lengths1-4=>0,5-7=>1,8=>2.",
+              "compact": "Raw input is lowercase and contains no whitespace.",
+              "coverage": "Count a prompt once if any indexed Deep-cut target matches.",
+              "distance": "Unrestricted Damerau-Levenshtein, unit insertion/deletion/substitution/adjacent transposition, including mixed edits.",
+              "ideal_normalization": "Allow case, The and whitespace; ignored characters count toward raw length. Padding behavior is conditional, not live verified.",
+              "index_scope": "All normalized Deep-cut targets, with no target-length truncation. This preserves Unicode lowercase expansions.",
+              "normalization": "Apply once: strip outer whitespace, lowercase, remove leading whole-word the followed by whitespace, remove all whitespace, remove one final s.",
+              "raw_length_limit": 8,
+              "source": "official only",
+              "target_tier": "deepcut"
+            },
+            "engine_sha256": "16dce6231cbae8e9cd531d4d73ccbe8381bdc908f4d375f40e5977a6cd65bf72",
+            "prompt_count": 993,
+            "max_raw_length": 8
+          },
+          "native_ready": {
+            "ready": true,
+            "target_count": 2212709,
+            "normalized_codepoints": 33036092,
+            "length_buckets": 163,
+            "load_seconds": 0.7545325,
+            "estimated_index_payload_bytes": 274102272
+          },
+          "load_seconds": 1.796919499989599,
+          "native_startup_seconds": 1.6940100999781862,
+          "private_metadata_only": true
+        },
+        "query_count": 0,
+        "task_count": 0,
+        "python_cpu_seconds": 0.0,
+        "task_wall_seconds": 0.0,
+        "native_cpu_seconds": 0.578125,
+        "native_startup_cpu_seconds": 0.546875,
+        "native_scoring_cpu_seconds": 0.03125,
+        "cleanup": {
+          "forced": false,
+          "python_exited": true,
+          "python_exitcode": 0,
+          "native_exited": true
+        }
+      },
+      {
+        "worker_id": 5,
+        "python_pid": 17380,
+        "native_pid": 14360,
+        "ready": {
+          "event": "ready",
+          "worker_id": 5,
+          "python_pid": 17380,
+          "native_pid": 14360,
+          "identity": {
+            "source_sha256": "9ae71de46997b48b8c1617f91b6a73e6254cdd63624c0cd5924df9a4f8b92557",
+            "index_identity": "3f8bd879194f6aea957956cf9c77e9d32aa50a54ff01468d37e63ac6d4e1b6fa",
+            "model_version": "global-deepcut-full-damerau-max8-v1",
+            "rules": {
+              "aliases": "No inferred aliases.",
+              "allowance": "Raw Unicode codepoints: lengths1-4=>0,5-7=>1,8=>2.",
+              "compact": "Raw input is lowercase and contains no whitespace.",
+              "coverage": "Count a prompt once if any indexed Deep-cut target matches.",
+              "distance": "Unrestricted Damerau-Levenshtein, unit insertion/deletion/substitution/adjacent transposition, including mixed edits.",
+              "ideal_normalization": "Allow case, The and whitespace; ignored characters count toward raw length. Padding behavior is conditional, not live verified.",
+              "index_scope": "All normalized Deep-cut targets, with no target-length truncation. This preserves Unicode lowercase expansions.",
+              "normalization": "Apply once: strip outer whitespace, lowercase, remove leading whole-word the followed by whitespace, remove all whitespace, remove one final s.",
+              "raw_length_limit": 8,
+              "source": "official only",
+              "target_tier": "deepcut"
+            },
+            "engine_sha256": "16dce6231cbae8e9cd531d4d73ccbe8381bdc908f4d375f40e5977a6cd65bf72",
+            "prompt_count": 993,
+            "max_raw_length": 8
+          },
+          "native_ready": {
+            "ready": true,
+            "target_count": 2212709,
+            "normalized_codepoints": 33036092,
+            "length_buckets": 163,
+            "load_seconds": 0.8057874,
+            "estimated_index_payload_bytes": 274102272
+          },
+          "load_seconds": 1.864369299961254,
+          "native_startup_seconds": 1.7465641000308096,
+          "private_metadata_only": true
+        },
+        "query_count": 0,
+        "task_count": 0,
+        "python_cpu_seconds": 0.0,
+        "task_wall_seconds": 0.0,
+        "native_cpu_seconds": 0.53125,
+        "native_startup_cpu_seconds": 0.484375,
+        "native_scoring_cpu_seconds": 0.046875,
+        "cleanup": {
+          "forced": false,
+          "python_exited": true,
+          "python_exitcode": 0,
+          "native_exited": true
+        }
+      },
+      {
+        "worker_id": 6,
+        "python_pid": 21908,
+        "native_pid": 23772,
+        "ready": {
+          "event": "ready",
+          "worker_id": 6,
+          "python_pid": 21908,
+          "native_pid": 23772,
+          "identity": {
+            "source_sha256": "9ae71de46997b48b8c1617f91b6a73e6254cdd63624c0cd5924df9a4f8b92557",
+            "index_identity": "3f8bd879194f6aea957956cf9c77e9d32aa50a54ff01468d37e63ac6d4e1b6fa",
+            "model_version": "global-deepcut-full-damerau-max8-v1",
+            "rules": {
+              "aliases": "No inferred aliases.",
+              "allowance": "Raw Unicode codepoints: lengths1-4=>0,5-7=>1,8=>2.",
+              "compact": "Raw input is lowercase and contains no whitespace.",
+              "coverage": "Count a prompt once if any indexed Deep-cut target matches.",
+              "distance": "Unrestricted Damerau-Levenshtein, unit insertion/deletion/substitution/adjacent transposition, including mixed edits.",
+              "ideal_normalization": "Allow case, The and whitespace; ignored characters count toward raw length. Padding behavior is conditional, not live verified.",
+              "index_scope": "All normalized Deep-cut targets, with no target-length truncation. This preserves Unicode lowercase expansions.",
+              "normalization": "Apply once: strip outer whitespace, lowercase, remove leading whole-word the followed by whitespace, remove all whitespace, remove one final s.",
+              "raw_length_limit": 8,
+              "source": "official only",
+              "target_tier": "deepcut"
+            },
+            "engine_sha256": "16dce6231cbae8e9cd531d4d73ccbe8381bdc908f4d375f40e5977a6cd65bf72",
+            "prompt_count": 993,
+            "max_raw_length": 8
+          },
+          "native_ready": {
+            "ready": true,
+            "target_count": 2212709,
+            "normalized_codepoints": 33036092,
+            "length_buckets": 163,
+            "load_seconds": 0.7966848,
+            "estimated_index_payload_bytes": 274102272
+          },
+          "load_seconds": 1.8353713999968022,
+          "native_startup_seconds": 1.7533399000531062,
+          "private_metadata_only": true
+        },
+        "query_count": 0,
+        "task_count": 0,
+        "python_cpu_seconds": 0.0,
+        "task_wall_seconds": 0.0,
+        "native_cpu_seconds": 0.484375,
+        "native_startup_cpu_seconds": 0.4375,
+        "native_scoring_cpu_seconds": 0.046875,
+        "cleanup": {
+          "forced": false,
+          "python_exited": true,
+          "python_exitcode": 0,
+          "native_exited": true
+        }
+      }
+    ],
+    "last_call": {
+      "call_id": 1,
+      "status": "complete",
+      "input_count": 3,
+      "returned_query_count": 3,
+      "task_count": 1,
+      "completed_task_count": 1,
+      "elapsed_seconds": 0.034269000054337084,
+      "error": null,
+      "workers": [
+        {
+          "worker_id": 0,
+          "query_count": 3,
+          "task_count": 1
+        },
+        {
+          "worker_id": 1,
+          "query_count": 0,
+          "task_count": 0
+        },
+        {
+          "worker_id": 2,
+          "query_count": 0,
+          "task_count": 0
+        },
+        {
+          "worker_id": 3,
+          "query_count": 0,
+          "task_count": 0
+        },
+        {
+          "worker_id": 4,
+          "query_count": 0,
+          "task_count": 0
+        },
+        {
+          "worker_id": 5,
+          "query_count": 0,
+          "task_count": 0
+        },
+        {
+          "worker_id": 6,
+          "query_count": 0,
+          "task_count": 0
+        }
+      ]
+    },
+    "cleanup_policy": "owned Windows job per worker; retained native handles",
+    "cpu_semantics": "native_cpu_seconds includes startup; native_scoring_cpu_seconds subtracts readiness baseline; python_cpu_seconds covers completed tasks only",
+    "query_count_semantics": "completed native queries, including discarded failed-call work; no memoization"
+  },
+  "bindings": {
+    "research\\code\\score_with_workers.py": {
+      "sha256": "ede2865727fd46c0ae8d6a613b99fbd5dec1f834272360503c54f8b9e4798a3a",
+      "bytes": 8954
+    },
+    "research\\code\\run_focused_tests.py": {
+      "sha256": "5c9151b2874cf2940433eea005498f1ebc2384a734a6be04dfac3f156542a520",
+      "bytes": 1222
+    },
+    "research\\code\\test_publication_adapter.py": {
+      "sha256": "d2617c3348805f3a2be7b9f4feaedca63b7550df34917bf0b355d14054c1db8f",
+      "bytes": 4805
+    },
+    "research\\code\\original\\scripts\\persistent_deepcut_pool.py": {
+      "sha256": "dfae3c4264895ab118b68433331f3b0a9c28d765e0d9d7dc17974537ece3483e",
+      "bytes": 27100
+    },
+    "research\\code\\original\\scripts\\global_deepcut_scorer.rs": {
+      "sha256": "03c49acd7e0e1ff64934ad185a7340f51e4cf67372b7940b2a2c78130b262764",
+      "bytes": 14822
+    },
+    "data\\index\\metadata.json": {
+      "sha256": "07af2919d3bfaf443a0b1a6f5c13c022fb82131ac462df31c1c45dc687073c57",
+      "bytes": 14507
+    }
+  },
+  "publication_path_redactions": {
+    "prior_receipt_sha256": "ef9d7c8bd273439487ed9bd8033aaeffb3da575b143a08cdc5e41fef922c94a0",
+    "description": "Machine-local user, checkout and temporary-output paths replaced by repository-relative or descriptive placeholders. Numeric results and test outcomes unchanged."
+  }
+}

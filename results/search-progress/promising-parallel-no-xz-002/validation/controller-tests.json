@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "tests_run": 5,
+  "elapsed_seconds": 2.082,
+  "bindings": {
+    "scripts/run_parallel_promising_batch.py": "f606f0deda925455f991fecc4e98426a14364e6b566515e587229a07568fa039",
+    "scripts/test_parallel_promising_batch.py": "f3dae2f5016996bf8cce25af7c173bd466640336f84c2a0100ae7ca056d54e6f",
+    "scripts/persistent_deepcut_pool.py": "dfae3c4264895ab118b68433331f3b0a9c28d765e0d9d7dc17974537ece3483e",
+    "scripts/anchor_score_cache.py": "ac2bf4b8d4a12ce743be5e724e169a8f3a84d9b54774222b41acd6ae34ffd937",
+    "scripts/run_positional_candidate_pilot.py": "a07df228c50439048ae53804d1e164ee516edd076d61f9fbc81194893339435b"
+  },
+  "scope": "Real central SQLite with an injected worker pool: one persistent pool across chunks; timeout/resume preserves old committed chunk; partial central validation failure leaves100 valid cached rows reusable without false checkpoint; exact masks and worker provenance checked; no unplanned eighth native scorer; pool still closes if cache.close raises."
+}

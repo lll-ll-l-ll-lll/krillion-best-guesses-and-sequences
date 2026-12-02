@@ -1,0 +1,199 @@
+{
+  "bindings": {
+    "feature_model": {
+      "bytes": 5780081,
+      "path": "original-workspace\\outputs\\global-search-max8\\positional-candidates-no-xz-001\\feature-model.json",
+      "sha256": "fe2797850348a626b0dd775456f96eedfe64ae773f66cb7d1f419717ebd7dfe8"
+    },
+    "implementation": {
+      "bytes": 22787,
+      "path": "original-workspace\\scripts\\build_positional_candidate_pilot.py",
+      "sha256": "894672519bf6c9716a36c6bbc3f1a33f3df55e93ca171847a81db65fa1829d0c"
+    },
+    "index_metadata": {
+      "bytes": 14528,
+      "path": "original-workspace\\outputs\\global-deepcut-max8\\index\\metadata.json",
+      "sha256": "6b185aa0a953f453260ee562a4135f6656b241c2d51d1f4c0983c14178bca192"
+    },
+    "memberships": {
+      "bytes": 9621376,
+      "path": "original-workspace\\outputs\\global-deepcut-max8\\index\\memberships.bin",
+      "sha256": "7463fb0a3131fe4fc0e98424627c6b347906c925edb73786d0019a6bb010be21"
+    },
+    "prior_evaluated_keys": {
+      "bytes": 633290,
+      "path": "original-workspace\\outputs\\global-search-max8\\positional-candidates-no-xz-001\\prior-evaluated-keys.json",
+      "sha256": "a215633274e1bd0dd0dd674fe37670315f3d7dac8e0aee534261c34e2c2bdc0d"
+    },
+    "questions": {
+      "bytes": 479033,
+      "path": "original-workspace\\outputs\\global-deepcut-max8\\index\\questions.json",
+      "sha256": "ee40c587f17f9f1b055c79f61295e115c04bf8bdd3768dfd8254b22bb8bfba26"
+    },
+    "scorer": {
+      "bytes": 222208,
+      "path": "original-workspace\\scripts\\global_deepcut_scorer.exe",
+      "sha256": "708475bc6461095f2d84c22c0498d90eabaf295eee546da3f5f94988784ae301"
+    },
+    "targets": {
+      "bytes": 37678347,
+      "path": "original-workspace\\outputs\\global-deepcut-max8\\index\\targets.bin",
+      "sha256": "eb01c59d6f92696324a32c63dac16c40635f4667fea6420cd0f614145f2e584c"
+    }
+  },
+  "candidate_count": 10000,
+  "candidates_path": "original-workspace\\outputs\\global-search-max8\\positional-candidates-no-xz-001\\candidates.jsonl",
+  "candidates_sha256": "80aa94b1d74b235a4a404daf18d0419497f78984b3c9addc9a77bb74cd5d5f5d",
+  "config": {
+    "alphabet_scope": "24 ASCII letters only, excluding x and z. This is an additional heuristic discovery restriction; full-bank scoring retains all targets and characters.",
+    "beam": {
+      "finals_per_condition": 16,
+      "first_letters": "abcdefghijklmnopqrstuvwy",
+      "second_letters_per_first": 4,
+      "width": 24
+    },
+    "certified_pruning_used": false,
+    "conditional_backoff_strength": 0.2,
+    "cv_classes": {
+      "C": "other lowercase ASCII letters, including x/z",
+      "O": "all other target characters",
+      "V": "aeiou"
+    },
+    "eligible_lengths": "L-2 through L+2; all targets retained regardless of characters.",
+    "feature_weights": {
+      "bigram": 0.6,
+      "cv_bigram": 0.15,
+      "position": 1.0,
+      "trigram": 0.8
+    },
+    "gram_mass": "For order k, each contiguous SAME-TARGET gram gets target_weight/(target_length-k+1).",
+    "outside_alphabet_mass": "All character position counts retained. Pair/triple tokens outside proposal alphabet aggregated into other-mass buckets; CV grams retain all characters.",
+    "position_pseudocount_per_allowed_letter": 0.01,
+    "proposal_alphabet": "abcdefghijklmnopqrstuvwy",
+    "proposal_alphabet_size": 24,
+    "proposal_pool_limit_per_length": 30000,
+    "sampling_attempts_per_length": 40000,
+    "sampling_diversity": "Every fourth draw fixes a rotating first letter; other draws sample all letters conditionally.",
+    "scope": "Heuristic proposals only; scores are neither modeled coverage nor probability of a Deep-cut correction. No universe completeness claim.",
+    "score": "Length-normalized weighted sum of position log probability, same-target bigram conditional log probability, same-target trigram conditional log probability, and soft CV-bigram conditional log probability. Missing initial-context terms are zero.",
+    "selected_per_length": 5000,
+    "selection_prefix_caps": [
+      64,
+      128,
+      null
+    ],
+    "shift_definition": "For source gram start i, shift to each valid candidate start i+delta, delta=-2..2; normalize kernel weights over valid starts per source occurrence. Heuristic smoothing, not edit alignment.",
+    "shift_kernel": {
+      "-2": 1,
+      "-1": 2,
+      "0": 3,
+      "1": 2,
+      "2": 1
+    },
+    "target_weight": "For each length L, sum over target prompt memberships q of 1/N(q,L), where N is the number of distinct eligible whole normalized targets in prompt q.",
+    "temperatures": [
+      0.7,
+      1.0,
+      1.3,
+      1.7
+    ]
+  },
+  "created_utc": "2026-12-02T18:23:22.046335+00:00",
+  "domains": [
+    {
+      "conditioned_prefixes": 96,
+      "core_length": 7,
+      "distinct_selected_two_letter_prefixes": 267,
+      "elapsed_seconds": 1.8516996999969706,
+      "pool_capacity_rejections": 9287,
+      "pool_limit": 30000,
+      "prior_evaluated_rejections": 49,
+      "proposal_occurrences": 41536,
+      "sampling_attempts": 40000,
+      "seed": 2026120208,
+      "selected": 5000,
+      "selected_method_counts": {
+        "conditioned_beam": 1460,
+        "weighted_sampling": 3540
+      },
+      "selection_cap_stages": [
+        {
+          "added": 5000,
+          "per_two_letter_prefix_cap": 64
+        }
+      ],
+      "unique_novel_proposal_pool": 30000,
+      "within_pool_duplicate_proposals": 2200
+    },
+    {
+      "conditioned_prefixes": 96,
+      "core_length": 8,
+      "distinct_selected_two_letter_prefixes": 259,
+      "elapsed_seconds": 2.2421898999018595,
+      "pool_capacity_rejections": 10628,
+      "pool_limit": 30000,
+      "prior_evaluated_rejections": 18,
+      "proposal_occurrences": 41536,
+      "sampling_attempts": 40000,
+      "seed": 2026120209,
+      "selected": 5000,
+      "selected_method_counts": {
+        "conditioned_beam": 1488,
+        "weighted_sampling": 3512
+      },
+      "selection_cap_stages": [
+        {
+          "added": 5000,
+          "per_two_letter_prefix_cap": 64
+        }
+      ],
+      "unique_novel_proposal_pool": 30000,
+      "within_pool_duplicate_proposals": 890
+    }
+  ],
+  "elapsed_seconds": 27.60494450002443,
+  "existing_caches_modified": false,
+  "feature_build_seconds": 22.780728800105862,
+  "format": "positional-candidate-generation-v1",
+  "generated_variant_archive": false,
+  "index_identity": "3f8bd879194f6aea957956cf9c77e9d32aa50a54ff01468d37e63ac6d4e1b6fa",
+  "model_version": "global-deepcut-full-damerau-max8-v1",
+  "prior_budget2_keys": 38320,
+  "prior_cache_bindings": [
+    {
+      "budget2_keys": 33727,
+      "bytes": 14589952,
+      "path": "original-workspace\\outputs\\global-deepcut-max8\\coverage-cache.sqlite",
+      "sha256": "b2039bcc7c4d17592aa5b4e819b02e98d9667afedb74ced475d95d793b16a055",
+      "table": "queries"
+    },
+    {
+      "budget2_keys": 4593,
+      "bytes": 1286144,
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\scores.sqlite",
+      "sha256": "af32d2e41c1d92fcb302afe2ec6a625caf30d5f46c8177ee825e7e8e53e91b8c",
+      "table": "scores"
+    }
+  ],
+  "profile": "compact_without_x_or_z",
+  "prompt_count": 993,
+  "raw_character_cap": 8,
+  "rules": {
+    "aliases": "No inferred aliases.",
+    "allowance": "Raw Unicode codepoints: lengths1-4=>0,5-7=>1,8=>2.",
+    "compact": "Raw input is lowercase and contains no whitespace.",
+    "coverage": "Count a prompt once if any indexed Deep-cut target matches.",
+    "distance": "Unrestricted Damerau-Levenshtein, unit insertion/deletion/substitution/adjacent transposition, including mixed edits.",
+    "ideal_normalization": "Allow case, The and whitespace; ignored characters count toward raw length. Padding behavior is conditional, not live verified.",
+    "index_scope": "All normalized Deep-cut targets, with no target-length truncation. This preserves Unicode lowercase expansions.",
+    "normalization": "Apply once: strip outer whitespace, lowercase, remove leading whole-word the followed by whitespace, remove all whitespace, remove one final s.",
+    "raw_length_limit": 8,
+    "source": "official only",
+    "target_tier": "deepcut"
+  },
+  "scope": "Exactly10,000 previously unscored normalized-core/budget2 pairs in this frozen proposal batch; 5,000 at core length7 and5,000 at length8. Generation is heuristic and bounded, and does not prove no-x/z optimality.",
+  "scored_candidates": 0,
+  "seed": 2026120201,
+  "source_sha256": "9ae71de46997b48b8c1617f91b6a73e6254cdd63624c0cd5924df9a4f8b92557",
+  "status": "generated_not_scored"
+}

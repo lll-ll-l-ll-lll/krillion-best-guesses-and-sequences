@@ -1,0 +1,82 @@
+{
+  "format": "parallel-promising-batch-v1",
+  "workers": 7,
+  "task_size": 32,
+  "chunk_size": 448,
+  "candidate_count": 10000,
+  "source_sha256": "9ae71de46997b48b8c1617f91b6a73e6254cdd63624c0cd5924df9a4f8b92557",
+  "index_identity": "3f8bd879194f6aea957956cf9c77e9d32aa50a54ff01468d37e63ac6d4e1b6fa",
+  "model_version": "global-deepcut-full-damerau-max8-v1",
+  "rules": {
+    "normalization": "Apply once: strip outer whitespace, lowercase, remove leading whole-word the followed by whitespace, remove all whitespace, remove one final s.",
+    "distance": "Unrestricted Damerau-Levenshtein, unit insertion/deletion/substitution/adjacent transposition, including mixed edits.",
+    "allowance": "Raw Unicode codepoints: lengths1-4=>0,5-7=>1,8=>2.",
+    "raw_length_limit": 8,
+    "target_tier": "deepcut",
+    "source": "official only",
+    "coverage": "Count a prompt once if any indexed Deep-cut target matches.",
+    "compact": "Raw input is lowercase and contains no whitespace.",
+    "ideal_normalization": "Allow case, The and whitespace; ignored characters count toward raw length. Padding behavior is conditional, not live verified.",
+    "aliases": "No inferred aliases.",
+    "index_scope": "All normalized Deep-cut targets, with no target-length truncation. This preserves Unicode lowercase expansions."
+  },
+  "prompt_count": 993,
+  "profile": "compact_without_x_or_z",
+  "generation": {
+    "path": "original-workspace\\outputs\\global-search-max8\\promising-parallel-no-xz-002\\generation.json",
+    "sha256": "f58c4d93f2fa779e8bc03334f5dbcd0bcb182871dfb4bf3ef24f99be3f59fad1"
+  },
+  "candidates": {
+    "path": "original-workspace\\outputs\\global-search-max8\\promising-parallel-no-xz-002\\candidates.jsonl",
+    "sha256": "2cec07dde9b4623adf623aee60628ddf047ce190a8ba4a0c234b3f28dcc4e9cf"
+  },
+  "implementations": [
+    {
+      "path": "original-workspace\\scripts\\run_parallel_promising_batch.py",
+      "sha256": "f606f0deda925455f991fecc4e98426a14364e6b566515e587229a07568fa039"
+    },
+    {
+      "path": "original-workspace\\scripts\\persistent_deepcut_pool.py",
+      "sha256": "dfae3c4264895ab118b68433331f3b0a9c28d765e0d9d7dc17974537ece3483e"
+    },
+    {
+      "path": "original-workspace\\scripts\\anchor_score_cache.py",
+      "sha256": "ac2bf4b8d4a12ce743be5e724e169a8f3a84d9b54774222b41acd6ae34ffd937"
+    },
+    {
+      "path": "original-workspace\\scripts\\global_deepcut_cache.py",
+      "sha256": "9e46d61add3e8b50200b702f2d95819d7d712c298f811b71d22a202d66ea571c"
+    },
+    {
+      "path": "original-workspace\\scripts\\run_positional_candidate_pilot.py",
+      "sha256": "a07df228c50439048ae53804d1e164ee516edd076d61f9fbc81194893339435b"
+    }
+  ],
+  "native": {
+    "path": "original-workspace\\scripts\\global_deepcut_scorer.exe",
+    "sha256": "708475bc6461095f2d84c22c0498d90eabaf295eee546da3f5f94988784ae301"
+  },
+  "index_metadata": {
+    "path": "original-workspace\\outputs\\global-deepcut-max8\\index\\metadata.json",
+    "sha256": "6b185aa0a953f453260ee562a4135f6656b241c2d51d1f4c0983c14178bca192"
+  },
+  "prior_immutable_files": [
+    {
+      "path": "original-workspace\\outputs\\global-deepcut-max8\\coverage-cache.sqlite",
+      "sha256": "b2039bcc7c4d17592aa5b4e819b02e98d9667afedb74ced475d95d793b16a055"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\scores.sqlite",
+      "sha256": "af32d2e41c1d92fcb302afe2ec6a625caf30d5f46c8177ee825e7e8e53e91b8c"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\positional-candidates-no-xz-001\\scores.sqlite",
+      "sha256": "f97162820004c1537d6ca76c22d710101821dfd24a7b0768be9b8abf8cb32a8e"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\baseline.sqlite",
+      "sha256": "b2039bcc7c4d17592aa5b4e819b02e98d9667afedb74ced475d95d793b16a055"
+    }
+  ],
+  "cache_limit_bytes": 52428800
+}

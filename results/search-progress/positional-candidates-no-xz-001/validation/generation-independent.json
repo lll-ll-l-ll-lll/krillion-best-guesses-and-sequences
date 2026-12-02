@@ -1,0 +1,77 @@
+{
+  "status": "passed",
+  "created_utc": "2026-12-02T18:24:05.895088+00:00",
+  "implementation": {
+    "path": "original-workspace\\scripts\\audit_positional_candidate_pilot.py",
+    "sha256": "1da85eedeee8ccaf056708f3b99ca37b4addd0a26e2f9f18ea5b37661de85f0c"
+  },
+  "generation_sha256": "331f9faaab59d649d54ccd43badc1ee9128abbfdb6e9af575777f21593852734",
+  "candidates_sha256": "80aa94b1d74b235a4a404daf18d0419497f78984b3c9addc9a77bb74cd5d5f5d",
+  "feature_model": {
+    "path": "original-workspace\\outputs\\global-search-max8\\positional-candidates-no-xz-001\\feature-model.json",
+    "sha256": "fe2797850348a626b0dd775456f96eedfe64ae773f66cb7d1f419717ebd7dfe8"
+  },
+  "source_sha256": "9ae71de46997b48b8c1617f91b6a73e6254cdd63624c0cd5924df9a4f8b92557",
+  "index_identity": "3f8bd879194f6aea957956cf9c77e9d32aa50a54ff01468d37e63ac6d4e1b6fa",
+  "candidate_count": 10000,
+  "candidate_core_length_counts": {
+    "7": 5000,
+    "8": 5000
+  },
+  "prior_core_budget2_keys_excluded": 38320,
+  "all_candidates_eligible_unique_and_novel": true,
+  "independent_census_of_all_original_target_records": 2212709,
+  "feature_fixtures": [
+    {
+      "fixture": "unequal_prompt_banks_and_length_boundaries",
+      "core_length": 7,
+      "all_feature_entries_checked": 136,
+      "nonempty_eligible_prompts": 4
+    },
+    {
+      "fixture": "unequal_prompt_banks_and_length_boundaries",
+      "core_length": 8,
+      "all_feature_entries_checked": 179,
+      "nonempty_eligible_prompts": 4
+    },
+    {
+      "fixture": "excluded_proposal_letters_retained_as_targets",
+      "core_length": 7,
+      "all_feature_entries_checked": 33,
+      "nonempty_eligible_prompts": 2
+    },
+    {
+      "fixture": "excluded_proposal_letters_retained_as_targets",
+      "core_length": 8,
+      "all_feature_entries_checked": 38,
+      "nonempty_eligible_prompts": 2
+    },
+    {
+      "fixture": "joint_grams_are_same_answer",
+      "core_length": 7,
+      "all_feature_entries_checked": 48,
+      "nonempty_eligible_prompts": 1
+    },
+    {
+      "fixture": "joint_grams_are_same_answer",
+      "core_length": 8,
+      "all_feature_entries_checked": 56,
+      "nonempty_eligible_prompts": 1
+    }
+  ],
+  "all10000_heuristic_scores_independently_recomputed": true,
+  "deterministic_proposal_replays": [
+    {
+      "core_length": 7,
+      "exact_candidates_reproduced": 5000,
+      "elapsed_seconds": 1.9032968999817967
+    },
+    {
+      "core_length": 8,
+      "exact_candidates_reproduced": 5000,
+      "elapsed_seconds": 2.2411321999970824
+    }
+  ],
+  "elapsed_seconds": 8.80104129994288,
+  "scope": "Exact rational toy fixtures verify all feature cells and mass conservation; original-index census verifies production eligibility, bank counts and histograms; stored feature mass is reconciled. Production feature cells are not all independently rebuilt. All10000 heuristic scores use a separate formula; exact same-code deterministic proposal replay validates provenance, not an independent second proposal algorithm. No global coverage scoring or optimality claim is made."
+}

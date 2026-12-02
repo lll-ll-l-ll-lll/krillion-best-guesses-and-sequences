@@ -1,0 +1,650 @@
+{
+  "status": "passed",
+  "mathematical_controls": "Previously passed; not rerun for this source/checkpoint/design audit.",
+  "main_state_audit": {
+    "status": "passed",
+    "snapshot_path": "original-workspace\\outputs\\global-search-max8\\validation\\L7-resume-state-cde786765924fc96.json",
+    "snapshot_sha256": "cde786765924fc967a835ddb4caa731d47afe144f8e1d6964522c340b186cc34",
+    "core_length": 7,
+    "source_sha256": "9ae71de46997b48b8c1617f91b6a73e6254cdd63624c0cd5924df9a4f8b92557",
+    "index_identity": "3f8bd879194f6aea957956cf9c77e9d32aa50a54ff01468d37e63ac6d4e1b6fa",
+    "model_version": "global-deepcut-full-damerau-max8-v1",
+    "rules": {
+      "normalization": "Apply once: strip outer whitespace, lowercase, remove leading whole-word the followed by whitespace, remove all whitespace, remove one final s.",
+      "distance": "Unrestricted Damerau-Levenshtein, unit insertion/deletion/substitution/adjacent transposition, including mixed edits.",
+      "allowance": "Raw Unicode codepoints: lengths1-4=>0,5-7=>1,8=>2.",
+      "raw_length_limit": 8,
+      "target_tier": "deepcut",
+      "source": "official only",
+      "coverage": "Count a prompt once if any indexed Deep-cut target matches.",
+      "compact": "Raw input is lowercase and contains no whitespace.",
+      "ideal_normalization": "Allow case, The and whitespace; ignored characters count toward raw length. Padding behavior is conditional, not live verified.",
+      "aliases": "No inferred aliases.",
+      "index_scope": "All normalized Deep-cut targets, with no target-length truncation. This preserves Unicode lowercase expansions."
+    },
+    "native_sha256": "5ee8e9c529a12bb77d4d694c5443e7c43ec3869844cb31af747eb6f5dbcfc26f",
+    "weights_sha256": "10a4043d6255cf9dc5033db3097530309d08fe38e38ce3205a1c3c54c2a71d26",
+    "verified_global_weighted_incumbent": 86,
+    "verified_global_raw": "marianas",
+    "verified_global_unweighted_coverage": 149,
+    "certified_weighted_upper_bound": 769,
+    "ignored_prompt_count": 75,
+    "converted_unweighted_upper_bound": 844,
+    "complete": false,
+    "pending_regions": 1195,
+    "transitions_independently_replayed": [
+      {
+        "kind": "native_job",
+        "frontier_before": 1,
+        "frontier_after": 261,
+        "bounds_version": "924a2e95ef78fa70955a1adf9f4b2e571e1c3f50140c2e24706bb700152e4fee"
+      },
+      {
+        "kind": "bound_migration",
+        "frontier_before": 261,
+        "frontier_after": 224,
+        "bounds_version": "98a3e77469fffdda45f345a4fefd5de6ccd0f4903bc06de67dc930589e001e35"
+      },
+      {
+        "kind": "bound_migration",
+        "frontier_before": 224,
+        "frontier_after": 224,
+        "bounds_version": "98a3e77469fffdda45f345a4fefd5de6ccd0f4903bc06de67dc930589e001e35"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 224,
+        "frontier_after": 304,
+        "bounds_version": "98a3e77469fffdda45f345a4fefd5de6ccd0f4903bc06de67dc930589e001e35"
+      },
+      {
+        "kind": "bound_migration",
+        "frontier_before": 304,
+        "frontier_after": 304,
+        "bounds_version": "98a3e77469fffdda45f345a4fefd5de6ccd0f4903bc06de67dc930589e001e35"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 304,
+        "frontier_after": 484,
+        "bounds_version": "98a3e77469fffdda45f345a4fefd5de6ccd0f4903bc06de67dc930589e001e35"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 484,
+        "frontier_after": 483,
+        "bounds_version": "98a3e77469fffdda45f345a4fefd5de6ccd0f4903bc06de67dc930589e001e35"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 483,
+        "frontier_after": 482,
+        "bounds_version": "98a3e77469fffdda45f345a4fefd5de6ccd0f4903bc06de67dc930589e001e35"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 482,
+        "frontier_after": 481,
+        "bounds_version": "98a3e77469fffdda45f345a4fefd5de6ccd0f4903bc06de67dc930589e001e35"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 481,
+        "frontier_after": 480,
+        "bounds_version": "98a3e77469fffdda45f345a4fefd5de6ccd0f4903bc06de67dc930589e001e35"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 480,
+        "frontier_after": 479,
+        "bounds_version": "98a3e77469fffdda45f345a4fefd5de6ccd0f4903bc06de67dc930589e001e35"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 479,
+        "frontier_after": 641,
+        "bounds_version": "98a3e77469fffdda45f345a4fefd5de6ccd0f4903bc06de67dc930589e001e35"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 641,
+        "frontier_after": 766,
+        "bounds_version": "98a3e77469fffdda45f345a4fefd5de6ccd0f4903bc06de67dc930589e001e35"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 766,
+        "frontier_after": 765,
+        "bounds_version": "98a3e77469fffdda45f345a4fefd5de6ccd0f4903bc06de67dc930589e001e35"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 765,
+        "frontier_after": 764,
+        "bounds_version": "98a3e77469fffdda45f345a4fefd5de6ccd0f4903bc06de67dc930589e001e35"
+      },
+      {
+        "kind": "bound_migration",
+        "frontier_before": 764,
+        "frontier_after": 764,
+        "bounds_version": "98a3e77469fffdda45f345a4fefd5de6ccd0f4903bc06de67dc930589e001e35"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 764,
+        "frontier_after": 763,
+        "bounds_version": "98a3e77469fffdda45f345a4fefd5de6ccd0f4903bc06de67dc930589e001e35"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 763,
+        "frontier_after": 762,
+        "bounds_version": "98a3e77469fffdda45f345a4fefd5de6ccd0f4903bc06de67dc930589e001e35"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 762,
+        "frontier_after": 761,
+        "bounds_version": "98a3e77469fffdda45f345a4fefd5de6ccd0f4903bc06de67dc930589e001e35"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 761,
+        "frontier_after": 760,
+        "bounds_version": "98a3e77469fffdda45f345a4fefd5de6ccd0f4903bc06de67dc930589e001e35"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 760,
+        "frontier_after": 965,
+        "bounds_version": "98a3e77469fffdda45f345a4fefd5de6ccd0f4903bc06de67dc930589e001e35"
+      },
+      {
+        "kind": "bound_migration",
+        "frontier_before": 965,
+        "frontier_after": 754,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "bound_migration",
+        "frontier_before": 754,
+        "frontier_after": 754,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 754,
+        "frontier_after": 870,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 870,
+        "frontier_after": 869,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 869,
+        "frontier_after": 868,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 868,
+        "frontier_after": 867,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 867,
+        "frontier_after": 866,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 866,
+        "frontier_after": 865,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 865,
+        "frontier_after": 864,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 864,
+        "frontier_after": 863,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 863,
+        "frontier_after": 862,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 862,
+        "frontier_after": 861,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 861,
+        "frontier_after": 860,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 860,
+        "frontier_after": 859,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 859,
+        "frontier_after": 858,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 858,
+        "frontier_after": 857,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 857,
+        "frontier_after": 856,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 856,
+        "frontier_after": 855,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 855,
+        "frontier_after": 854,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 854,
+        "frontier_after": 853,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 853,
+        "frontier_after": 852,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 852,
+        "frontier_after": 919,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "bound_migration",
+        "frontier_before": 919,
+        "frontier_after": 919,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 919,
+        "frontier_after": 918,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 918,
+        "frontier_after": 917,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 917,
+        "frontier_after": 916,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 916,
+        "frontier_after": 915,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 915,
+        "frontier_after": 914,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 914,
+        "frontier_after": 913,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 913,
+        "frontier_after": 912,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 912,
+        "frontier_after": 911,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 911,
+        "frontier_after": 910,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 910,
+        "frontier_after": 909,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 909,
+        "frontier_after": 908,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 908,
+        "frontier_after": 907,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 907,
+        "frontier_after": 906,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 906,
+        "frontier_after": 905,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 905,
+        "frontier_after": 904,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 904,
+        "frontier_after": 903,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 903,
+        "frontier_after": 902,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 902,
+        "frontier_after": 901,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 901,
+        "frontier_after": 900,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 900,
+        "frontier_after": 899,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 899,
+        "frontier_after": 898,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 898,
+        "frontier_after": 1100,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 1100,
+        "frontier_after": 1240,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 1240,
+        "frontier_after": 1239,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 1239,
+        "frontier_after": 1238,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 1238,
+        "frontier_after": 1237,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 1237,
+        "frontier_after": 1236,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 1236,
+        "frontier_after": 1235,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 1235,
+        "frontier_after": 1234,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 1234,
+        "frontier_after": 1233,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 1233,
+        "frontier_after": 1232,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 1232,
+        "frontier_after": 1231,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 1231,
+        "frontier_after": 1230,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 1230,
+        "frontier_after": 1229,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 1229,
+        "frontier_after": 1228,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 1228,
+        "frontier_after": 1227,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 1227,
+        "frontier_after": 1226,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 1226,
+        "frontier_after": 1225,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 1225,
+        "frontier_after": 1224,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 1224,
+        "frontier_after": 1223,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 1223,
+        "frontier_after": 1222,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 1222,
+        "frontier_after": 1221,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 1221,
+        "frontier_after": 1220,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 1220,
+        "frontier_after": 1219,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 1219,
+        "frontier_after": 1218,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 1218,
+        "frontier_after": 1217,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 1217,
+        "frontier_after": 1216,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 1216,
+        "frontier_after": 1204,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 1204,
+        "frontier_after": 1203,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 1203,
+        "frontier_after": 1202,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 1202,
+        "frontier_after": 1201,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 1201,
+        "frontier_after": 1200,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 1200,
+        "frontier_after": 1199,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 1199,
+        "frontier_after": 1198,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 1198,
+        "frontier_after": 1197,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 1197,
+        "frontier_after": 1196,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 1196,
+        "frontier_after": 1195,
+        "bounds_version": "0eb142483f3ab9ff9db5d10205a3e1c4ec7c48e822e5b2806f2bc2e4c06e21a0"
+      }
+    ],
+    "new_distinct_witnesses_independently_scored": 1,
+    "scope": "Independent replay from the root through every imported native job, audited bound migration and prefix prune. Inherited parent bounds retained; partial/failed jobs retain unresolved regions. Only this fixed length is certified. Numerical conversion adds the independently verified ignored-prompt count before mixing weight systems.",
+    "elapsed_seconds": 6.244432699983008
+  },
+  "created_utc": "2026-12-02T00:51:39.688473+00:00",
+  "validator_sha256": "b736416401b64218b00a1ac345c32e614628651db7f81e4bd8dd104f288af52f",
+  "elapsed_seconds": 6.24787700001616
+}

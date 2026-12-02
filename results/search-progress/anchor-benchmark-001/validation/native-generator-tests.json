@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "created_utc": "2026-12-02T06:09:12.857283+00:00",
+  "source_path": "original-workspace\\scripts\\anchor_variant_benchmark.rs",
+  "source_sha256": "92cae67a4f8d46047fd20b7f81f4b6a8b3249785450601ab191ae8773e0c6bec",
+  "native_path": "original-workspace\\scripts\\anchor_variant_benchmark.exe",
+  "native_sha256": "031f6ba076d0c7c009965bcaabfb4a03d21bd8b537d2552e9d764566a7a69f4f",
+  "test_binary_sha256": "a2556ec9af5d9a483b5e0a3a29473c5834d06b9e07ddaec25e050f4e2ebaca05",
+  "tests_passed": 6,
+  "exhaustive_tiny_target_cases": 30,
+  "scope": "Native independent-matrix unrestricted-Damerau comparisons over all fixed-length strings in a three-symbol alphabet for L7/L8 and each L\u00b12 target length; cap preservation, canonical terminal-s, mixed edits, Unicode packing, deterministic sampling. Independent external CLI audit is separate.",
+  "stdout": "\nrunning 6 tests\ntest tests::caps_never_claim_completeness ... ok\ntest tests::canonical_terminal_s_checked_only_on_emission ... ok\ntest tests::packing_and_unicode_are_exact ... ok\ntest tests::unrestricted_transpose_then_insert ... ok\ntest tests::sampling_is_reproducible_and_bounded ... ok\ntest tests::exhaustive_radius_two_matches_full_damerau ... ok\n\ntest result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.16s\n\n",
+  "stderr": ""
+}

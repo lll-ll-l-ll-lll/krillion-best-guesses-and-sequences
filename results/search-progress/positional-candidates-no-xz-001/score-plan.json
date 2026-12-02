@@ -1,0 +1,31 @@
+{
+  "format": "positional-candidate-score-v1",
+  "candidate_count": 10000,
+  "chunk_size": 250,
+  "source_sha256": "9ae71de46997b48b8c1617f91b6a73e6254cdd63624c0cd5924df9a4f8b92557",
+  "index_identity": "3f8bd879194f6aea957956cf9c77e9d32aa50a54ff01468d37e63ac6d4e1b6fa",
+  "model_version": "global-deepcut-full-damerau-max8-v1",
+  "profile": "compact_without_x_or_z",
+  "objective": "Count each historical prompt once when any official Deep-cut target matches.",
+  "candidates_sha256": "80aa94b1d74b235a4a404daf18d0419497f78984b3c9addc9a77bb74cd5d5f5d",
+  "generation_sha256": "331f9faaab59d649d54ccd43badc1ee9128abbfdb6e9af575777f21593852734",
+  "implementation_sha256": "a07df228c50439048ae53804d1e164ee516edd076d61f9fbc81194893339435b",
+  "cache_implementation_sha256": "ac2bf4b8d4a12ce743be5e724e169a8f3a84d9b54774222b41acd6ae34ffd937",
+  "native_sha256": "708475bc6461095f2d84c22c0498d90eabaf295eee546da3f5f94988784ae301",
+  "prior_immutable_files": [
+    {
+      "path": "original-workspace\\outputs\\global-deepcut-max8\\coverage-cache.sqlite",
+      "sha256": "b2039bcc7c4d17592aa5b4e819b02e98d9667afedb74ced475d95d793b16a055"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\baseline.sqlite",
+      "sha256": "b2039bcc7c4d17592aa5b4e819b02e98d9667afedb74ced475d95d793b16a055"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\scores.sqlite",
+      "sha256": "af32d2e41c1d92fcb302afe2ec6a625caf30d5f46c8177ee825e7e8e53e91b8c"
+    }
+  ],
+  "cache_limit_bytes": 52428800,
+  "optimality_claim": false
+}

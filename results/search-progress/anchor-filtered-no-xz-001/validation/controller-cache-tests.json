@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "tests_run": 13,
+  "controller_sha256": "d83bc0d19e0cf6d1912d0d27ac039482b245137074aa8ea7f558c73dbf790d45",
+  "cache_sha256": "ac2bf4b8d4a12ce743be5e724e169a8f3a84d9b54774222b41acd6ae34ffd937",
+  "native_sha256": "d55874eb25214cb830f91bce9740ab11e3694e48d182bf9bc59104a2a94d15de",
+  "native_fixture_audit_sha256": "b1c819e2b1b3c66d7ef32ffc71c90979207a5733481b7d28b42a218062835f37",
+  "test_files": {
+    "test_anchor_filtered_search.py": "87ceda31245d4ad51a259d699be6ab90236293702fd249ca1745514a7f80685c",
+    "test_anchor_score_cache.py": "477c1856bce465739766f7c01d39c5808b875be97845ed5c6361ff6fc81ca46a"
+  },
+  "scope": "Four controller tests cover partial-score failure with unchanged cursor and cache reuse on retry, count-only rejection, receipt/cursor/completion tamper rejection, best-witness retention, final noXZ and canonical validation. Nine cache tests cover real-native scores, size-limit recovery, eviction/rescore, identity/frozen baseline and integrity checks."
+}

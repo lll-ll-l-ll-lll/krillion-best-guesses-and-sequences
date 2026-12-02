@@ -1,0 +1,116 @@
+{
+  "status": "passed",
+  "native_sha256": "d55874eb25214cb830f91bce9740ab11e3694e48d182bf9bc59104a2a94d15de",
+  "auditor_sha256": "3f6d5121bfd41876f2bc0f32a35c4032442ffe377d4a8ee358d1e126894c880b",
+  "oracle_sha256": "89b93cf9c591ddd73c18ba77ad588a8af95a16b28bdeb650160ccd3c38e5c541",
+  "created_utc": "2026-12-02T17:52:01.325813+00:00",
+  "elapsed_seconds": 5.833539900020696,
+  "cases": [
+    {
+      "fixture": "complete-filtered-ball",
+      "length": 7,
+      "target_hex": "6161616161787a",
+      "expected_survivors": 9,
+      "total_cursor_paths": 1572
+    },
+    {
+      "fixture": "complete-filtered-ball",
+      "length": 7,
+      "target_hex": "61616161616161787a",
+      "expected_survivors": 1,
+      "total_cursor_paths": 82
+    },
+    {
+      "fixture": "complete-filtered-ball",
+      "length": 7,
+      "target_hex": "616161616161787a7a",
+      "expected_survivors": 0,
+      "total_cursor_paths": 82
+    },
+    {
+      "fixture": "complete-filtered-ball",
+      "length": 8,
+      "target_hex": "61616161787a",
+      "expected_survivors": 0,
+      "total_cursor_paths": 1436
+    },
+    {
+      "fixture": "complete-filtered-ball",
+      "length": 8,
+      "target_hex": "6161616161616161787a",
+      "expected_survivors": 1,
+      "total_cursor_paths": 101
+    },
+    {
+      "fixture": "complete-filtered-ball",
+      "length": 8,
+      "target_hex": "6161616161616173",
+      "expected_survivors": 39,
+      "total_cursor_paths": 1948
+    },
+    {
+      "fixture": "complete-filtered-ball",
+      "length": 7,
+      "target_hex": "6161616161616263",
+      "expected_survivors": 55,
+      "total_cursor_paths": 681
+    },
+    {
+      "fixture": "complete-filtered-ball",
+      "length": 7,
+      "target_hex": "62616161786161",
+      "expected_survivors": 10,
+      "total_cursor_paths": 1624
+    },
+    {
+      "fixture": "complete-filtered-ball",
+      "length": 7,
+      "target_hex": "6161e78cab78e78cab6161",
+      "expected_survivors": 51,
+      "total_cursor_paths": 1677
+    },
+    {
+      "fixture": "all-chunks-and-exact-interval-replay",
+      "length": 7,
+      "target_hex": "616161626262737373",
+      "chunks": 12,
+      "max_paths": 7,
+      "max_survivors": 100000,
+      "unique_survivors": 6
+    },
+    {
+      "fixture": "all-chunks-and-exact-interval-replay",
+      "length": 7,
+      "target_hex": "616161626262737373",
+      "chunks": 73,
+      "max_paths": 20000000,
+      "max_survivors": 1,
+      "unique_survivors": 6
+    },
+    {
+      "fixture": "all-chunks-and-exact-interval-replay",
+      "length": 7,
+      "target_hex": "6161616161616263",
+      "chunks": 40,
+      "max_paths": 71,
+      "max_survivors": 7,
+      "unique_survivors": 55
+    },
+    {
+      "fixture": "all-chunks-and-exact-interval-replay",
+      "length": 8,
+      "target_hex": "61616161626262737373",
+      "chunks": 10,
+      "max_paths": 11,
+      "max_survivors": 3,
+      "unique_survivors": 0
+    },
+    {
+      "fixture": "timeout-during-old-prefix-retains-cursor"
+    },
+    {
+      "fixture": "terminal-cursor-overrun-and-count-only-separation"
+    }
+  ],
+  "scope": "Independent full-Damerau exact filtered sets over small complete final alphabets; source/intermediate x/z retained, final-only positional cutoff and terminal-s rules; complete chunk union and every nonempty chunk replayed by exact cursor interval, including survivor stops, path stops, zero-progress timeout and invalid cursor rejection."
+}

@@ -1,0 +1,93 @@
+{
+  "format": "parallel-scoring-benchmark-v1",
+  "status": "benchmark_complete",
+  "created_utc": "2026-12-02T18:39:28.196585+00:00",
+  "plan": {
+    "path": "original-workspace\\outputs\\global-search-max8\\parallel-scoring-benchmark-001\\plan.json",
+    "sha256": "0cb5a8b3b858a9a5024bc2055c76fd9a1a938675c981f76ded2a09717ba0d480"
+  },
+  "trials": [
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\parallel-scoring-benchmark-001\\trial-00.json",
+      "sha256": "a9274e6ada21619cb9b8e27d5c48d8cf6cd036ee6b149959b3e6aa707d103968"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\parallel-scoring-benchmark-001\\trial-01.json",
+      "sha256": "a6d37da2537a20ced0e36ea6d9a6b729cccb815133f1a28bea6ade47fc06719a"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\parallel-scoring-benchmark-001\\trial-02.json",
+      "sha256": "3e9feac6d3570be1937cd3f66e3f5a6c48cbc26b0be8b5d42ec1b7ff058ee6fe"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\parallel-scoring-benchmark-001\\trial-03.json",
+      "sha256": "a9456a2e58087ecaf252ec7cdf6072d24fdb1fb63f31f9b29e979ea679b181c4"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\parallel-scoring-benchmark-001\\trial-04.json",
+      "sha256": "1f996520d04a358fe6afead9a82e54844f26426d8aae29dfd0b560dbf830e51f"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\parallel-scoring-benchmark-001\\trial-05.json",
+      "sha256": "a50c6dae30435d83a70ec8177e415b3bf31113b634420c8ec6e8a252d0591050"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\parallel-scoring-benchmark-001\\trial-06.json",
+      "sha256": "b4a789e1cf412a1eae2e8df3cb5f4d2e1c15db7753bc0f2b0ce7325da82553f0"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\parallel-scoring-benchmark-001\\trial-07.json",
+      "sha256": "c6a55459eabab34be4fcaacba4a25e1166108ed059b754e08c757530bbdf7f0a"
+    }
+  ],
+  "summary": [
+    {
+      "workers": 1,
+      "completed_trials": 2,
+      "mean_scoring_seconds": 22.88500920002116,
+      "mean_end_to_end_seconds": 24.51321399997687,
+      "scoring_candidates_per_second": 44.745448474587164,
+      "mean_cpu_cores_used": 0.9633694645475417,
+      "scoring_speedup": 1.0,
+      "end_to_end_speedup": 1.0
+    },
+    {
+      "workers": 2,
+      "completed_trials": 2,
+      "mean_scoring_seconds": 10.660830200009514,
+      "mean_end_to_end_seconds": 12.0955285000382,
+      "scoring_candidates_per_second": 96.05255695743904,
+      "mean_cpu_cores_used": 1.9522508199165234,
+      "scoring_speedup": 2.1466441891177235,
+      "end_to_end_speedup": 2.0266343880632793
+    },
+    {
+      "workers": 4,
+      "completed_trials": 2,
+      "mean_scoring_seconds": 5.9978211499983445,
+      "mean_end_to_end_seconds": 8.139833700086456,
+      "scoring_candidates_per_second": 170.72866535879996,
+      "mean_cpu_cores_used": 3.9089316062820476,
+      "scoring_speedup": 3.8155537865658893,
+      "end_to_end_speedup": 3.011512876450597
+    },
+    {
+      "workers": 8,
+      "completed_trials": 2,
+      "mean_scoring_seconds": 4.326755649992265,
+      "mean_end_to_end_seconds": 7.716774600034114,
+      "scoring_candidates_per_second": 236.6669354211927,
+      "mean_cpu_cores_used": 6.433118115518411,
+      "scoring_speedup": 5.289184564897274,
+      "end_to_end_speedup": 3.176613970280861
+    }
+  ],
+  "saved_scores_and_caches_unchanged": true,
+  "new_candidates_evaluated": 0,
+  "limitations": [
+    "Two trials per configuration, warm OS filesystem cache, no control of background workload or temperature.",
+    "CPU utilization is benchmark worker Python plus native process CPU time, not whole-computer utilization.",
+    "Scaling applies to this fixed 1,024-query batch; it does not predict every candidate family or a full search.",
+    "No shared SQLite writers; each worker uses private in-memory metadata and no persistent result cache."
+  ]
+}

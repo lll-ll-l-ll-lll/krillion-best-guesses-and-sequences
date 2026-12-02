@@ -120,6 +120,2036 @@
       "published_path": "scripts/order_optimized_sequence.py",
       "published_sha256": "f7622dd2e4d1f461c2392d9b265ad2457b36453a92aa9802ccb841125e01201f",
       "transformation": "Portable data paths/imports; unused historical helper CLIs removed. Optimization and ordering algorithms retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/single-proof-2026-12-02/README.md",
+      "original_sha256": "86b01e7b8209e3d30e2be82a03900a46031cff4032a4e9620c711db30486de24",
+      "published_path": "results/search-progress/single-proof-2026-12-02/README.md",
+      "published_sha256": "d73ab697cbbe1c4013c8182a6382d9f01f69730214879f313a6a966bc62577f0",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/single-proof-2026-12-02/result.json",
+      "original_sha256": "562806e3ab67400c52f427c81a34291f0f376b233a8c8646576704be3362b932",
+      "published_path": "results/search-progress/single-proof-2026-12-02/result.json",
+      "published_sha256": "562806e3ab67400c52f427c81a34291f0f376b233a8c8646576704be3362b932",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-benchmark-001/analysis.json",
+      "original_sha256": "fdb8da058c2cfd389995c05664e4d04ff6065a1e52c84690bf9b8c7a197bc99c",
+      "published_path": "results/search-progress/anchor-benchmark-001/analysis.json",
+      "published_sha256": "97c5d6db9d0dc95715df2538ebd2cc1b11c46608c29857251a72f4bf5c658734",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-benchmark-001/completion.json",
+      "original_sha256": "9a27c292b9e2060057b3c39ab13cf53829751a8ad97ae62996324bdf4058737e",
+      "published_path": "results/search-progress/anchor-benchmark-001/completion.json",
+      "published_sha256": "9a27c292b9e2060057b3c39ab13cf53829751a8ad97ae62996324bdf4058737e",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-benchmark-001/generation/L7-T5-1622349.json",
+      "original_sha256": "840ff04285680bdf9614c3a4b12822face480b11488f435552ad46c37b2e58d5",
+      "published_path": "results/search-progress/anchor-benchmark-001/generation/L7-T5-1622349.json",
+      "published_sha256": "3cfd0538a8c3e9351b6a794828f9964a2e3a6350ed8d15d69043d389c05ea96c",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-benchmark-001/generation/L7-T5-1627739.json",
+      "original_sha256": "1cc6dfe20c306117db2d0ad5f28d58ce510d8250b2fd63bc3bc8964f3629ed42",
+      "published_path": "results/search-progress/anchor-benchmark-001/generation/L7-T5-1627739.json",
+      "published_sha256": "008aed1b8cc15b899319f79580bad9370898f97d18940ade9e3e69b960fac4eb",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-benchmark-001/generation/L7-T6-1752702.json",
+      "original_sha256": "5b5e58461012cc2b4e96cab00af577d215505f8158d5918a64aae538b27b7360",
+      "published_path": "results/search-progress/anchor-benchmark-001/generation/L7-T6-1752702.json",
+      "published_sha256": "1efcfe277e60c0aa52260efb0c4f6c698cb2274f3f9bcec8dfd1f15e16f094ed",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-benchmark-001/generation/L7-T6-323160.json",
+      "original_sha256": "0ae8c755bdf663baf70b36e919cd5e33cd46fcd44b68dbb4d6c2b00ca3f01ed7",
+      "published_path": "results/search-progress/anchor-benchmark-001/generation/L7-T6-323160.json",
+      "published_sha256": "cdace0837f18d7b4041c0b745518a4ee01ae755aa05c0efd34b1aba9fb5f7e2b",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-benchmark-001/generation/L7-T7-1660491.json",
+      "original_sha256": "5faf4f8cfee6dd7fc80ab97193e1625a40eb51c2acad7c6ec3dfaf54c2c4280b",
+      "published_path": "results/search-progress/anchor-benchmark-001/generation/L7-T7-1660491.json",
+      "published_sha256": "6fe3a05efb2a0be29034710f24e4ba363c47263c0fc148eea1abd224a73c6441",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-benchmark-001/generation/L7-T7-397320.json",
+      "original_sha256": "e61dc5f95203717ff85ab68f68b8592af096873f056969089f589c814f06e219",
+      "published_path": "results/search-progress/anchor-benchmark-001/generation/L7-T7-397320.json",
+      "published_sha256": "9091f9e7294e8239a35b9dc2854edf21955eb038c7f5ad2573f2948bee86386e",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-benchmark-001/generation/L7-T8-257208.json",
+      "original_sha256": "2c586206f009f3449ea29ce44728d7920b3399307973e5f5fdfa1f56c55c7e2c",
+      "published_path": "results/search-progress/anchor-benchmark-001/generation/L7-T8-257208.json",
+      "published_sha256": "5782c98ab30ed092062b2e56be56c1e2d81b8ead5332bd85f4dbadc41fc080a3",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-benchmark-001/generation/L7-T8-962970.json",
+      "original_sha256": "21d18398c0bee0ad91e31b82635927cc7dc073c3dec8de32489ef25c108734fa",
+      "published_path": "results/search-progress/anchor-benchmark-001/generation/L7-T8-962970.json",
+      "published_sha256": "7a5cd68743d30ede284327a33de054ded8264d17333776f1702a95addcb3aa70",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-benchmark-001/generation/L7-T9-657592.json",
+      "original_sha256": "6277d7def8070461b3d75d035fb3b62438a9bef0971b423d9a29a5105f4dbcf5",
+      "published_path": "results/search-progress/anchor-benchmark-001/generation/L7-T9-657592.json",
+      "published_sha256": "6d8e4cafe690dacb65c368a6f245d633392250e1e38644d2011ae9020888892f",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-benchmark-001/generation/L7-T9-908601.json",
+      "original_sha256": "9e5f3655d57bfd3548abeb134e09c21f9092a25367a4817bc23c1a2c02bd4233",
+      "published_path": "results/search-progress/anchor-benchmark-001/generation/L7-T9-908601.json",
+      "published_sha256": "bee7c4cf5b004ab53b21342b98cbc2a4c9e264029d49f0ce661d9ee9c556c08a",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-benchmark-001/generation/L8-T10-2138994.json",
+      "original_sha256": "82cbc6015394bb3ca8e3509c3f0ffd3dbbedc3256fbac0fcdc45584de027ea30",
+      "published_path": "results/search-progress/anchor-benchmark-001/generation/L8-T10-2138994.json",
+      "published_sha256": "a2be5c9504b3b1c7c6f65b04cae77b755f7f0b1ec6092efa62151c5dc889ce51",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-benchmark-001/generation/L8-T10-732685.json",
+      "original_sha256": "b41c8d34453be2e04d2bc3e1c297c75f0e6fb8de0610d497cf82e984e69aac6f",
+      "published_path": "results/search-progress/anchor-benchmark-001/generation/L8-T10-732685.json",
+      "published_sha256": "afafaa45772ab6ee0764ea0baefeb65843eaf67b5200d1b934f3d5dbe82fab12",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-benchmark-001/generation/L8-T6-1428994.json",
+      "original_sha256": "0c32949c4489d32dbeae1fc5eba4d53ede081726dbdbe971684427e6fb9393e5",
+      "published_path": "results/search-progress/anchor-benchmark-001/generation/L8-T6-1428994.json",
+      "published_sha256": "a748b38cdde21e766d123504b1f9246a3bcc377fb565be6cc80ed44b6ae7625a",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-benchmark-001/generation/L8-T6-676707.json",
+      "original_sha256": "492c96d2b8234bbb93c527f27ff4bf9ee52dcf146c5727956d6b9592074630c8",
+      "published_path": "results/search-progress/anchor-benchmark-001/generation/L8-T6-676707.json",
+      "published_sha256": "b89ca9a51b1daa39a2378f9a592ea7bb99746241484b0f33d6fa4309120d80c5",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-benchmark-001/generation/L8-T7-1120702.json",
+      "original_sha256": "35e3dca47286b6ab046011fc12c8be7538f4c7f8fd0605d93b62fb22f661d305",
+      "published_path": "results/search-progress/anchor-benchmark-001/generation/L8-T7-1120702.json",
+      "published_sha256": "522d924f7d4a1559f6498c578be583864454155f17d77b8701a2d2f94103dd5a",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-benchmark-001/generation/L8-T7-1581973.json",
+      "original_sha256": "1126dc91c9cc06eee118b0e0b6915c2b4b1976f57eecc793de26bc950ab9a0cb",
+      "published_path": "results/search-progress/anchor-benchmark-001/generation/L8-T7-1581973.json",
+      "published_sha256": "31babc2c7931ecb214ac4c47b4dc84534f41a33f590f9cf1849af8d436407df7",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-benchmark-001/generation/L8-T8-1141137.json",
+      "original_sha256": "f810032b74753908044735ddf560ab63f07f3a4042658f07012ef9b2c7276f9e",
+      "published_path": "results/search-progress/anchor-benchmark-001/generation/L8-T8-1141137.json",
+      "published_sha256": "b51a013ef98c610fd71f4d65d816beaf3c52a3f571350544845bb3c10ca2d345",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-benchmark-001/generation/L8-T8-1788713.json",
+      "original_sha256": "256f02f55279e8efbc0bdf261590c274fc8e751a787edfed3e2281eef0e6f7dc",
+      "published_path": "results/search-progress/anchor-benchmark-001/generation/L8-T8-1788713.json",
+      "published_sha256": "8e07ecff58bc23cd47ce3eb5ce6e166c12ad7b143cef0d2cf0eebe020bd16370",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-benchmark-001/generation/L8-T9-1651493.json",
+      "original_sha256": "a8009e559f9f9733974d9784b4c0bb86cc3f1d7aae48ba1e70f7de1c25c7e501",
+      "published_path": "results/search-progress/anchor-benchmark-001/generation/L8-T9-1651493.json",
+      "published_sha256": "0e37c9c9caefc19b9a59366bcd6280018d6998029d221e3353585d30d1f09c63",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-benchmark-001/generation/L8-T9-1870342.json",
+      "original_sha256": "a5b3ff95b5b6cda995206c3695724f744ef675d69967d78518de9e33f600fa9f",
+      "published_path": "results/search-progress/anchor-benchmark-001/generation/L8-T9-1870342.json",
+      "published_sha256": "29dfb47566432c8e1f4196f8b5fc1254d5e05f013932154df2640baf1ab3b590",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-benchmark-001/inputs/L7/alphabet.txt",
+      "original_sha256": "26caf5991891149e240c775122b55f2f6a2342f909e43e2191bc7d483fcb6df0",
+      "published_path": "results/search-progress/anchor-benchmark-001/inputs/L7/alphabet.txt",
+      "published_sha256": "26caf5991891149e240c775122b55f2f6a2342f909e43e2191bc7d483fcb6df0",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-benchmark-001/inputs/L7/anchors.tsv",
+      "original_sha256": "4adf6a77215f472f443ee0e67262741a1bd6cf2e9d753abc2806e3cb41fb0496",
+      "published_path": "results/search-progress/anchor-benchmark-001/inputs/L7/anchors.tsv",
+      "published_sha256": "4adf6a77215f472f443ee0e67262741a1bd6cf2e9d753abc2806e3cb41fb0496",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-benchmark-001/inputs/L7/manifest.json",
+      "original_sha256": "b706d193100aeefe3a50a18c5d3df8162245e5da5171eb72ccae23abfd551dd3",
+      "published_path": "results/search-progress/anchor-benchmark-001/inputs/L7/manifest.json",
+      "published_sha256": "ef25a57b78dd26330f2f83a6459d751558a525cec8cff573e6a36c3840217f78",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-benchmark-001/inputs/L7/selected-prompts.json",
+      "original_sha256": "32b31d461dcd4055445b3fab5274521757185ba2d01b9f6eb85fdd231f142d79",
+      "published_path": "results/search-progress/anchor-benchmark-001/inputs/L7/selected-prompts.json",
+      "published_sha256": "32b31d461dcd4055445b3fab5274521757185ba2d01b9f6eb85fdd231f142d79",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-benchmark-001/inputs/L8/alphabet.txt",
+      "original_sha256": "9179d523ccc9b8fad021d89fe460efdd8f3b7bf51ef5e5e5982313318401a9f2",
+      "published_path": "results/search-progress/anchor-benchmark-001/inputs/L8/alphabet.txt",
+      "published_sha256": "9179d523ccc9b8fad021d89fe460efdd8f3b7bf51ef5e5e5982313318401a9f2",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-benchmark-001/inputs/L8/anchors.tsv",
+      "original_sha256": "0611f12e312148b99727bd5106ac2bf5b4e86318c891128305f4990395e795e7",
+      "published_path": "results/search-progress/anchor-benchmark-001/inputs/L8/anchors.tsv",
+      "published_sha256": "0611f12e312148b99727bd5106ac2bf5b4e86318c891128305f4990395e795e7",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-benchmark-001/inputs/L8/manifest.json",
+      "original_sha256": "f47dee58a266c89450b83d478066de062d9bc640379b7e7713fae3b51cb65d04",
+      "published_path": "results/search-progress/anchor-benchmark-001/inputs/L8/manifest.json",
+      "published_sha256": "0ccb4ff33e0ae2633598716b301c3dc6b87a6a9875d87e3f75a2e83039b96005",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-benchmark-001/inputs/L8/selected-prompts.json",
+      "original_sha256": "27e79dd67c2f8378b505f2c648710a7ad8b2928cd3b8bf9dd574ff73dbbdc220",
+      "published_path": "results/search-progress/anchor-benchmark-001/inputs/L8/selected-prompts.json",
+      "published_sha256": "27e79dd67c2f8378b505f2c648710a7ad8b2928cd3b8bf9dd574ff73dbbdc220",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-benchmark-001/inputs/manifest.json",
+      "original_sha256": "1bd6255dfd315b258f2fe1a1b1a77f59d825ed1c3a120aa3b2661909ffe68fb2",
+      "published_path": "results/search-progress/anchor-benchmark-001/inputs/manifest.json",
+      "published_sha256": "6ab501919d585768b512183e22d800e4b0a6b44319a01d8891cc9f022eeef50e",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-benchmark-001/plan-initial-before-controller-checks.json",
+      "original_sha256": "38e91a71865b6a2c8faace8c4009da73fce6353d80d669b0966f10700454dc7e",
+      "published_path": "results/search-progress/anchor-benchmark-001/plan-initial-before-controller-checks.json",
+      "published_sha256": "005323935d9435acc79839a1adc7ea2e26090dbe2e6399b786fb469fa675028a",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-benchmark-001/plan.json",
+      "original_sha256": "3ebc5cf35d432d3bfcc81e7f7b0d6c40ef7407f49f42554ca5e5f5c2cd8deaf8",
+      "published_path": "results/search-progress/anchor-benchmark-001/plan.json",
+      "published_sha256": "9e2d369303a517cb0e3145305af3f9d1883b22c5828b8dd3113f9d9a14e47ef8",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-benchmark-001/README.md",
+      "original_sha256": "eb57736696a464dbef0bcd4de32d3cf5b7211536f626aedbeecd1bf811e32642",
+      "published_path": "results/search-progress/anchor-benchmark-001/README.md",
+      "published_sha256": "0f301546febfe6410fd2bf6f9fe9aec90865cb7127f5e6886611afbf89e8f28a",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-benchmark-001/result.json",
+      "original_sha256": "a022909feaa7d8f4d7cb461b5a9b9130d27addc64a5ba25c3fb8378a8fced11a",
+      "published_path": "results/search-progress/anchor-benchmark-001/result.json",
+      "published_sha256": "31acb726274913582e11a9a9c435935cdb13e2ca57b58a52c97ef70fafb8204f",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-benchmark-001/scoring-inputs.json",
+      "original_sha256": "a559c9f08bce3e62ccd470dd46e95b55e5b81028371e209b36533118d6fac2c8",
+      "published_path": "results/search-progress/anchor-benchmark-001/scoring-inputs.json",
+      "published_sha256": "a559c9f08bce3e62ccd470dd46e95b55e5b81028371e209b36533118d6fac2c8",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-benchmark-001/validation/analysis-independent.json",
+      "original_sha256": "681ffbab779e57c727654481eb0da7a24c06be38f1476eb1efc24544a01eec81",
+      "published_path": "results/search-progress/anchor-benchmark-001/validation/analysis-independent.json",
+      "published_sha256": "681ffbab779e57c727654481eb0da7a24c06be38f1476eb1efc24544a01eec81",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-benchmark-001/validation/auditors/cda254051861d54b58a913c9aa9e1e230f1a9005983a288c097692cf8ae58d79.py",
+      "original_sha256": "cda254051861d54b58a913c9aa9e1e230f1a9005983a288c097692cf8ae58d79",
+      "published_path": "results/search-progress/anchor-benchmark-001/validation/auditors/cda254051861d54b58a913c9aa9e1e230f1a9005983a288c097692cf8ae58d79.py",
+      "published_sha256": "cda254051861d54b58a913c9aa9e1e230f1a9005983a288c097692cf8ae58d79",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-benchmark-001/validation/generator-independent.json",
+      "original_sha256": "a8c9172830735dc10956b594284819787e8d23b121d30ec649eae5b8ffa2611a",
+      "published_path": "results/search-progress/anchor-benchmark-001/validation/generator-independent.json",
+      "published_sha256": "a8c9172830735dc10956b594284819787e8d23b121d30ec649eae5b8ffa2611a",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-benchmark-001/validation/inputs-independent.json",
+      "original_sha256": "304edd5e880d08736cd4f934ef3bfd7ca0c9de36582e448c21456556faa7b229",
+      "published_path": "results/search-progress/anchor-benchmark-001/validation/inputs-independent.json",
+      "published_sha256": "6a8ac8e96d35ee76333c3e00599534ed58d8f7a692a6db3fed320dd1b7d7dc66",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-benchmark-001/validation/native-generator-tests.json",
+      "original_sha256": "a1eb5c629975fa4a6a0eafb4d8a8c2cd491976873c6c9dcfe34aa06bc7ec8d3d",
+      "published_path": "results/search-progress/anchor-benchmark-001/validation/native-generator-tests.json",
+      "published_sha256": "433c1e532d6f25766b03985d6fd140adbb01cb663314f9ace1f2fcbcae9f01be",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-benchmark-001/validation/production-independent.json",
+      "original_sha256": "88dacf98d4c1695871920c62f6560525b1c85787b4d6c53902d458ad4fbbdb31",
+      "published_path": "results/search-progress/anchor-benchmark-001/validation/production-independent.json",
+      "published_sha256": "88dacf98d4c1695871920c62f6560525b1c85787b4d6c53902d458ad4fbbdb31",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/baseline.sqlite.snapshot.json",
+      "original_sha256": "d5a6d06a71a7aa2fddc59faed942aa3c9156ad194070d285272329fffe206be9",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/baseline.sqlite.snapshot.json",
+      "published_sha256": "94b4bbb8b26824a7e0cc4202b3b20ea369ab0aa0ca56c8c2c671e7c1cec04cd6",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/chunks/0000000.json",
+      "original_sha256": "f5335e4f5f5696bc32a965e9a8b137ce991f7e6a907372d3e1781394052c9c29",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/chunks/0000000.json",
+      "published_sha256": "9ac010a5e93cb9746e0a9ff96c5fcec294d0088e06538e1790a6043acd31b192",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/chunks/0000001.json",
+      "original_sha256": "b4ce4019092a9e68cd9b769739d83dd96734146e81d79521d61867f954da582c",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/chunks/0000001.json",
+      "published_sha256": "55639d5f8e2da2b4c79b26b574441ee610144619e3b0f9f4581fef3b168576ef",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/chunks/0000002.json",
+      "original_sha256": "18693413a1cb406b0804fd03270c12f7a559bbc4459dd204592e5ac7170c7cd6",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/chunks/0000002.json",
+      "published_sha256": "fd9b20ba3d13510f5f8761238657131b57b8e48096a7ec13fd5e02510a0c0573",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/chunks/0000003.json",
+      "original_sha256": "c633ea45d4bdd52cfe3fea7bd3498c39bb340d23aeae997d702d11923f74d0b6",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/chunks/0000003.json",
+      "published_sha256": "3d7a5d8e18e45dde4733b1753489d382501ea9c472eb60b33108a35e02f00ccc",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/chunks/0000004.json",
+      "original_sha256": "bf545602dde2bc8909f752578d56c06dc2072bcd2a542bc39ee7aa18c898c1d3",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/chunks/0000004.json",
+      "published_sha256": "ecc12a1775be722f432d4ab06374d307d2af3371107c6b76d6f77575511f6dcc",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/chunks/0000005.json",
+      "original_sha256": "b0b89dea13ae779433c74aedb9e5df438af31ba4d6adf34176e5afb62e29026e",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/chunks/0000005.json",
+      "published_sha256": "56e3e4392e114749400fa5ed33fbf96989ead6d9ee9c2c69465a7d7d9f40d548",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/chunks/0000006.json",
+      "original_sha256": "2c2f20f845840e2d27f693d88624ca055227baf732ae82d39c66739d4ced5383",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/chunks/0000006.json",
+      "published_sha256": "19fa48cd4654b097be9f9e89b69ced6ad43498656ea8865305ac6628fbdcf3bd",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/chunks/0000007.json",
+      "original_sha256": "d64572aa82a30bdd078503f34b448c70ebe8e6e64cdf51d5cb2a85e4b163eee4",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/chunks/0000007.json",
+      "published_sha256": "9fbcbbd5a01eac369136d7a22f560b265ea57d5233d599270209c5d021c7ca29",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/chunks/0000008.json",
+      "original_sha256": "2cc3ae06709e061041f9502726c1172e0350d51f2c484671171da4309db44912",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/chunks/0000008.json",
+      "published_sha256": "fc73e1b2bf3594021b2a738e5392369227d3fc2de3bbeb02aee528f2947d19ef",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/chunks/0000009.json",
+      "original_sha256": "5302bcb6bff7b6fea9650f0fb6ed6b24a86bf8ce3f0637fa5b76f4aa50f5c7ef",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/chunks/0000009.json",
+      "published_sha256": "73a10560eb2b58652e8fd034b56c7b79903e98a81383e7870fcf79411129e072",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/chunks/0000010.json",
+      "original_sha256": "9c11ccc88b24d186c9c8181fed6d25116a1982d840654563289a6c68149d09b6",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/chunks/0000010.json",
+      "published_sha256": "ef3820526c1a4202ceaefc9b25f04e1c44b202528a832a1dc428543533f210b8",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/chunks/0000011.json",
+      "original_sha256": "8ee8cb6eda84c4b0e87ea124f209debdc62d1c0d07d4333215a802ed22f1d11d",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/chunks/0000011.json",
+      "published_sha256": "2f6b40c5ae2dcdff5d596750a05eedeaf0e75be0f9cd639ddb6aaf7d22177dfc",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/chunks/0000012.json",
+      "original_sha256": "aac20e9fddeacce013899b5a32df83ce2cd17b824101dc317231b89d139e5890",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/chunks/0000012.json",
+      "published_sha256": "af626f747104b3a6b1a4c116fd44d480d0bbd83bf512a5bd2f8ee475ab20d207",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/chunks/0000013.json",
+      "original_sha256": "48731f12c6f8494ea2e0e832526ac6408510e1eb0ac771e1e78e0c20a6102d92",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/chunks/0000013.json",
+      "published_sha256": "c5b8c3d26b4a9db84269ce18d93d968fbcb4ae9f8efb82cd2637c191f5315895",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/chunks/0000014.json",
+      "original_sha256": "3a3e5a2faacc1a5a328e10cc5075f2a198cb488c877f5903c0d8845e7b69e749",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/chunks/0000014.json",
+      "published_sha256": "8bb87e2bf65fab7efd6ac5a465452439de1215e50326aebd3830110df384adb1",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/chunks/0000015.json",
+      "original_sha256": "1855e8c2498bd17352227e9addb073fc71abdf925c592b10424e87db38ac2926",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/chunks/0000015.json",
+      "published_sha256": "49b0e9419ceed656ab4d12980f21f732b53e43b77ce34cee7a2c7b2576a7f834",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/chunks/0000016.json",
+      "original_sha256": "fd952cacaf6370a6955fbe2247411346c7a9d64904d71af172c0a2264e99b811",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/chunks/0000016.json",
+      "published_sha256": "f857fd6e6e777c8c8b42d99a266ad59bbf771a5424ebc5cd802663cfbcf3eaf8",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/chunks/0000017.json",
+      "original_sha256": "6b968772b3b9e498a66f70ee97d7e89cc43d11cac4d3fb832a0df0b72b8b8bdb",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/chunks/0000017.json",
+      "published_sha256": "0ad560b1ad38ab48e0f7c0286591c67254515dfe102ff9a7ed4e1396d7de52ff",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/chunks/0000018.json",
+      "original_sha256": "855901b4cd88f2190fd7fb7f84550a55643ec259e29f98cb20fea683000d1536",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/chunks/0000018.json",
+      "published_sha256": "7bbdf56b86266a76bbdaaaa1c618f0ac649367d79c291e137ee2758f25ff4e24",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/chunks/0000019.json",
+      "original_sha256": "13b8a35df84702fe76b23027e6fa17344e4fb0fb688597865d559ebd97f73bbb",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/chunks/0000019.json",
+      "published_sha256": "c902362c6b4e7b834ce0783a8dbb69f7bd3cf799e18264029f696f84fd5c04b6",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/chunks/0000020.json",
+      "original_sha256": "c076a4968672166b088c227d2f05ae7cdb556d4d8876eb4c93bc1ed7e43de88d",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/chunks/0000020.json",
+      "published_sha256": "04d1b18ea79401a1fe65a88027661d2c96b81ceeb0ee5ce5e707571639eea1f4",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/chunks/0000021.json",
+      "original_sha256": "70a1a80f58e7b8627f86ca95b64419c629c8b638015b235822692215269a3e0c",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/chunks/0000021.json",
+      "published_sha256": "57904cc8dddb3bc551857a46c8b0dc0a42d676f3bcff12cc3a870aaee8ffa3fb",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/chunks/0000022.json",
+      "original_sha256": "4bf8032996f928fe194555d975470bd8798be0f3f0834e3c8bb870a200964eb1",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/chunks/0000022.json",
+      "published_sha256": "d59aa24bff834c6df0827a01206918602d17f6a4765858298d308ba7dc592608",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/chunks/0000023.json",
+      "original_sha256": "d8c6eaeb28ebc2a7fe15bdd00895fe108b5fee2b83fb7c7e749482ef0f2b6511",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/chunks/0000023.json",
+      "published_sha256": "9f46f1fbc9c34d01311a1e7925b41138e3f4846e335c9c46ba091b411f29e12a",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/chunks/0000024.json",
+      "original_sha256": "9444eb40d8fb21f96ab03d6a3f8a9212f89b09b8e6780b4973bf05731d9b8899",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/chunks/0000024.json",
+      "published_sha256": "a1ea067c7941eec155f89ef8d721dece13cb77583b08ea58f8c0a93a61bffdaf",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/chunks/0000025.json",
+      "original_sha256": "c8c1149659531fdd93094b3fb89962ae273353a482ac221a0ec771255fe71891",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/chunks/0000025.json",
+      "published_sha256": "2f7af82cba288db6c2dda86624a7c500e549a7dea99f907faf4d45d6db722295",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/chunks/0000026.json",
+      "original_sha256": "f16f74b38e426df6ee55634b4f62998269525befeea12391cbf532bf25e1dc1c",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/chunks/0000026.json",
+      "published_sha256": "9489ad089ec0e2140f99ed2d3a2ac2ae2d6d55c1d76e90d523170b375cdbbb0c",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/chunks/0000027.json",
+      "original_sha256": "2442553b1580959c7a1f8a08fe88654efea5a8098b46fe1ccdf5960d0260baf5",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/chunks/0000027.json",
+      "published_sha256": "d3741a4632a5251fa1d6a7aee90c1926ab2b0bb4b1d8219494a58b49530e43d6",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/chunks/0000028.json",
+      "original_sha256": "67a8dff357565d1996266561d29caa5df733e93ba056decd6b6e7a018c8f963f",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/chunks/0000028.json",
+      "published_sha256": "7827816f16dd9e59cd009cf3a1c340c93afb4aeae9919781497257e9ba350d41",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/chunks/0000029.json",
+      "original_sha256": "cefc22991e001a496f9c64ecc4a08132493c3bf3e8d41c33e339d6fe220fe9e9",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/chunks/0000029.json",
+      "published_sha256": "162e092f7780a685a3bee9da380781937c017bb70eab09eb5afb155b5cab3f26",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/chunks/0000030.json",
+      "original_sha256": "f80c50dd16753ec63831f1fd93f917df80f0080275a66f62983d2e69058e0f93",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/chunks/0000030.json",
+      "published_sha256": "49d6e270338e8f945b713fcb38690668e8f0b63c32d55ea382051e8725600b56",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/chunks/0000031.json",
+      "original_sha256": "f207d2f31ab0ab42ebe6f053aa9ea545f2fc3d0e7e79585c8f1166dc6f3173d8",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/chunks/0000031.json",
+      "published_sha256": "438a684b0d417062961ebcaa61dced36967c512b7ce33f774f319039b9cce9d4",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/chunks/0000032.json",
+      "original_sha256": "6366e84cea9747339c75e71ad0f8cd638c98c444a50fac3a1ae4c0b60510b3e7",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/chunks/0000032.json",
+      "published_sha256": "57103d32c0d28f986530aebc9125983d860877f1029b94165dc5211b88e784a9",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/chunks/0000033.json",
+      "original_sha256": "13ad52dbe1d8883bc3b284b66dc7e541a19e03b2e7599d1dd01fac1af9006e38",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/chunks/0000033.json",
+      "published_sha256": "be065696a42730ceeda0ac8ab9c658c796ebed5fe98513f2a12849e87775c671",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/chunks/0000034.json",
+      "original_sha256": "1c01940d52557eea18d6caaebc1f25454b1135fe4649dfb363a94e00e81437d5",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/chunks/0000034.json",
+      "published_sha256": "9bcbaaf7ab19d73faa026dad59c927701ec54781efd2c04cb676b6268d3218ce",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/chunks/0000035.json",
+      "original_sha256": "2d46066bcef997336716651f7db864549aec0875111c5c8b4ed21e7c0c266155",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/chunks/0000035.json",
+      "published_sha256": "febcbafd18a7b5f792f1434326381b1a5c36e9935d6672f04f98c17a855dbdae",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/chunks/0000036.json",
+      "original_sha256": "e2206b679cabd84ca88624a24e6c67acf200ca92cb64871570c6261d44535ce5",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/chunks/0000036.json",
+      "published_sha256": "90e3acb942bbb62446ef586f5dd2e6fd211b624291d447c1769397d6bf83fb57",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/chunks/0000037.json",
+      "original_sha256": "63201db681ad0bfcf4596b0e088ea11a973f73d946d049eed883f941c9e204f6",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/chunks/0000037.json",
+      "published_sha256": "648c420c141f60ba903c744d7a851dccfd5aad5092c41acdd22d77eb8698b67e",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/chunks/0000038.json",
+      "original_sha256": "5052b2887198096425c2510a575bac7b52f2b1eca05f8479bf8f1101dbee489a",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/chunks/0000038.json",
+      "published_sha256": "c4eac1fabdc4e64479abd588fb6d7845c9f6d39b17134e7d4672ebc521d64804",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/chunks/0000039.json",
+      "original_sha256": "39324fb277fc0b4434d45deb4fa92c69c0ce0d433db309c34193e66d3f57caa4",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/chunks/0000039.json",
+      "published_sha256": "8d0d14adf87e02a8a52c27fc237ec80ae8fa020383d1ef9321ef3b16e3d1351b",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/counts/L7-T5-1622349.json",
+      "original_sha256": "232edd075c37da2746a9f596f6b01fc36da2db802b79cff03fc40fbc3576c247",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/counts/L7-T5-1622349.json",
+      "published_sha256": "9025b081944d6000c357d827d77c25a5b3ebe3c6b538d7cb859742805c07ddc1",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/counts/L7-T5-1627739.json",
+      "original_sha256": "27b280684df04d9365990caf93962fec29e43caf34da1fc6f03548ad2b363084",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/counts/L7-T5-1627739.json",
+      "published_sha256": "a1b8f360074ff17053b2b00dd90a772456b3d1ef98c7f1110e9babc3d612de11",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/counts/L7-T6-1752702.json",
+      "original_sha256": "970e42912c1fe949bcc8f8379af7b06ab7bc03b8fe47f8cbbe969095dcfead0e",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/counts/L7-T6-1752702.json",
+      "published_sha256": "c682456d0981fcc15dcbc9842d03d332492bb5c4c1de8c4bd63dbc3ccde09995",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/counts/L7-T6-323160.json",
+      "original_sha256": "b2f83c5bb6efbb1ac0beb7724edd702dcc0fd04694ff4e5b79abd845d6f8274c",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/counts/L7-T6-323160.json",
+      "published_sha256": "96c9c8962543f171d0e11a497cb5d4deadfa8dd45a752ffd5e28f38947e969f2",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/counts/L7-T7-1660491.json",
+      "original_sha256": "58b5ea921bd29655110b4e71279efe82e5d96b81eb4263db33a6a9beab56ba6a",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/counts/L7-T7-1660491.json",
+      "published_sha256": "a4bb53602c2d0810fb988b4a362e3314cc70df4ae6cc18ef082df73182120ab8",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/counts/L7-T7-397320.json",
+      "original_sha256": "ae3076366b2fc940e6f5aab9d29a711eaf92aa4c1c2ca48d79e728b2edb755fe",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/counts/L7-T7-397320.json",
+      "published_sha256": "57123ff49fefbce37bc509e275442501259e656f16b7de7c8d080764a4ac0059",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/counts/L7-T8-257208.json",
+      "original_sha256": "fc32e09982a7abf5ade1dee905cea864800ee9932775c3fd4f586b3fc6de95d3",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/counts/L7-T8-257208.json",
+      "published_sha256": "5d8feb263d74d8379e65983a94372a84bb03377b8a0f33e93af689811d0aec41",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/counts/L7-T8-962970.json",
+      "original_sha256": "672b741670b925edcd35671770302575026061123f13443e93b5fa10191af702",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/counts/L7-T8-962970.json",
+      "published_sha256": "01aa221f32da5bbb2230369b56888ebca0881b7f013974105b324526de1c128a",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/counts/L7-T9-657592.json",
+      "original_sha256": "2fa09e5c91129f09c76618ef4764b941895c2fe255c3a992ab5f76fa25d5d131",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/counts/L7-T9-657592.json",
+      "published_sha256": "7169afbd3b7d1055e968590a72e8cbe1b1033cd41b8b2f83fa9aa8ffa2222ed1",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/counts/L7-T9-908601.json",
+      "original_sha256": "3b5995f8b5e8148d6d973717dce761795cf816188992a4247f340d27075fdc4a",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/counts/L7-T9-908601.json",
+      "published_sha256": "a3f2d3ba5bca4ce3d624f51f94bafac80102d36ddf70999701de0cf6a44ccd3f",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/counts/L8-T10-2138994.json",
+      "original_sha256": "d82e3c3d0564c2d2868c27131eac6ce802f39800b734d9dab48876ab09d159b6",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/counts/L8-T10-2138994.json",
+      "published_sha256": "8cd2c9251d1478a8b91d61518528536f79c94968078d2df499ee1235bc972a06",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/counts/L8-T10-732685.json",
+      "original_sha256": "d8c312982b030a242eb8f3375c8425e2324f4f3cf16f94da84b5385bbe2085be",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/counts/L8-T10-732685.json",
+      "published_sha256": "7e48669cb243cdf77afa06b066047bb25331eff5f243db702fd81324a248ab0a",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/counts/L8-T6-1428994.json",
+      "original_sha256": "7786b385c9d54104d6d77d996fcde3cdc8f3d4abf19e551af62e7797c3d8b794",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/counts/L8-T6-1428994.json",
+      "published_sha256": "bcb32e42c62fcd8d8b9c85b7ee1ea0586e2d4c25168c846a93a38982523c60f7",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/counts/L8-T6-676707.json",
+      "original_sha256": "df9043d3e51a9022d859c5e084527c7ce55d7464c199dd1e0a5ffc2232d441e9",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/counts/L8-T6-676707.json",
+      "published_sha256": "c95fca0ccce44822809379e144ae9c3f80bd1dc6657937df5b45566faf0d1ec4",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/counts/L8-T7-1120702.json",
+      "original_sha256": "853e60377e1382be3e41705644bacd49ad3298ac8e5daf998f24bd9fe2af2ccf",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/counts/L8-T7-1120702.json",
+      "published_sha256": "4b96edb6fdd840c0f209fed1eb0d9c5586733c7e3f1bb1e0263c52eb81cf4bf1",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/counts/L8-T7-1581973.json",
+      "original_sha256": "516bca7a791958ec73d1dd5be4366569c687fd1ac5afaeeae648466eb2dabb5c",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/counts/L8-T7-1581973.json",
+      "published_sha256": "744cd0387192a4a7dd857dc13f8a9cf1363b02dafea536907bb898d22c6871ad",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/counts/L8-T8-1141137.json",
+      "original_sha256": "3b39f27f1448b7618bc819ff54dfa02f51d53a9031f05197337e73e0a1be6dce",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/counts/L8-T8-1141137.json",
+      "published_sha256": "eed273cb98be8ed7f0bf70c9c05c8207cb2a38a48291efc21720b9b44413ed17",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/counts/L8-T8-1788713.json",
+      "original_sha256": "a534024774e87fa157f324e2c404d324a8df5aa51e1d87e27c2b2f4e70017f0a",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/counts/L8-T8-1788713.json",
+      "published_sha256": "e8dbc3d73aa3823082d6383c5de469f37d210d117810ed4279ba5efae470ce04",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/counts/L8-T9-1651493.json",
+      "original_sha256": "c02369f5e526536470a96e60e4936398b01ff874ccd55bd347219f847d9efbbb",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/counts/L8-T9-1651493.json",
+      "published_sha256": "d799e4736fc6efa41bed32847e6cba49f7ede690ca11a0fb3cc6db0558791c71",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/counts/L8-T9-1870342.json",
+      "original_sha256": "d28953b26a371e7c26d3dadd3953bea01e52b18af5051ce24c6d6885a7ed3b67",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/counts/L8-T9-1870342.json",
+      "published_sha256": "41042f16157206bb5621ced19ecf05a2e850421485dc7c98c51ea1b73a344520",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/counts-summary.json",
+      "original_sha256": "cd54cc72b7fb48be5871a495e78cb11101d3ae0e0c06e696520569d103766dd4",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/counts-summary.json",
+      "published_sha256": "0f55b0fa72f2b1a5cc897c0c4597badbc7e5db78bf2e67fdff943ade21615e4a",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/plan.json",
+      "original_sha256": "c7a4a17777588a84d34430e9362175dfa210c7aac1ce75b8db5df3acc8577a13",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/plan.json",
+      "published_sha256": "70a19ae8f85e6a40b198b00e59bb0f0ab4a0d1ee658f49165fb61124c71a53b2",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/README.md",
+      "original_sha256": "36bebcc1ab7c9347919f745d9e7e2dac02f859fe4bb802c67752b07a23fef841",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/README.md",
+      "published_sha256": "9c064fcf66cf7f95d601ddb6b9277e86035f59a024f59fc2435296ef352a4608",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/result.json",
+      "original_sha256": "bd67098f2f6970bd05a52acb67bdb0f69cd129dd63cd5c721011bf3761c4aa3a",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/result.json",
+      "published_sha256": "ffb966234e671c1dabb45797e8f54443b32dceb9de6da7d90949660474317e36",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/runs/1796234124351857200.json",
+      "original_sha256": "77ca6282e57e1e82b866eff7c2701544ec46a30afd1e0f84fe768b0ce91d7e61",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/runs/1796234124351857200.json",
+      "published_sha256": "3507e339412d0f5d4d4cd3ca7250350a1f095d4ce61b524c9731c08ca3248635",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/runs/1796234253697027400.json",
+      "original_sha256": "825c56059427fe7dba92e9a8f6255fde256f0ede3f1383c5edf38b0c3c7839dc",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/runs/1796234253697027400.json",
+      "published_sha256": "2087c1029ac831cbf5bd56a72dd6fb6b22243b1cbbfa48e57df8ef68388e038c",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/scores.sqlite",
+      "original_sha256": "af32d2e41c1d92fcb302afe2ec6a625caf30d5f46c8177ee825e7e8e53e91b8c",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/scores.sqlite",
+      "published_sha256": "af32d2e41c1d92fcb302afe2ec6a625caf30d5f46c8177ee825e7e8e53e91b8c",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/state.json",
+      "original_sha256": "073a3282f295fccca7894e605224313a7aca606ea9961ac2261536f4d3dc9546",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/state.json",
+      "published_sha256": "81b8d3102e2bcec4cd7d6ee0afa013d2ad7b8b1173a41ec16c6bcd8ac574d3ae",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/triangle-bounds.json",
+      "original_sha256": "d30b82d4dae783b15cfdedf1af26c614eb20e681d66edec70710fcad0dbe3072",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/triangle-bounds.json",
+      "published_sha256": "a2bc6f3ade5c135f4139d4a867adeabb494be4c067f323ccb5b9925e5c95c58d",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/validation/controller-cache-tests.json",
+      "original_sha256": "c146213552bc7e3be31c8cd0572db47cb9f4dce2a9239b57f725e188d73768d2",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/validation/controller-cache-tests.json",
+      "published_sha256": "c146213552bc7e3be31c8cd0572db47cb9f4dce2a9239b57f725e188d73768d2",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/validation/packing-independent.json",
+      "original_sha256": "53ad34e63752a4cafdaa0e8ab0e84a216fb6958aa2f1a1dfe489f80a015d66fd",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/validation/packing-independent.json",
+      "published_sha256": "4add6912a1ed5fdd4d181492b7bb8ca01d7d9ec2d0b6676d253a7ab99aaa84c1",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/validation/production-independent.json",
+      "original_sha256": "883c4c839d9d2cf7a60cf06b63a9fe31790fe75ecafe3618bdfaefa7d9d38cdb",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/validation/production-independent.json",
+      "published_sha256": "8473ad8f198a288abcabf3e4c0d54efd7fc9eb06b6906db072a06c03b5d86d05",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/validation/production-independent.state.json",
+      "original_sha256": "073a3282f295fccca7894e605224313a7aca606ea9961ac2261536f4d3dc9546",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/validation/production-independent.state.json",
+      "published_sha256": "81b8d3102e2bcec4cd7d6ee0afa013d2ad7b8b1173a41ec16c6bcd8ac574d3ae",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/anchor-filtered-no-xz-001/validation/stream-independent.json",
+      "original_sha256": "b1c819e2b1b3c66d7ef32ffc71c90979207a5733481b7d28b42a218062835f37",
+      "published_path": "results/search-progress/anchor-filtered-no-xz-001/validation/stream-independent.json",
+      "published_sha256": "b1c819e2b1b3c66d7ef32ffc71c90979207a5733481b7d28b42a218062835f37",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/positional-candidates-no-xz-001/candidates.jsonl",
+      "original_sha256": "80aa94b1d74b235a4a404daf18d0419497f78984b3c9addc9a77bb74cd5d5f5d",
+      "published_path": "results/search-progress/positional-candidates-no-xz-001/candidates.jsonl",
+      "published_sha256": "80aa94b1d74b235a4a404daf18d0419497f78984b3c9addc9a77bb74cd5d5f5d",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/positional-candidates-no-xz-001/feature-model.json",
+      "original_sha256": "fe2797850348a626b0dd775456f96eedfe64ae773f66cb7d1f419717ebd7dfe8",
+      "published_path": "results/search-progress/positional-candidates-no-xz-001/feature-model.json",
+      "published_sha256": "fe2797850348a626b0dd775456f96eedfe64ae773f66cb7d1f419717ebd7dfe8",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/positional-candidates-no-xz-001/generation.json",
+      "original_sha256": "331f9faaab59d649d54ccd43badc1ee9128abbfdb6e9af575777f21593852734",
+      "published_path": "results/search-progress/positional-candidates-no-xz-001/generation.json",
+      "published_sha256": "c42f4c496c2fa63e46bfe697495ae2475ec5f31faf680e3a4ef6df31b3b170fd",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/positional-candidates-no-xz-001/prior-evaluated-keys.json",
+      "original_sha256": "a215633274e1bd0dd0dd674fe37670315f3d7dac8e0aee534261c34e2c2bdc0d",
+      "published_path": "results/search-progress/positional-candidates-no-xz-001/prior-evaluated-keys.json",
+      "published_sha256": "395568659d3143dc0b76ff60228654f71c9679f03479e1be69b8bdb34c80301c",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/positional-candidates-no-xz-001/README.md",
+      "original_sha256": "dd776fcd83b2c252e11da5a7f7daa5a08194223b774a168bc76fecdf9b468818",
+      "published_path": "results/search-progress/positional-candidates-no-xz-001/README.md",
+      "published_sha256": "56e8411ce13aad58c34a2dabc6032ccb40e043f3aa8f824571b925a9594acd83",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/positional-candidates-no-xz-001/result.json",
+      "original_sha256": "3d4c40062e7db9bcae84c34e3f410bc676115b574b18bde6d54bdec7785352ca",
+      "published_path": "results/search-progress/positional-candidates-no-xz-001/result.json",
+      "published_sha256": "cd5cec382c51c7ed1c0075a02acf91160f6eeaf2cb9f96c80287aba4b60096fd",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/positional-candidates-no-xz-001/score-chunks/00000.json",
+      "original_sha256": "3983e6e1af4beae41a886a6b72ad6836588a53a4929c76052558a19d3ff9c426",
+      "published_path": "results/search-progress/positional-candidates-no-xz-001/score-chunks/00000.json",
+      "published_sha256": "3983e6e1af4beae41a886a6b72ad6836588a53a4929c76052558a19d3ff9c426",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/positional-candidates-no-xz-001/score-chunks/00250.json",
+      "original_sha256": "2bf1c392d5d5c68a43d85effbf9e384d0c4682024273b0fccede980ac2b6cffb",
+      "published_path": "results/search-progress/positional-candidates-no-xz-001/score-chunks/00250.json",
+      "published_sha256": "2bf1c392d5d5c68a43d85effbf9e384d0c4682024273b0fccede980ac2b6cffb",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/positional-candidates-no-xz-001/score-chunks/00500.json",
+      "original_sha256": "2fb3ef9cc93889b24f8e78fc68fc0bcfd744979e772eeb5c25ebd9fc9e979d11",
+      "published_path": "results/search-progress/positional-candidates-no-xz-001/score-chunks/00500.json",
+      "published_sha256": "2fb3ef9cc93889b24f8e78fc68fc0bcfd744979e772eeb5c25ebd9fc9e979d11",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/positional-candidates-no-xz-001/score-chunks/00750.json",
+      "original_sha256": "a078e7d15c05511d20fd55de6a0c9cc571e329e10bdcf2e20be899f440b42082",
+      "published_path": "results/search-progress/positional-candidates-no-xz-001/score-chunks/00750.json",
+      "published_sha256": "a078e7d15c05511d20fd55de6a0c9cc571e329e10bdcf2e20be899f440b42082",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/positional-candidates-no-xz-001/score-chunks/01000.json",
+      "original_sha256": "b7f5bc149701c4e8ce168ce04ef01578eebe0252e420ca5348faeafaee3b7c69",
+      "published_path": "results/search-progress/positional-candidates-no-xz-001/score-chunks/01000.json",
+      "published_sha256": "b7f5bc149701c4e8ce168ce04ef01578eebe0252e420ca5348faeafaee3b7c69",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/positional-candidates-no-xz-001/score-chunks/01250.json",
+      "original_sha256": "dd4e829d00bf489150f78450be7f45543950340b1b373a6c59445c3328303bf9",
+      "published_path": "results/search-progress/positional-candidates-no-xz-001/score-chunks/01250.json",
+      "published_sha256": "dd4e829d00bf489150f78450be7f45543950340b1b373a6c59445c3328303bf9",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/positional-candidates-no-xz-001/score-chunks/01500.json",
+      "original_sha256": "9f9c9a833d5455f250e7ccea20f873c93cd4a77dff7817e5d2d9a4c461dd05f4",
+      "published_path": "results/search-progress/positional-candidates-no-xz-001/score-chunks/01500.json",
+      "published_sha256": "9f9c9a833d5455f250e7ccea20f873c93cd4a77dff7817e5d2d9a4c461dd05f4",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/positional-candidates-no-xz-001/score-chunks/01750.json",
+      "original_sha256": "f052b4d2191b2ff3a1c3cd0f78a8da8a0a9d40ab3cd11eaf9a6730f91348fa77",
+      "published_path": "results/search-progress/positional-candidates-no-xz-001/score-chunks/01750.json",
+      "published_sha256": "f052b4d2191b2ff3a1c3cd0f78a8da8a0a9d40ab3cd11eaf9a6730f91348fa77",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/positional-candidates-no-xz-001/score-chunks/02000.json",
+      "original_sha256": "7c26bbc03a4f7352181fb364439a2e3604d7f6d84d1614adf40632fcef4d6b71",
+      "published_path": "results/search-progress/positional-candidates-no-xz-001/score-chunks/02000.json",
+      "published_sha256": "7c26bbc03a4f7352181fb364439a2e3604d7f6d84d1614adf40632fcef4d6b71",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/positional-candidates-no-xz-001/score-chunks/02250.json",
+      "original_sha256": "c5e782e3f2e0fcbfab74214c78d0af9ab81cc992eb22a0359fdc7295d704de10",
+      "published_path": "results/search-progress/positional-candidates-no-xz-001/score-chunks/02250.json",
+      "published_sha256": "c5e782e3f2e0fcbfab74214c78d0af9ab81cc992eb22a0359fdc7295d704de10",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/positional-candidates-no-xz-001/score-chunks/02500.json",
+      "original_sha256": "5a210d7a1f4eb91d2a1d9f92c70409b5c2903f978e96339cbd650eacff770079",
+      "published_path": "results/search-progress/positional-candidates-no-xz-001/score-chunks/02500.json",
+      "published_sha256": "5a210d7a1f4eb91d2a1d9f92c70409b5c2903f978e96339cbd650eacff770079",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/positional-candidates-no-xz-001/score-chunks/02750.json",
+      "original_sha256": "b24bfc7ee9b9ef241f3c0ce601c22afdc5c1af6101a8eec5c3fdebc3572a780a",
+      "published_path": "results/search-progress/positional-candidates-no-xz-001/score-chunks/02750.json",
+      "published_sha256": "b24bfc7ee9b9ef241f3c0ce601c22afdc5c1af6101a8eec5c3fdebc3572a780a",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/positional-candidates-no-xz-001/score-chunks/03000.json",
+      "original_sha256": "f5c2374ea6770d5ef2a32093ffa7d50588fd720ab90078dd160e0bd70005f296",
+      "published_path": "results/search-progress/positional-candidates-no-xz-001/score-chunks/03000.json",
+      "published_sha256": "f5c2374ea6770d5ef2a32093ffa7d50588fd720ab90078dd160e0bd70005f296",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/positional-candidates-no-xz-001/score-chunks/03250.json",
+      "original_sha256": "2f3393813fa629472691d79f1b409216e6ca84593035b995fba38d1477f20983",
+      "published_path": "results/search-progress/positional-candidates-no-xz-001/score-chunks/03250.json",
+      "published_sha256": "2f3393813fa629472691d79f1b409216e6ca84593035b995fba38d1477f20983",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/positional-candidates-no-xz-001/score-chunks/03500.json",
+      "original_sha256": "529eeb601388f1edec1d753e48e84f4a9172e5fdcf7c0eab432220717036af79",
+      "published_path": "results/search-progress/positional-candidates-no-xz-001/score-chunks/03500.json",
+      "published_sha256": "529eeb601388f1edec1d753e48e84f4a9172e5fdcf7c0eab432220717036af79",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/positional-candidates-no-xz-001/score-chunks/03750.json",
+      "original_sha256": "0d2eac7b36cec1a932aba2f8cef87025fa03a43a0f6d61f9b7780d4f2b49151e",
+      "published_path": "results/search-progress/positional-candidates-no-xz-001/score-chunks/03750.json",
+      "published_sha256": "0d2eac7b36cec1a932aba2f8cef87025fa03a43a0f6d61f9b7780d4f2b49151e",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/positional-candidates-no-xz-001/score-chunks/04000.json",
+      "original_sha256": "2a8e4cf6872e32adff9b425cbe396bddfd0e8047b025c7364e6fde7a4990d550",
+      "published_path": "results/search-progress/positional-candidates-no-xz-001/score-chunks/04000.json",
+      "published_sha256": "2a8e4cf6872e32adff9b425cbe396bddfd0e8047b025c7364e6fde7a4990d550",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/positional-candidates-no-xz-001/score-chunks/04250.json",
+      "original_sha256": "e80e332888a213d02282efa6b05e9e7edb987ffc718b9e4a606adfb0c0e56726",
+      "published_path": "results/search-progress/positional-candidates-no-xz-001/score-chunks/04250.json",
+      "published_sha256": "e80e332888a213d02282efa6b05e9e7edb987ffc718b9e4a606adfb0c0e56726",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/positional-candidates-no-xz-001/score-chunks/04500.json",
+      "original_sha256": "9a00ad03a9c8abb8b844d91ea039464de04ec6703a471d49423ef5621c78ebf0",
+      "published_path": "results/search-progress/positional-candidates-no-xz-001/score-chunks/04500.json",
+      "published_sha256": "9a00ad03a9c8abb8b844d91ea039464de04ec6703a471d49423ef5621c78ebf0",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/positional-candidates-no-xz-001/score-chunks/04750.json",
+      "original_sha256": "277c9dc8898b69f6e91677ccde137b764350f437c357c5569ab399169d48616d",
+      "published_path": "results/search-progress/positional-candidates-no-xz-001/score-chunks/04750.json",
+      "published_sha256": "277c9dc8898b69f6e91677ccde137b764350f437c357c5569ab399169d48616d",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/positional-candidates-no-xz-001/score-chunks/05000.json",
+      "original_sha256": "8eac345fac0482096cc14552e9e1fa70c1fcea8d29aeb1f4618934b3d6d399cf",
+      "published_path": "results/search-progress/positional-candidates-no-xz-001/score-chunks/05000.json",
+      "published_sha256": "8eac345fac0482096cc14552e9e1fa70c1fcea8d29aeb1f4618934b3d6d399cf",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/positional-candidates-no-xz-001/score-chunks/05250.json",
+      "original_sha256": "90ed1da15a09517cf7b3bc7b4d192e8316d441d26ddea91cb0cf56a42b59a53e",
+      "published_path": "results/search-progress/positional-candidates-no-xz-001/score-chunks/05250.json",
+      "published_sha256": "90ed1da15a09517cf7b3bc7b4d192e8316d441d26ddea91cb0cf56a42b59a53e",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/positional-candidates-no-xz-001/score-chunks/05500.json",
+      "original_sha256": "02f725eb3bbfd5833829de9dbfad9aa1e6c861cc4a3e508d91c2fee0cf937dbd",
+      "published_path": "results/search-progress/positional-candidates-no-xz-001/score-chunks/05500.json",
+      "published_sha256": "02f725eb3bbfd5833829de9dbfad9aa1e6c861cc4a3e508d91c2fee0cf937dbd",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/positional-candidates-no-xz-001/score-chunks/05750.json",
+      "original_sha256": "afe7d013e82e8d54e31605cda2d80b989e52a1931580fc77fef93599905639e2",
+      "published_path": "results/search-progress/positional-candidates-no-xz-001/score-chunks/05750.json",
+      "published_sha256": "afe7d013e82e8d54e31605cda2d80b989e52a1931580fc77fef93599905639e2",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/positional-candidates-no-xz-001/score-chunks/06000.json",
+      "original_sha256": "bf874caab96a4e1e57f7af4e7ec2fd8ecdbae88cfbb14ae7f4259b06f26c4e6c",
+      "published_path": "results/search-progress/positional-candidates-no-xz-001/score-chunks/06000.json",
+      "published_sha256": "bf874caab96a4e1e57f7af4e7ec2fd8ecdbae88cfbb14ae7f4259b06f26c4e6c",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/positional-candidates-no-xz-001/score-chunks/06250.json",
+      "original_sha256": "ea0306dc145d08bde88f0eea8a66f58a9a27433147a3c0f9bfa1fb17e39f3939",
+      "published_path": "results/search-progress/positional-candidates-no-xz-001/score-chunks/06250.json",
+      "published_sha256": "ea0306dc145d08bde88f0eea8a66f58a9a27433147a3c0f9bfa1fb17e39f3939",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/positional-candidates-no-xz-001/score-chunks/06500.json",
+      "original_sha256": "30ccb042e555c8e0d75d8c9eefffbd0ff6310c5aa4de3791b3e3241d310d76e1",
+      "published_path": "results/search-progress/positional-candidates-no-xz-001/score-chunks/06500.json",
+      "published_sha256": "30ccb042e555c8e0d75d8c9eefffbd0ff6310c5aa4de3791b3e3241d310d76e1",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/positional-candidates-no-xz-001/score-chunks/06750.json",
+      "original_sha256": "5e59bd95110bffd01105d40b2c5a6df1bc04d29a42ace177bdbb37a77e4383ed",
+      "published_path": "results/search-progress/positional-candidates-no-xz-001/score-chunks/06750.json",
+      "published_sha256": "5e59bd95110bffd01105d40b2c5a6df1bc04d29a42ace177bdbb37a77e4383ed",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/positional-candidates-no-xz-001/score-chunks/07000.json",
+      "original_sha256": "1e917e39995a33b0ed68b7c8c59fc062f43b227c434fb27a79bca82601c29bc5",
+      "published_path": "results/search-progress/positional-candidates-no-xz-001/score-chunks/07000.json",
+      "published_sha256": "1e917e39995a33b0ed68b7c8c59fc062f43b227c434fb27a79bca82601c29bc5",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/positional-candidates-no-xz-001/score-chunks/07250.json",
+      "original_sha256": "3106a059175c191e5f4482728877df0ad5029a12caddbe53b4e09faa53e71ea0",
+      "published_path": "results/search-progress/positional-candidates-no-xz-001/score-chunks/07250.json",
+      "published_sha256": "3106a059175c191e5f4482728877df0ad5029a12caddbe53b4e09faa53e71ea0",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/positional-candidates-no-xz-001/score-chunks/07500.json",
+      "original_sha256": "3a8c14c2098cd5fa253bf443f2ded0c86550fc743849f6b25ac4a573463c824c",
+      "published_path": "results/search-progress/positional-candidates-no-xz-001/score-chunks/07500.json",
+      "published_sha256": "3a8c14c2098cd5fa253bf443f2ded0c86550fc743849f6b25ac4a573463c824c",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/positional-candidates-no-xz-001/score-chunks/07750.json",
+      "original_sha256": "3fb10b5866aa5a6049ead52938272bfa281ffd1441c3d87db3e20fabc821cdac",
+      "published_path": "results/search-progress/positional-candidates-no-xz-001/score-chunks/07750.json",
+      "published_sha256": "3fb10b5866aa5a6049ead52938272bfa281ffd1441c3d87db3e20fabc821cdac",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/positional-candidates-no-xz-001/score-chunks/08000.json",
+      "original_sha256": "ac9fb412ab13f83375ea3ac309f553cb748f2e73da637d264a008a16522f37f2",
+      "published_path": "results/search-progress/positional-candidates-no-xz-001/score-chunks/08000.json",
+      "published_sha256": "ac9fb412ab13f83375ea3ac309f553cb748f2e73da637d264a008a16522f37f2",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/positional-candidates-no-xz-001/score-chunks/08250.json",
+      "original_sha256": "e60ad5cb2a4ba539c1fb4142229a693409f500a5a46e39eefd2e914f9e01ba04",
+      "published_path": "results/search-progress/positional-candidates-no-xz-001/score-chunks/08250.json",
+      "published_sha256": "e60ad5cb2a4ba539c1fb4142229a693409f500a5a46e39eefd2e914f9e01ba04",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/positional-candidates-no-xz-001/score-chunks/08500.json",
+      "original_sha256": "9c9dcbcf1350a0f88d136f25b2a3842d5d838fb9985f1fddbf4e31f1fa03241b",
+      "published_path": "results/search-progress/positional-candidates-no-xz-001/score-chunks/08500.json",
+      "published_sha256": "9c9dcbcf1350a0f88d136f25b2a3842d5d838fb9985f1fddbf4e31f1fa03241b",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/positional-candidates-no-xz-001/score-chunks/08750.json",
+      "original_sha256": "161b93a924353964aa9468df485ff36a74b0328dcf83785d8a226f8e919f253d",
+      "published_path": "results/search-progress/positional-candidates-no-xz-001/score-chunks/08750.json",
+      "published_sha256": "161b93a924353964aa9468df485ff36a74b0328dcf83785d8a226f8e919f253d",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/positional-candidates-no-xz-001/score-chunks/09000.json",
+      "original_sha256": "de353670e2c6f927593b38900bcfa306b8d4614c00b0b8cb78ec5d388fc2305d",
+      "published_path": "results/search-progress/positional-candidates-no-xz-001/score-chunks/09000.json",
+      "published_sha256": "de353670e2c6f927593b38900bcfa306b8d4614c00b0b8cb78ec5d388fc2305d",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/positional-candidates-no-xz-001/score-chunks/09250.json",
+      "original_sha256": "e02b7161f30c2c4aad90e0ee7ce921434a3a87783d03ece0ad06a80c4a5a11a4",
+      "published_path": "results/search-progress/positional-candidates-no-xz-001/score-chunks/09250.json",
+      "published_sha256": "e02b7161f30c2c4aad90e0ee7ce921434a3a87783d03ece0ad06a80c4a5a11a4",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/positional-candidates-no-xz-001/score-chunks/09500.json",
+      "original_sha256": "b22a066780f985ae58b0a836a3ab1a2400ec99069905def21c453b4864593a0d",
+      "published_path": "results/search-progress/positional-candidates-no-xz-001/score-chunks/09500.json",
+      "published_sha256": "b22a066780f985ae58b0a836a3ab1a2400ec99069905def21c453b4864593a0d",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/positional-candidates-no-xz-001/score-chunks/09750.json",
+      "original_sha256": "b49eff3738d895f4c01565a07d70853e504dbb4c0949cce6b72bd39f7a8f8827",
+      "published_path": "results/search-progress/positional-candidates-no-xz-001/score-chunks/09750.json",
+      "published_sha256": "b49eff3738d895f4c01565a07d70853e504dbb4c0949cce6b72bd39f7a8f8827",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/positional-candidates-no-xz-001/score-plan.json",
+      "original_sha256": "eb7b9a13fae0e9c005e6da3c0d5e6e43b21c4716e2f7f3bd87689b1d7430f4ca",
+      "published_path": "results/search-progress/positional-candidates-no-xz-001/score-plan.json",
+      "published_sha256": "8a1be03664fc4803f2a8d18eb622d1c63357169804e6fc0876ce4d3ef878cc6f",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/positional-candidates-no-xz-001/scores.jsonl",
+      "original_sha256": "28a0c28c7dec14b13f15f0bfb6399d0c9bb73441582401492b39f5b66d9957e6",
+      "published_path": "results/search-progress/positional-candidates-no-xz-001/scores.jsonl",
+      "published_sha256": "28a0c28c7dec14b13f15f0bfb6399d0c9bb73441582401492b39f5b66d9957e6",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/positional-candidates-no-xz-001/scores.sqlite",
+      "original_sha256": "f97162820004c1537d6ca76c22d710101821dfd24a7b0768be9b8abf8cb32a8e",
+      "published_path": "results/search-progress/positional-candidates-no-xz-001/scores.sqlite",
+      "published_sha256": "f97162820004c1537d6ca76c22d710101821dfd24a7b0768be9b8abf8cb32a8e",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/positional-candidates-no-xz-001/validation/generation-independent.json",
+      "original_sha256": "b7e4b0d2da1dc3ae32aa4df96096b748fedd51c8d489d1d7ef7d7690266bf2fc",
+      "published_path": "results/search-progress/positional-candidates-no-xz-001/validation/generation-independent.json",
+      "published_sha256": "2ae564b726a87b61877622eaabbe0916f8baad2de448b844f05c52dcfc1e1662",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/positional-candidates-no-xz-001/validation/generation-tests.json",
+      "original_sha256": "9a52a325e885f411ec2f01531cbae74aec4f9f74d0666200a9ef3aeb4875d270",
+      "published_path": "results/search-progress/positional-candidates-no-xz-001/validation/generation-tests.json",
+      "published_sha256": "ad45e88c5fe11061d5aca1761079aba92d9ba9e15b279ab1877382dfe2a50da3",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/positional-candidates-no-xz-001/validation/production-independent.json",
+      "original_sha256": "b082910e34a4e7184ae9441a95aad7a51c5f621ce3654853f74cb462dfb59af7",
+      "published_path": "results/search-progress/positional-candidates-no-xz-001/validation/production-independent.json",
+      "published_sha256": "c842c429eb34ff04565c9c90a39b552803492b0e1a5a1aab57cd6109384821b4",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/positional-candidates-no-xz-001/validation/scoring-controller-tests.json",
+      "original_sha256": "9c745ca78625c79ead64e60aefa7b73b321034a9419264c3252b4614c30d9068",
+      "published_path": "results/search-progress/positional-candidates-no-xz-001/validation/scoring-controller-tests.json",
+      "published_sha256": "9c745ca78625c79ead64e60aefa7b73b321034a9419264c3252b4614c30d9068",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/parallel-scoring-benchmark-001/plan.json",
+      "original_sha256": "0cb5a8b3b858a9a5024bc2055c76fd9a1a938675c981f76ded2a09717ba0d480",
+      "published_path": "results/search-progress/parallel-scoring-benchmark-001/plan.json",
+      "published_sha256": "04839e85ee775d720629bf797d1747479d60839dee957d5a9a46ff2557e96d76",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/parallel-scoring-benchmark-001/README.md",
+      "original_sha256": "a02378a8a9c0c620d769e39ddf711a836a0b91c10bb08c64df03c6722658c915",
+      "published_path": "results/search-progress/parallel-scoring-benchmark-001/README.md",
+      "published_sha256": "2d6bfbb96f19b52bbc9d8d9d4dc69278e199c380893ffc854f4b27032a7b6d6f",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/parallel-scoring-benchmark-001/result.json",
+      "original_sha256": "1f2f584df9b347da97e5234d9af62a67fab8b42f25501b95f05c0a4c39d736d3",
+      "published_path": "results/search-progress/parallel-scoring-benchmark-001/result.json",
+      "published_sha256": "4fb0545f0d08284862fc01ef93bb223429dc872787f9c6bd84d6977093e4b5c8",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/parallel-scoring-benchmark-001/trial-00.json",
+      "original_sha256": "a9274e6ada21619cb9b8e27d5c48d8cf6cd036ee6b149959b3e6aa707d103968",
+      "published_path": "results/search-progress/parallel-scoring-benchmark-001/trial-00.json",
+      "published_sha256": "a9274e6ada21619cb9b8e27d5c48d8cf6cd036ee6b149959b3e6aa707d103968",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/parallel-scoring-benchmark-001/trial-01.json",
+      "original_sha256": "a6d37da2537a20ced0e36ea6d9a6b729cccb815133f1a28bea6ade47fc06719a",
+      "published_path": "results/search-progress/parallel-scoring-benchmark-001/trial-01.json",
+      "published_sha256": "a6d37da2537a20ced0e36ea6d9a6b729cccb815133f1a28bea6ade47fc06719a",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/parallel-scoring-benchmark-001/trial-02.json",
+      "original_sha256": "3e9feac6d3570be1937cd3f66e3f5a6c48cbc26b0be8b5d42ec1b7ff058ee6fe",
+      "published_path": "results/search-progress/parallel-scoring-benchmark-001/trial-02.json",
+      "published_sha256": "3e9feac6d3570be1937cd3f66e3f5a6c48cbc26b0be8b5d42ec1b7ff058ee6fe",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/parallel-scoring-benchmark-001/trial-03.json",
+      "original_sha256": "a9456a2e58087ecaf252ec7cdf6072d24fdb1fb63f31f9b29e979ea679b181c4",
+      "published_path": "results/search-progress/parallel-scoring-benchmark-001/trial-03.json",
+      "published_sha256": "a9456a2e58087ecaf252ec7cdf6072d24fdb1fb63f31f9b29e979ea679b181c4",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/parallel-scoring-benchmark-001/trial-04.json",
+      "original_sha256": "1f996520d04a358fe6afead9a82e54844f26426d8aae29dfd0b560dbf830e51f",
+      "published_path": "results/search-progress/parallel-scoring-benchmark-001/trial-04.json",
+      "published_sha256": "1f996520d04a358fe6afead9a82e54844f26426d8aae29dfd0b560dbf830e51f",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/parallel-scoring-benchmark-001/trial-05.json",
+      "original_sha256": "a50c6dae30435d83a70ec8177e415b3bf31113b634420c8ec6e8a252d0591050",
+      "published_path": "results/search-progress/parallel-scoring-benchmark-001/trial-05.json",
+      "published_sha256": "a50c6dae30435d83a70ec8177e415b3bf31113b634420c8ec6e8a252d0591050",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/parallel-scoring-benchmark-001/trial-06.json",
+      "original_sha256": "b4a789e1cf412a1eae2e8df3cb5f4d2e1c15db7753bc0f2b0ce7325da82553f0",
+      "published_path": "results/search-progress/parallel-scoring-benchmark-001/trial-06.json",
+      "published_sha256": "b4a789e1cf412a1eae2e8df3cb5f4d2e1c15db7753bc0f2b0ce7325da82553f0",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/parallel-scoring-benchmark-001/trial-07.json",
+      "original_sha256": "c6a55459eabab34be4fcaacba4a25e1166108ed059b754e08c757530bbdf7f0a",
+      "published_path": "results/search-progress/parallel-scoring-benchmark-001/trial-07.json",
+      "published_sha256": "c6a55459eabab34be4fcaacba4a25e1166108ed059b754e08c757530bbdf7f0a",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/parallel-scoring-benchmark-001/validation.json",
+      "original_sha256": "c8ca073c6b5d15bd5571ec718af6544f138f22afad8b14ef4c84260658e87a22",
+      "published_path": "results/search-progress/parallel-scoring-benchmark-001/validation.json",
+      "published_sha256": "a36ef6b2d8cd9300a91b000e074250f0947708dffa4ff802529d133b83cf2a9b",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/promising-parallel-no-xz-002/candidates.jsonl",
+      "original_sha256": "2cec07dde9b4623adf623aee60628ddf047ce190a8ba4a0c234b3f28dcc4e9cf",
+      "published_path": "results/search-progress/promising-parallel-no-xz-002/candidates.jsonl",
+      "published_sha256": "2cec07dde9b4623adf623aee60628ddf047ce190a8ba4a0c234b3f28dcc4e9cf",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/promising-parallel-no-xz-002/generation.json",
+      "original_sha256": "f58c4d93f2fa779e8bc03334f5dbcd0bcb182871dfb4bf3ef24f99be3f59fad1",
+      "published_path": "results/search-progress/promising-parallel-no-xz-002/generation.json",
+      "published_sha256": "b14f279043bd76b79b336dced100eac0aa687e854b8b054bc84f03aefd1e7883",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/promising-parallel-no-xz-002/prior-evaluated-keys.json",
+      "original_sha256": "1266bfc125c99f25fba6892992fc70c4cef7aabad5868fa469eb630987fdf52a",
+      "published_path": "results/search-progress/promising-parallel-no-xz-002/prior-evaluated-keys.json",
+      "published_sha256": "f7e338090688fdd18a301808dc5b24b050cf80d4b6413fa37e74f8b71353f869",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/promising-parallel-no-xz-002/README.md",
+      "original_sha256": "423a8990d17117ca65ed0ad51d5216f488b093dd129c9aa8c4c71043d78f5d62",
+      "published_path": "results/search-progress/promising-parallel-no-xz-002/README.md",
+      "published_sha256": "05799a204f8a92d0dee039ff4a058736278bb59a61871cc2a5b0ceef9c8925cc",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/promising-parallel-no-xz-002/result.json",
+      "original_sha256": "803fbc04ff1083f6122c8e93f4d15cbbd0c4a92c1d07d94f053d531b5fec3dba",
+      "published_path": "results/search-progress/promising-parallel-no-xz-002/result.json",
+      "published_sha256": "c948e6789f79803f9d7be8dea3b71a223d09a604e1a29c732b3d6a5eee8e5c6d",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/promising-parallel-no-xz-002/runs/1796237794433535500.json",
+      "original_sha256": "bff94331042695bf664bfde24bd3dfe79bd6f5293f294ebaaaee18c2d2cf11cc",
+      "published_path": "results/search-progress/promising-parallel-no-xz-002/runs/1796237794433535500.json",
+      "published_sha256": "251a04dda8ce381d3ac2d6be6cc094e260fe37bdfeab3b9c6a2ba972e6c1f316",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/promising-parallel-no-xz-002/score-chunks/00000.json",
+      "original_sha256": "03f01803739024817e8414570cafa20e16d079461ddb59238b942fbdc19f7794",
+      "published_path": "results/search-progress/promising-parallel-no-xz-002/score-chunks/00000.json",
+      "published_sha256": "6c8e1034abcd030c75b83e1765d236f200cb062d97e30452e00599fd7930cdf7",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/promising-parallel-no-xz-002/score-chunks/00448.json",
+      "original_sha256": "a461112b2467db04de1c467f76f6e52c5d998bea531b90929da06cb8b31f53d3",
+      "published_path": "results/search-progress/promising-parallel-no-xz-002/score-chunks/00448.json",
+      "published_sha256": "8615ad31aed0d1c730e46aa3a547ec6128e79665974be808f350e61d3ecae2d3",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/promising-parallel-no-xz-002/score-chunks/00896.json",
+      "original_sha256": "91105e862da192f1274ded8156ca599091028ffc254b87a29a45c54665ade9f2",
+      "published_path": "results/search-progress/promising-parallel-no-xz-002/score-chunks/00896.json",
+      "published_sha256": "682dc080572571f63aff161ec1a951ba20d16d709b57eefbd809b37c096b3ce2",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/promising-parallel-no-xz-002/score-chunks/01344.json",
+      "original_sha256": "5005d76554e0f1d85479180e10de43b80d7ef77ca3bdba85b96760448d6b638f",
+      "published_path": "results/search-progress/promising-parallel-no-xz-002/score-chunks/01344.json",
+      "published_sha256": "ec854390a2acd0c384c0e3df1fcd305c103ba38419d528588f8cbcd590a31420",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/promising-parallel-no-xz-002/score-chunks/01792.json",
+      "original_sha256": "88b80771686bc1fb85747691306cd1562c8353f20b2133b21c42bfa1a3eaadc0",
+      "published_path": "results/search-progress/promising-parallel-no-xz-002/score-chunks/01792.json",
+      "published_sha256": "ccbc3f3d306b70b8d8cb2cbb59df9258b7c99fff29772c0a4a34a37267545647",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/promising-parallel-no-xz-002/score-chunks/02240.json",
+      "original_sha256": "e4fa4954b181ece7add9a881ebdcf5ac914ebcec068ef52e7859edea2e6e9f9c",
+      "published_path": "results/search-progress/promising-parallel-no-xz-002/score-chunks/02240.json",
+      "published_sha256": "b3bdd5b7aa59cce47fe9353f82093c763a50c3c1f1e620cfdc99dedee20a1dd5",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/promising-parallel-no-xz-002/score-chunks/02688.json",
+      "original_sha256": "2b3a2e5563e22d7f3943d5af0024068bada71e7bec0de2088662661ca39fac81",
+      "published_path": "results/search-progress/promising-parallel-no-xz-002/score-chunks/02688.json",
+      "published_sha256": "e8715f32b9cd1d27beef85c55d6a9b9d923e0a4b03e0a379a2637677ebd49ca9",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/promising-parallel-no-xz-002/score-chunks/03136.json",
+      "original_sha256": "92e716049819d79c6d0ed986ed4ae20d8da7f4c33d8018f08414e51cf422cf14",
+      "published_path": "results/search-progress/promising-parallel-no-xz-002/score-chunks/03136.json",
+      "published_sha256": "ebcc4550449be1ed31d681f5758084ff3c6036d7c8d19f7d6541eddded41c9c5",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/promising-parallel-no-xz-002/score-chunks/03584.json",
+      "original_sha256": "4f8c60368b98aa78fa38bd983e889d44f587b66b34fefb6ed556afe10aee6420",
+      "published_path": "results/search-progress/promising-parallel-no-xz-002/score-chunks/03584.json",
+      "published_sha256": "9279fa1ccb5f5c7ad36d82d62ea3debfe7c263c48a64af989126f08ce185865b",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/promising-parallel-no-xz-002/score-chunks/04032.json",
+      "original_sha256": "35f48f57b8690d7d8eb1a2da17261c6a08b11c683b7101a3b97bd0016918caf6",
+      "published_path": "results/search-progress/promising-parallel-no-xz-002/score-chunks/04032.json",
+      "published_sha256": "9611b80fb2ce236507c77dbd617f03c49fa7496e3f1bb865a1e5d72fcd70c930",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/promising-parallel-no-xz-002/score-chunks/04480.json",
+      "original_sha256": "c249e34b4161569c4481debd6a1a90e2c5ea1f7ac1fc1e263e3d2cff30b19fd3",
+      "published_path": "results/search-progress/promising-parallel-no-xz-002/score-chunks/04480.json",
+      "published_sha256": "f779824fae41de0c56810f46776ce09b795704e20b78ea31454da95a778dd1d7",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/promising-parallel-no-xz-002/score-chunks/04928.json",
+      "original_sha256": "7013a06b5c5e5bf7b99e4b0fc70e629b104b89d53290d5cec5a65775cc887093",
+      "published_path": "results/search-progress/promising-parallel-no-xz-002/score-chunks/04928.json",
+      "published_sha256": "9f06f65abb67306688bb4912c6a7c47691581ca7b8e3e44d6058b60638897d28",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/promising-parallel-no-xz-002/score-chunks/05376.json",
+      "original_sha256": "637cbcb86f76bd8131035e986f73b8cd903addf59d57fc93c7f2fb67b7666490",
+      "published_path": "results/search-progress/promising-parallel-no-xz-002/score-chunks/05376.json",
+      "published_sha256": "41707f84aac37e2ea68ec9cd74311f2be9cba070a3f16f63d9ca33068d7c74d1",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/promising-parallel-no-xz-002/score-chunks/05824.json",
+      "original_sha256": "d476d89db6bfde1118f413eb4ea0c8ba8d0816f1908906148c44bc3680ed1002",
+      "published_path": "results/search-progress/promising-parallel-no-xz-002/score-chunks/05824.json",
+      "published_sha256": "24287638f0a893d273b2091b8179ca467188bc3388c302f8774b729e29ce04c4",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/promising-parallel-no-xz-002/score-chunks/06272.json",
+      "original_sha256": "ad332f834c48505ad03a0962150a1883e5f0dc35a0426b5ac64f02d7f238e26b",
+      "published_path": "results/search-progress/promising-parallel-no-xz-002/score-chunks/06272.json",
+      "published_sha256": "863b1a1e3fce5d3075146e356f95e853d0aef6f402422193fc41005af0bead76",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/promising-parallel-no-xz-002/score-chunks/06720.json",
+      "original_sha256": "3e0767443ed61436b4cc45c2a3a2eafbe67e7e63d08b27755b9cb1dcd1ca2904",
+      "published_path": "results/search-progress/promising-parallel-no-xz-002/score-chunks/06720.json",
+      "published_sha256": "791e99c19954c6021779a09b743994c6d1d05679bb9981706da07c786bb41090",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/promising-parallel-no-xz-002/score-chunks/07168.json",
+      "original_sha256": "4f18a738e5390e2c4b99067ce95d434cf0d6247bf85ab540acd04d8655cb4604",
+      "published_path": "results/search-progress/promising-parallel-no-xz-002/score-chunks/07168.json",
+      "published_sha256": "301c80d8a511fd34f9c8410782c80e764e25e18135a0f96ace70f33975c09122",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/promising-parallel-no-xz-002/score-chunks/07616.json",
+      "original_sha256": "896d59b198ae25b860c68e72fb8ef5bbd8060dc39916f12c72c29917280b7259",
+      "published_path": "results/search-progress/promising-parallel-no-xz-002/score-chunks/07616.json",
+      "published_sha256": "e8cd1da02dbe973840d8195634a4c3ff8b3c94a5f1b88c872f7c77a94e19c7da",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/promising-parallel-no-xz-002/score-chunks/08064.json",
+      "original_sha256": "9e72cd778b23759040838f6ea74bc6cbe6a48442bd883ae5e27f41e33bfc6e0b",
+      "published_path": "results/search-progress/promising-parallel-no-xz-002/score-chunks/08064.json",
+      "published_sha256": "df73cacd2ebf8934580d710debd7bdc2a731988a443ebcbc9045fcdec3618f56",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/promising-parallel-no-xz-002/score-chunks/08512.json",
+      "original_sha256": "8715cfbf5af6c790cfbd26026d579d821e02f41975a92d2e42bf5543d69628aa",
+      "published_path": "results/search-progress/promising-parallel-no-xz-002/score-chunks/08512.json",
+      "published_sha256": "f1f6300148de3b680171b122961fd6ff398752460d8e005196e8ee3d1ab4a3af",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/promising-parallel-no-xz-002/score-chunks/08960.json",
+      "original_sha256": "557ed4198fbc6484b48171de82b229e9f7c250c3c4e48bc3c075db34b78c69b7",
+      "published_path": "results/search-progress/promising-parallel-no-xz-002/score-chunks/08960.json",
+      "published_sha256": "27988f7adf69fdb8a90d088b9332a6b4f737cea43fd4ab74a925912bd14050e6",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/promising-parallel-no-xz-002/score-chunks/09408.json",
+      "original_sha256": "7ecbd455ec41efdda811781d1e82b87ebeda875fc8caaa837b3a368c01a5f2bc",
+      "published_path": "results/search-progress/promising-parallel-no-xz-002/score-chunks/09408.json",
+      "published_sha256": "49901002680948a92568c6b26527c75131cc32dce73e3dbbff467904f611c79f",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/promising-parallel-no-xz-002/score-chunks/09856.json",
+      "original_sha256": "a8ae7f55dae4d17d071aedc0e7fe9daf4c323b9f0ea9616134141244a51687fa",
+      "published_path": "results/search-progress/promising-parallel-no-xz-002/score-chunks/09856.json",
+      "published_sha256": "7d7b3f15d2391ca740769a19107b03b7abca56fe23fff8348540cae31efdc5be",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/promising-parallel-no-xz-002/score-plan.json",
+      "original_sha256": "62f9721ed7af1506dfc83441827b6cbbcba769f64493458704cf18d3c8455e59",
+      "published_path": "results/search-progress/promising-parallel-no-xz-002/score-plan.json",
+      "published_sha256": "353c8bfae1832b84e885a654b608d8feb936bc16f7908698b9e8b2f349e67d2f",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/promising-parallel-no-xz-002/scores.jsonl",
+      "original_sha256": "8fe2c9301686beb8006380932f8533547d3191bd05ee4b3c0e93de101f41a359",
+      "published_path": "results/search-progress/promising-parallel-no-xz-002/scores.jsonl",
+      "published_sha256": "8fe2c9301686beb8006380932f8533547d3191bd05ee4b3c0e93de101f41a359",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/promising-parallel-no-xz-002/scores.sqlite",
+      "original_sha256": "2d46e96557533ed430de2bb2ffd3267a50602dae58887ed74c897141ca7ab7f5",
+      "published_path": "results/search-progress/promising-parallel-no-xz-002/scores.sqlite",
+      "published_sha256": "2d46e96557533ed430de2bb2ffd3267a50602dae58887ed74c897141ca7ab7f5",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/promising-parallel-no-xz-002/selected-parent-receipts.json",
+      "original_sha256": "e5379882027711d7862ca022d734ff9444f6b6c7148d92d2171cf516b50e7226",
+      "published_path": "results/search-progress/promising-parallel-no-xz-002/selected-parent-receipts.json",
+      "published_sha256": "d333c16d42114f3e78ed46dd41d3906233ab4c22623ff8084a3678a78a352cb8",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/promising-parallel-no-xz-002/validation/controller-tests.json",
+      "original_sha256": "10798336a8904f7b151c24012066cd11a6afd308b83d239df99a1b1842c782f7",
+      "published_path": "results/search-progress/promising-parallel-no-xz-002/validation/controller-tests.json",
+      "published_sha256": "10798336a8904f7b151c24012066cd11a6afd308b83d239df99a1b1842c782f7",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/promising-parallel-no-xz-002/validation/generation-independent.json",
+      "original_sha256": "6179aa2dd7d8ff85d8c8e457a90a870eb6c1de7eeb951018c6e200c54dffdfd7",
+      "published_path": "results/search-progress/promising-parallel-no-xz-002/validation/generation-independent.json",
+      "published_sha256": "896698146c4910aba52bfb5628ae20bb7f724f3eb6574c903b9e1b00902f9b60",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/promising-parallel-no-xz-002/validation/generation-tests.json",
+      "original_sha256": "e6f4b96d064ace62e533d56c7f194b91da901814ff07b27d8480dd2d98ba9cab",
+      "published_path": "results/search-progress/promising-parallel-no-xz-002/validation/generation-tests.json",
+      "published_sha256": "20f2e3e689be944b2e0d286c771930436921957e43f4056af18cf31db7ffbaf4",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/promising-parallel-no-xz-002/validation/historical-overlap-note.json",
+      "original_sha256": "3195e19df12a88ae53288aedd4dc724e8a3e097bb1b96531e2b2328a727e1fed",
+      "published_path": "results/search-progress/promising-parallel-no-xz-002/validation/historical-overlap-note.json",
+      "published_sha256": "41b68898f5b78435645b2de974dfd651e55b2546d0455c1145d1d4fbe9b3b0ed",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/promising-parallel-no-xz-002/validation/pool-tests.json",
+      "original_sha256": "ca694b2e03c3eca016f054c6bf41094b913228aa7e3e32bc11e9a33c50d34edd",
+      "published_path": "results/search-progress/promising-parallel-no-xz-002/validation/pool-tests.json",
+      "published_sha256": "8eb873e6df28355d08f68070a509c09880a7c250ee1ccbba11d66fddb0232aa2",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/promising-parallel-no-xz-002/validation/production-independent.json",
+      "original_sha256": "7d9b37056c1ef1b2a60bd2b2582b53f02d89cdfd968d198edc262eae3a07ad43",
+      "published_path": "results/search-progress/promising-parallel-no-xz-002/validation/production-independent.json",
+      "published_sha256": "d885028be69793e5104ee3a8af78982e5b804465a68087b486f87a4ee620f9e9",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/validation/mixed-length-single-certificate.json",
+      "original_sha256": "e745902f041524234b79ae77769b85c1b9c472bf6f9fab6fb49ab8d7f872ee0c",
+      "published_path": "results/search-progress/proof-validation/mixed-length-single-certificate.json",
+      "published_sha256": "447cba7e06ccad90bd0ead473dee88a75ae8afb59b1ea2c1d0ab80cbf71a3454",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/validation/single-frontier-proof-001-L7-audit-003.json",
+      "original_sha256": "34fa848f3bf2d4686df82933ce7ea5087eb00edce19dd6bfeefd3e3f9df76205",
+      "published_path": "results/search-progress/proof-validation/single-frontier-proof-001-L7-audit-003.json",
+      "published_sha256": "4bca07f4da23ee70e4a48120217722915058af25a9997707ee7ba786a293ef87",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/validation/single-frontier-proof-001-L8-audit-001.json",
+      "original_sha256": "a8ae34d1188b3aeaff652ab301908275d35f43a07f7d7e7f275cc6936895d347",
+      "published_path": "results/search-progress/proof-validation/single-frontier-proof-001-L8-audit-001.json",
+      "published_sha256": "15e2e1d36007c8015bc6c181d4d4b66efee66a13f2127cb4707b353e5ea88a6c",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/validation/single-frontier-controller-audit-002.json",
+      "original_sha256": "a8447a1f1995f5edf060721f314d18a4806294ca907782b703e24741f4db1e4a",
+      "published_path": "results/search-progress/proof-validation/single-frontier-controller-audit-002.json",
+      "published_sha256": "a8447a1f1995f5edf060721f314d18a4806294ca907782b703e24741f4db1e4a",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/validation/single-frontier-expander-independent-fixtures-001.json",
+      "original_sha256": "cf65ba1f08c67eac5b762b0bc4e7bd33712a7834016d86e47c6653fe8d99b28d",
+      "published_path": "results/search-progress/proof-validation/single-frontier-expander-independent-fixtures-001.json",
+      "published_sha256": "cf65ba1f08c67eac5b762b0bc4e7bd33712a7834016d86e47c6653fe8d99b28d",
+      "transformation": "Byte-identical copy."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/validation/single-search-index-L7-audit-001.json",
+      "original_sha256": "21af627b692cbd38bbe7cced78fbfb9db2962982ba60ab62ae03b5d784c6efc3",
+      "published_path": "results/search-progress/proof-validation/single-search-index-L7-audit-001.json",
+      "published_sha256": "2980a758a1b2bee0f2fa68bffde4362d0aa61496da2b56e877fc3753d36e1011",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/validation/single-search-index-L8-audit-001.json",
+      "original_sha256": "8b53595a7690fc7d3ad88eb900dcf46f043cbd484fce12e81fa329bca35689bb",
+      "published_path": "results/search-progress/proof-validation/single-search-index-L8-audit-001.json",
+      "published_sha256": "63d925b96c0cc25452c7d7294088fd820cbda53ce2e6ca4f14d5bb9b0d516f00",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/validation/single-search-resume-L7-before-audit.json",
+      "original_sha256": "759684bbc3dd27eea7bc97cf832b63980d9a23899fc525ea8278c22ae7520388",
+      "published_path": "results/search-progress/proof-validation/single-search-resume-L7-before-audit.json",
+      "published_sha256": "c46f9cfe211611f73338feea73dd1b670fed5bba79c05812c226502df79ae4e9",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "outputs/global-search-max8/validation/main-L8-bounded-pass-audit.json",
+      "original_sha256": "239ecfb0a9f0fd5bd74f363e8795603e17637d34188a3e6c2a8970bd2d14fcb3",
+      "published_path": "results/search-progress/proof-validation/main-L8-bounded-pass-audit.json",
+      "published_sha256": "d1661876e17c530df3e00979a7a848267fca6f90b7d324a35b4e7f2431270a57",
+      "transformation": "Machine-local workspace/user-home prefixes redacted; archived Markdown links mapped to bundled files or labeled historical. Numerical evidence and original hash references retained."
+    },
+    {
+      "original_workspace_path": "scripts/analyze_anchor_benchmark.py",
+      "original_sha256": "f2e66424c6fd166369636085aaed651922f9207f60d32ba53bf6b73431515cf0",
+      "published_path": "research/code/original/scripts/analyze_anchor_benchmark.py",
+      "published_sha256": "f2e66424c6fd166369636085aaed651922f9207f60d32ba53bf6b73431515cf0",
+      "transformation": "Byte-identical research reference source."
+    },
+    {
+      "original_workspace_path": "scripts/anchor_filtered_stream.rs",
+      "original_sha256": "fcf35bfdc14cc774804046ff17441c626d90e6f3f384b35590df7194a0c25d56",
+      "published_path": "research/code/original/scripts/anchor_filtered_stream.rs",
+      "published_sha256": "fcf35bfdc14cc774804046ff17441c626d90e6f3f384b35590df7194a0c25d56",
+      "transformation": "Byte-identical research reference source."
+    },
+    {
+      "original_workspace_path": "scripts/anchor_score_cache.py",
+      "original_sha256": "ac2bf4b8d4a12ce743be5e724e169a8f3a84d9b54774222b41acd6ae34ffd937",
+      "published_path": "research/code/original/scripts/anchor_score_cache.py",
+      "published_sha256": "ac2bf4b8d4a12ce743be5e724e169a8f3a84d9b54774222b41acd6ae34ffd937",
+      "transformation": "Byte-identical research reference source."
+    },
+    {
+      "original_workspace_path": "scripts/anchor_variant_benchmark.rs",
+      "original_sha256": "92cae67a4f8d46047fd20b7f81f4b6a8b3249785450601ab191ae8773e0c6bec",
+      "published_path": "research/code/original/scripts/anchor_variant_benchmark.rs",
+      "published_sha256": "92cae67a4f8d46047fd20b7f81f4b6a8b3249785450601ab191ae8773e0c6bec",
+      "transformation": "Byte-identical research reference source."
+    },
+    {
+      "original_workspace_path": "scripts/audit_anchor_filtered_search.py",
+      "original_sha256": "b1edd19bab2034454cfa981ac95a8d856e4007571da3af1a6418414e28bc25c3",
+      "published_path": "research/code/original/scripts/audit_anchor_filtered_search.py",
+      "published_sha256": "b1edd19bab2034454cfa981ac95a8d856e4007571da3af1a6418414e28bc25c3",
+      "transformation": "Byte-identical research reference source."
+    },
+    {
+      "original_workspace_path": "scripts/audit_anchor_filtered_stream.py",
+      "original_sha256": "3f6d5121bfd41876f2bc0f32a35c4032442ffe377d4a8ee358d1e126894c880b",
+      "published_path": "research/code/original/scripts/audit_anchor_filtered_stream.py",
+      "published_sha256": "3f6d5121bfd41876f2bc0f32a35c4032442ffe377d4a8ee358d1e126894c880b",
+      "transformation": "Byte-identical research reference source."
+    },
+    {
+      "original_workspace_path": "scripts/audit_anchor_packing.py",
+      "original_sha256": "0eaac4a0a5ae99e395b28d0f12c1cf605e22df6974292b3229d177ee085507fb",
+      "published_path": "research/code/original/scripts/audit_anchor_packing.py",
+      "published_sha256": "0eaac4a0a5ae99e395b28d0f12c1cf605e22df6974292b3229d177ee085507fb",
+      "transformation": "Byte-identical research reference source."
+    },
+    {
+      "original_workspace_path": "scripts/audit_parallel_promising_batch.py",
+      "original_sha256": "0c22e487b391d7832fb732b713656397040fe22c3345e317b55d3569eb5c18d1",
+      "published_path": "research/code/original/scripts/audit_parallel_promising_batch.py",
+      "published_sha256": "0c22e487b391d7832fb732b713656397040fe22c3345e317b55d3569eb5c18d1",
+      "transformation": "Byte-identical research reference source."
+    },
+    {
+      "original_workspace_path": "scripts/audit_parallel_promising_inputs.py",
+      "original_sha256": "b6ea5fe6a74b69190ec2426fe01b1488f62dd2f9db696f4feccee90ee5721abf",
+      "published_path": "research/code/original/scripts/audit_parallel_promising_inputs.py",
+      "published_sha256": "b6ea5fe6a74b69190ec2426fe01b1488f62dd2f9db696f4feccee90ee5721abf",
+      "transformation": "Byte-identical research reference source."
+    },
+    {
+      "original_workspace_path": "scripts/audit_parallel_scoring_benchmark.py",
+      "original_sha256": "9a314b111cb01854d828df55e6992e1da2c3a3d6f4488bd7575fff152702b12c",
+      "published_path": "research/code/original/scripts/audit_parallel_scoring_benchmark.py",
+      "published_sha256": "9a314b111cb01854d828df55e6992e1da2c3a3d6f4488bd7575fff152702b12c",
+      "transformation": "Byte-identical research reference source."
+    },
+    {
+      "original_workspace_path": "scripts/audit_positional_candidate_pilot.py",
+      "original_sha256": "1da85eedeee8ccaf056708f3b99ca37b4addd0a26e2f9f18ea5b37661de85f0c",
+      "published_path": "research/code/original/scripts/audit_positional_candidate_pilot.py",
+      "published_sha256": "1da85eedeee8ccaf056708f3b99ca37b4addd0a26e2f9f18ea5b37661de85f0c",
+      "transformation": "Byte-identical research reference source."
+    },
+    {
+      "original_workspace_path": "scripts/audit_single_frontier_expander.py",
+      "original_sha256": "c6d0d51ae18b0577b8de71d76e7b41c116fe27efd0b774528e4fc1966e02ffb7",
+      "published_path": "research/code/original/scripts/audit_single_frontier_expander.py",
+      "published_sha256": "c6d0d51ae18b0577b8de71d76e7b41c116fe27efd0b774528e4fc1966e02ffb7",
+      "transformation": "Byte-identical research reference source."
+    },
+    {
+      "original_workspace_path": "scripts/audit_single_frontier_proof.py",
+      "original_sha256": "e2b2d24d4070bf290cc9e7b9065ee8d22cd2e0c7faa2609eee9a11b3c0461cfd",
+      "published_path": "research/code/original/scripts/audit_single_frontier_proof.py",
+      "published_sha256": "e2b2d24d4070bf290cc9e7b9065ee8d22cd2e0c7faa2609eee9a11b3c0461cfd",
+      "transformation": "Byte-identical research reference source."
+    },
+    {
+      "original_workspace_path": "scripts/audit_single_threshold_bounds.py",
+      "original_sha256": "dab66fcb0d5d4ec87f7806ffeab7f80b46cd3eaa2d928790a3e45b9d19bb7977",
+      "published_path": "research/code/original/scripts/audit_single_threshold_bounds.py",
+      "published_sha256": "dab66fcb0d5d4ec87f7806ffeab7f80b46cd3eaa2d928790a3e45b9d19bb7977",
+      "transformation": "Byte-identical research reference source."
+    },
+    {
+      "original_workspace_path": "scripts/audit_single_threshold_search.py",
+      "original_sha256": "89b93cf9c591ddd73c18ba77ad588a8af95a16b28bdeb650160ccd3c38e5c541",
+      "published_path": "research/code/original/scripts/audit_single_threshold_search.py",
+      "published_sha256": "89b93cf9c591ddd73c18ba77ad588a8af95a16b28bdeb650160ccd3c38e5c541",
+      "transformation": "Byte-identical research reference source."
+    },
+    {
+      "original_workspace_path": "scripts/audit_single_threshold_state.py",
+      "original_sha256": "f26f3081576680ca734a68fc603aec1b92a723a90b7d143cfcc3a6b818850585",
+      "published_path": "research/code/original/scripts/audit_single_threshold_state.py",
+      "published_sha256": "f26f3081576680ca734a68fc603aec1b92a723a90b7d143cfcc3a6b818850585",
+      "transformation": "Byte-identical research reference source."
+    },
+    {
+      "original_workspace_path": "scripts/benchmark_global_deepcut_cache.py",
+      "original_sha256": "c32b5046b76a44f03308d111d6f23b90dd6b9266f05abcdbd7de2ad87fc8e15e",
+      "published_path": "research/code/original/scripts/benchmark_global_deepcut_cache.py",
+      "published_sha256": "c32b5046b76a44f03308d111d6f23b90dd6b9266f05abcdbd7de2ad87fc8e15e",
+      "transformation": "Byte-identical research reference source."
+    },
+    {
+      "original_workspace_path": "scripts/benchmark_parallel_scoring.py",
+      "original_sha256": "70a711c8dfd12d40dedd810cbb34da53a458acfce9f7d3e4dd069a0d4da2171e",
+      "published_path": "research/code/original/scripts/benchmark_parallel_scoring.py",
+      "published_sha256": "70a711c8dfd12d40dedd810cbb34da53a458acfce9f7d3e4dd069a0d4da2171e",
+      "transformation": "Byte-identical research reference source."
+    },
+    {
+      "original_workspace_path": "scripts/build_anchor_search_inputs.py",
+      "original_sha256": "e98c79c6ed766673ca75bd6f9c934f5bcda3f16cdcfe15143c65781a2bde119c",
+      "published_path": "research/code/original/scripts/build_anchor_search_inputs.py",
+      "published_sha256": "e98c79c6ed766673ca75bd6f9c934f5bcda3f16cdcfe15143c65781a2bde119c",
+      "transformation": "Byte-identical research reference source."
+    },
+    {
+      "original_workspace_path": "scripts/build_positional_candidate_pilot.py",
+      "original_sha256": "894672519bf6c9716a36c6bbc3f1a33f3df55e93ca171847a81db65fa1829d0c",
+      "published_path": "research/code/original/scripts/build_positional_candidate_pilot.py",
+      "published_sha256": "894672519bf6c9716a36c6bbc3f1a33f3df55e93ca171847a81db65fa1829d0c",
+      "transformation": "Byte-identical research reference source."
+    },
+    {
+      "original_workspace_path": "scripts/build_positional_character_bounds.py",
+      "original_sha256": "869226b323d37caa206d764abd70dde7c0e5dfae66907280887f3f8a4e2c9ef3",
+      "published_path": "research/code/original/scripts/build_positional_character_bounds.py",
+      "published_sha256": "869226b323d37caa206d764abd70dde7c0e5dfae66907280887f3f8a4e2c9ef3",
+      "transformation": "Byte-identical research reference source."
+    },
+    {
+      "original_workspace_path": "scripts/build_promising_followup.py",
+      "original_sha256": "cb09b4d242d34adf02612ca3141bee52532e6917fed5abebeb43d9c737593a20",
+      "published_path": "research/code/original/scripts/build_promising_followup.py",
+      "published_sha256": "cb09b4d242d34adf02612ca3141bee52532e6917fed5abebeb43d9c737593a20",
+      "transformation": "Byte-identical research reference source."
+    },
+    {
+      "original_workspace_path": "scripts/build_single_threshold_bounds.py",
+      "original_sha256": "dce6a63fc9d0e77660555aee8dbb7d267f87223e8c6ff9d2a60b955a28628b32",
+      "published_path": "research/code/original/scripts/build_single_threshold_bounds.py",
+      "published_sha256": "dce6a63fc9d0e77660555aee8dbb7d267f87223e8c6ff9d2a60b955a28628b32",
+      "transformation": "Byte-identical research reference source."
+    },
+    {
+      "original_workspace_path": "scripts/compute_anchor_triangle_bounds.py",
+      "original_sha256": "aec93a1a646b810502124329bc575bb1448461b176e54251941a30af2f3efc48",
+      "published_path": "research/code/original/scripts/compute_anchor_triangle_bounds.py",
+      "published_sha256": "aec93a1a646b810502124329bc575bb1448461b176e54251941a30af2f3efc48",
+      "transformation": "Byte-identical research reference source."
+    },
+    {
+      "original_workspace_path": "scripts/deepcut_no_substitution.py",
+      "original_sha256": "83a7ef583e541d14749e2ba5e7cab75d1a86278696e76ffac34a423c997d27d9",
+      "published_path": "research/code/original/scripts/deepcut_no_substitution.py",
+      "published_sha256": "83a7ef583e541d14749e2ba5e7cab75d1a86278696e76ffac34a423c997d27d9",
+      "transformation": "Byte-identical research reference source."
+    },
+    {
+      "original_workspace_path": "scripts/global_character_bound_search.rs",
+      "original_sha256": "52145bc969377db0fe6411b55614b81ad9bc798b1855f7ee61bb5784f6a28f68",
+      "published_path": "research/code/original/scripts/global_character_bound_search.rs",
+      "published_sha256": "52145bc969377db0fe6411b55614b81ad9bc798b1855f7ee61bb5784f6a28f68",
+      "transformation": "Byte-identical research reference source."
+    },
+    {
+      "original_workspace_path": "scripts/global_deepcut_cache.py",
+      "original_sha256": "9e46d61add3e8b50200b702f2d95819d7d712c298f811b71d22a202d66ea571c",
+      "published_path": "research/code/original/scripts/global_deepcut_cache.py",
+      "published_sha256": "9e46d61add3e8b50200b702f2d95819d7d712c298f811b71d22a202d66ea571c",
+      "transformation": "Byte-identical research reference source."
+    },
+    {
+      "original_workspace_path": "scripts/global_deepcut_scorer.rs",
+      "original_sha256": "03c49acd7e0e1ff64934ad185a7340f51e4cf67372b7940b2a2c78130b262764",
+      "published_path": "research/code/original/scripts/global_deepcut_scorer.rs",
+      "published_sha256": "03c49acd7e0e1ff64934ad185a7340f51e4cf67372b7940b2a2c78130b262764",
+      "transformation": "Byte-identical research reference source."
+    },
+    {
+      "original_workspace_path": "scripts/global_deepcut_search.rs",
+      "original_sha256": "f6d399d4e5d7e3fd3cbc64777c6e619be498329279335e32a7257bbaf659d603",
+      "published_path": "research/code/original/scripts/global_deepcut_search.rs",
+      "published_sha256": "f6d399d4e5d7e3fd3cbc64777c6e619be498329279335e32a7257bbaf659d603",
+      "transformation": "Byte-identical research reference source."
+    },
+    {
+      "original_workspace_path": "scripts/persistent_deepcut_pool.py",
+      "original_sha256": "dfae3c4264895ab118b68433331f3b0a9c28d765e0d9d7dc17974537ece3483e",
+      "published_path": "research/code/original/scripts/persistent_deepcut_pool.py",
+      "published_sha256": "dfae3c4264895ab118b68433331f3b0a9c28d765e0d9d7dc17974537ece3483e",
+      "transformation": "Byte-identical research reference source."
+    },
+    {
+      "original_workspace_path": "scripts/report_anchor_filtered_search.py",
+      "original_sha256": "51ff63d4d143fa5c3a4cda3e504e2c5c1c1ba940df5306b9b0f7bb676a2be0d7",
+      "published_path": "research/code/original/scripts/report_anchor_filtered_search.py",
+      "published_sha256": "51ff63d4d143fa5c3a4cda3e504e2c5c1c1ba940df5306b9b0f7bb676a2be0d7",
+      "transformation": "Byte-identical research reference source."
+    },
+    {
+      "original_workspace_path": "scripts/report_parallel_promising_batch.py",
+      "original_sha256": "8abf5ac2c7b97edab2dfbc5cdc37155071edeeb55fb3b0bda36b54feb7ddc62d",
+      "published_path": "research/code/original/scripts/report_parallel_promising_batch.py",
+      "published_sha256": "8abf5ac2c7b97edab2dfbc5cdc37155071edeeb55fb3b0bda36b54feb7ddc62d",
+      "transformation": "Byte-identical research reference source."
+    },
+    {
+      "original_workspace_path": "scripts/report_positional_candidate_pilot.py",
+      "original_sha256": "de1155ce9b4efb2f4dbe1d0ae6a3a66a661543c42aafd8499d24d374a2c9ac4e",
+      "published_path": "research/code/original/scripts/report_positional_candidate_pilot.py",
+      "published_sha256": "de1155ce9b4efb2f4dbe1d0ae6a3a66a661543c42aafd8499d24d374a2c9ac4e",
+      "transformation": "Byte-identical research reference source."
+    },
+    {
+      "original_workspace_path": "scripts/run_anchor_benchmark.py",
+      "original_sha256": "b49ab6657baa788b2b1c1b399e4708c652c2bde2dd07ab9c11d31e7410926a0a",
+      "published_path": "research/code/original/scripts/run_anchor_benchmark.py",
+      "published_sha256": "b49ab6657baa788b2b1c1b399e4708c652c2bde2dd07ab9c11d31e7410926a0a",
+      "transformation": "Byte-identical research reference source."
+    },
+    {
+      "original_workspace_path": "scripts/run_anchor_filtered_search.py",
+      "original_sha256": "d83bc0d19e0cf6d1912d0d27ac039482b245137074aa8ea7f558c73dbf790d45",
+      "published_path": "research/code/original/scripts/run_anchor_filtered_search.py",
+      "published_sha256": "d83bc0d19e0cf6d1912d0d27ac039482b245137074aa8ea7f558c73dbf790d45",
+      "transformation": "Byte-identical research reference source."
+    },
+    {
+      "original_workspace_path": "scripts/run_character_bound_search.py",
+      "original_sha256": "5d628d26f97a5746b1578da8dd42d9d31f3a091f7d66a40f35497a6377ebdc42",
+      "published_path": "research/code/original/scripts/run_character_bound_search.py",
+      "published_sha256": "5d628d26f97a5746b1578da8dd42d9d31f3a091f7d66a40f35497a6377ebdc42",
+      "transformation": "Byte-identical research reference source."
+    },
+    {
+      "original_workspace_path": "scripts/run_global_bound_search.py",
+      "original_sha256": "590794227c60b9678439be874758c9c90908224e8db680c1ea4d8d2de8c2ad82",
+      "published_path": "research/code/original/scripts/run_global_bound_search.py",
+      "published_sha256": "590794227c60b9678439be874758c9c90908224e8db680c1ea4d8d2de8c2ad82",
+      "transformation": "Byte-identical research reference source."
+    },
+    {
+      "original_workspace_path": "scripts/run_parallel_promising_batch.py",
+      "original_sha256": "f606f0deda925455f991fecc4e98426a14364e6b566515e587229a07568fa039",
+      "published_path": "research/code/original/scripts/run_parallel_promising_batch.py",
+      "published_sha256": "f606f0deda925455f991fecc4e98426a14364e6b566515e587229a07568fa039",
+      "transformation": "Byte-identical research reference source."
+    },
+    {
+      "original_workspace_path": "scripts/run_positional_candidate_pilot.py",
+      "original_sha256": "a07df228c50439048ae53804d1e164ee516edd076d61f9fbc81194893339435b",
+      "published_path": "research/code/original/scripts/run_positional_candidate_pilot.py",
+      "published_sha256": "a07df228c50439048ae53804d1e164ee516edd076d61f9fbc81194893339435b",
+      "transformation": "Byte-identical research reference source."
+    },
+    {
+      "original_workspace_path": "scripts/run_single_frontier_proof.py",
+      "original_sha256": "303791a299e945c46136c3c75b76f1ffa51966aa5cf7dbe333c745fc504345ea",
+      "published_path": "research/code/original/scripts/run_single_frontier_proof.py",
+      "published_sha256": "303791a299e945c46136c3c75b76f1ffa51966aa5cf7dbe333c745fc504345ea",
+      "transformation": "Byte-identical research reference source."
+    },
+    {
+      "original_workspace_path": "scripts/run_single_threshold_search.py",
+      "original_sha256": "093d5ff8817a298b3293b54ffda79bb03cf91e1365e2dc3d831102aeafe951d2",
+      "published_path": "research/code/original/scripts/run_single_threshold_search.py",
+      "published_sha256": "093d5ff8817a298b3293b54ffda79bb03cf91e1365e2dc3d831102aeafe951d2",
+      "transformation": "Byte-identical research reference source."
+    },
+    {
+      "original_workspace_path": "scripts/run_single_threshold_search_v2.py",
+      "original_sha256": "a53d025126232b33eaf3777efde27b164e5437885d2e239b20628071d4112a39",
+      "published_path": "research/code/original/scripts/run_single_threshold_search_v2.py",
+      "published_sha256": "a53d025126232b33eaf3777efde27b164e5437885d2e239b20628071d4112a39",
+      "transformation": "Byte-identical research reference source."
+    },
+    {
+      "original_workspace_path": "scripts/single_frontier_expander.rs",
+      "original_sha256": "ff4444399070cd18c9334293b25e6bbda39e74bda26c73d8446f095b2dd1d2e5",
+      "published_path": "research/code/original/scripts/single_frontier_expander.rs",
+      "published_sha256": "ff4444399070cd18c9334293b25e6bbda39e74bda26c73d8446f095b2dd1d2e5",
+      "transformation": "Byte-identical research reference source."
+    },
+    {
+      "original_workspace_path": "scripts/single_threshold_search.rs",
+      "original_sha256": "3b6839c21cbf729fec2d6de39158b59749c0de9f86af789031a923516e77ae03",
+      "published_path": "research/code/original/scripts/single_threshold_search.rs",
+      "published_sha256": "3b6839c21cbf729fec2d6de39158b59749c0de9f86af789031a923516e77ae03",
+      "transformation": "Byte-identical research reference source."
+    },
+    {
+      "original_workspace_path": "scripts/single_threshold_search_inputs.py",
+      "original_sha256": "a54d9c3829c1569ad529848fbc7f984d8a4bd09e05b549b04a4c14cb2f54a0cd",
+      "published_path": "research/code/original/scripts/single_threshold_search_inputs.py",
+      "published_sha256": "a54d9c3829c1569ad529848fbc7f984d8a4bd09e05b549b04a4c14cb2f54a0cd",
+      "transformation": "Byte-identical research reference source."
+    },
+    {
+      "original_workspace_path": "scripts/test_anchor_filtered_search.py",
+      "original_sha256": "87ceda31245d4ad51a259d699be6ab90236293702fd249ca1745514a7f80685c",
+      "published_path": "research/code/original/scripts/test_anchor_filtered_search.py",
+      "published_sha256": "87ceda31245d4ad51a259d699be6ab90236293702fd249ca1745514a7f80685c",
+      "transformation": "Byte-identical research reference source."
+    },
+    {
+      "original_workspace_path": "scripts/test_anchor_score_cache.py",
+      "original_sha256": "477c1856bce465739766f7c01d39c5808b875be97845ed5c6361ff6fc81ca46a",
+      "published_path": "research/code/original/scripts/test_anchor_score_cache.py",
+      "published_sha256": "477c1856bce465739766f7c01d39c5808b875be97845ed5c6361ff6fc81ca46a",
+      "transformation": "Byte-identical research reference source."
+    },
+    {
+      "original_workspace_path": "scripts/test_build_anchor_search_inputs.py",
+      "original_sha256": "f78d14d2accba2cca7755c5b8a046b492e4b60bbf6d7392655300b105967f1c0",
+      "published_path": "research/code/original/scripts/test_build_anchor_search_inputs.py",
+      "published_sha256": "f78d14d2accba2cca7755c5b8a046b492e4b60bbf6d7392655300b105967f1c0",
+      "transformation": "Byte-identical research reference source."
+    },
+    {
+      "original_workspace_path": "scripts/test_build_promising_followup.py",
+      "original_sha256": "917fdd1b730b2aeacffc99ad1a644943d29fbaf8b8951e7f9fd9fef498894f29",
+      "published_path": "research/code/original/scripts/test_build_promising_followup.py",
+      "published_sha256": "917fdd1b730b2aeacffc99ad1a644943d29fbaf8b8951e7f9fd9fef498894f29",
+      "transformation": "Byte-identical research reference source."
+    },
+    {
+      "original_workspace_path": "scripts/test_parallel_promising_batch.py",
+      "original_sha256": "f3dae2f5016996bf8cce25af7c173bd466640336f84c2a0100ae7ca056d54e6f",
+      "published_path": "research/code/original/scripts/test_parallel_promising_batch.py",
+      "published_sha256": "f3dae2f5016996bf8cce25af7c173bd466640336f84c2a0100ae7ca056d54e6f",
+      "transformation": "Byte-identical research reference source."
+    },
+    {
+      "original_workspace_path": "scripts/test_persistent_deepcut_pool.py",
+      "original_sha256": "2a606ab8a6d3af4248949b481fbb47d2016e203d0cf6a81b54cbae6bd14336aa",
+      "published_path": "research/code/original/scripts/test_persistent_deepcut_pool.py",
+      "published_sha256": "2a606ab8a6d3af4248949b481fbb47d2016e203d0cf6a81b54cbae6bd14336aa",
+      "transformation": "Byte-identical research reference source."
+    },
+    {
+      "original_workspace_path": "scripts/test_positional_candidate_pilot.py",
+      "original_sha256": "3fbc91ff6aed08005d893a5929a87c90ac00a10e0f5ce5fc32b82da34c4d7af4",
+      "published_path": "research/code/original/scripts/test_positional_candidate_pilot.py",
+      "published_sha256": "3fbc91ff6aed08005d893a5929a87c90ac00a10e0f5ce5fc32b82da34c4d7af4",
+      "transformation": "Byte-identical research reference source."
+    },
+    {
+      "original_workspace_path": "scripts/test_positional_candidate_scoring.py",
+      "original_sha256": "0e3bef38f5e83ffddddf11500940b2b509b3194e274c19ff6c8cfcd7d944598b",
+      "published_path": "research/code/original/scripts/test_positional_candidate_scoring.py",
+      "published_sha256": "0e3bef38f5e83ffddddf11500940b2b509b3194e274c19ff6c8cfcd7d944598b",
+      "transformation": "Byte-identical research reference source."
+    },
+    {
+      "original_workspace_path": "scripts/test_single_frontier_proof.py",
+      "original_sha256": "e787a5193769292313dd37931bca65df5ff0f01b578ce3211a097d0f643f2b19",
+      "published_path": "research/code/original/scripts/test_single_frontier_proof.py",
+      "published_sha256": "e787a5193769292313dd37931bca65df5ff0f01b578ce3211a097d0f643f2b19",
+      "transformation": "Byte-identical research reference source."
+    },
+    {
+      "original_workspace_path": "scripts/test_single_threshold_controller.py",
+      "original_sha256": "82383f179a1736cc2103d29fc2928a9ef2887d1f7c370c0382baa197b9785eda",
+      "published_path": "research/code/original/scripts/test_single_threshold_controller.py",
+      "published_sha256": "82383f179a1736cc2103d29fc2928a9ef2887d1f7c370c0382baa197b9785eda",
+      "transformation": "Byte-identical research reference source."
+    },
+    {
+      "original_workspace_path": "scripts/test_single_threshold_parallel.py",
+      "original_sha256": "245d15fc878a1fd641fc8f9e4746b0196d8e47f801e11e827569851a16b85aca",
+      "published_path": "research/code/original/scripts/test_single_threshold_parallel.py",
+      "published_sha256": "245d15fc878a1fd641fc8f9e4746b0196d8e47f801e11e827569851a16b85aca",
+      "transformation": "Byte-identical research reference source."
+    },
+    {
+      "original_workspace_path": "scripts/test_single_threshold_search_inputs.py",
+      "original_sha256": "06dcd6a9444538a92c635b02b144fd982ebe8c78814e0db9a0283774f2478bd7",
+      "published_path": "research/code/original/scripts/test_single_threshold_search_inputs.py",
+      "published_sha256": "06dcd6a9444538a92c635b02b144fd982ebe8c78814e0db9a0283774f2478bd7",
+      "transformation": "Byte-identical research reference source."
+    },
+    {
+      "original_workspace_path": "scripts/validate_anchor_benchmark.py",
+      "original_sha256": "595a471a0cad671f3ef1fe94adab1a62a296039bfcf2ba249574cbae65448eaa",
+      "published_path": "research/code/original/scripts/validate_anchor_benchmark.py",
+      "published_sha256": "595a471a0cad671f3ef1fe94adab1a62a296039bfcf2ba249574cbae65448eaa",
+      "transformation": "Byte-identical research reference source."
     }
   ]
 }

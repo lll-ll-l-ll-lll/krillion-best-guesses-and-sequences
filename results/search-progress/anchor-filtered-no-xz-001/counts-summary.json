@@ -1,0 +1,91 @@
+{
+  "status": "bounded_generation_measurements",
+  "created_utc": "2026-12-02T17:53:54.194005+00:00",
+  "plan": {
+    "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\plan.json",
+    "sha256": "c7a4a17777588a84d34430e9362175dfa210c7aac1ce75b8db5df3acc8577a13"
+  },
+  "receipts": [
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\counts\\L7-T5-1622349.json",
+      "sha256": "232edd075c37da2746a9f596f6b01fc36da2db802b79cff03fc40fbc3576c247"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\counts\\L7-T5-1627739.json",
+      "sha256": "27b280684df04d9365990caf93962fec29e43caf34da1fc6f03548ad2b363084"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\counts\\L7-T6-1752702.json",
+      "sha256": "970e42912c1fe949bcc8f8379af7b06ab7bc03b8fe47f8cbbe969095dcfead0e"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\counts\\L7-T6-323160.json",
+      "sha256": "b2f83c5bb6efbb1ac0beb7724edd702dcc0fd04694ff4e5b79abd845d6f8274c"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\counts\\L7-T7-397320.json",
+      "sha256": "ae3076366b2fc940e6f5aab9d29a711eaf92aa4c1c2ca48d79e728b2edb755fe"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\counts\\L7-T7-1660491.json",
+      "sha256": "58b5ea921bd29655110b4e71279efe82e5d96b81eb4263db33a6a9beab56ba6a"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\counts\\L7-T8-962970.json",
+      "sha256": "672b741670b925edcd35671770302575026061123f13443e93b5fa10191af702"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\counts\\L7-T8-257208.json",
+      "sha256": "fc32e09982a7abf5ade1dee905cea864800ee9932775c3fd4f586b3fc6de95d3"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\counts\\L7-T9-657592.json",
+      "sha256": "2fa09e5c91129f09c76618ef4764b941895c2fe255c3a992ab5f76fa25d5d131"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\counts\\L7-T9-908601.json",
+      "sha256": "3b5995f8b5e8148d6d973717dce761795cf816188992a4247f340d27075fdc4a"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\counts\\L8-T6-676707.json",
+      "sha256": "df9043d3e51a9022d859c5e084527c7ce55d7464c199dd1e0a5ffc2232d441e9"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\counts\\L8-T6-1428994.json",
+      "sha256": "7786b385c9d54104d6d77d996fcde3cdc8f3d4abf19e551af62e7797c3d8b794"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\counts\\L8-T7-1120702.json",
+      "sha256": "853e60377e1382be3e41705644bacd49ad3298ac8e5daf998f24bd9fe2af2ccf"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\counts\\L8-T7-1581973.json",
+      "sha256": "516bca7a791958ec73d1dd5be4366569c687fd1ac5afaeeae648466eb2dabb5c"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\counts\\L8-T8-1788713.json",
+      "sha256": "a534024774e87fa157f324e2c404d324a8df5aa51e1d87e27c2b2f4e70017f0a"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\counts\\L8-T8-1141137.json",
+      "sha256": "3b39f27f1448b7618bc819ff54dfa02f51d53a9031f05197337e73e0a1be6dce"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\counts\\L8-T9-1651493.json",
+      "sha256": "c02369f5e526536470a96e60e4936398b01ff874ccd55bd347219f847d9efbbb"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\counts\\L8-T9-1870342.json",
+      "sha256": "d28953b26a371e7c26d3dadd3953bea01e52b18af5051ce24c6d6885a7ed3b67"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\counts\\L8-T10-2138994.json",
+      "sha256": "d82e3c3d0564c2d2868c27131eac6ce802f39800b734d9dab48876ab09d159b6"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\counts\\L8-T10-732685.json",
+      "sha256": "d8c312982b030a242eb8f3375c8425e2324f4f3cf16f94da84b5385bbe2085be"
+    }
+  ],
+  "scope": "Generation-only measurements. No scored-search cursor advances, and no survivor variants are saved."
+}

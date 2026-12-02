@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "tests_run": 7,
+  "controller_sha256": "303791a299e945c46136c3c75b76f1ffa51966aa5cf7dbe333c745fc504345ea",
+  "native_sha256": "39a085fc6d3af6ba41d9999f76c08f44e9631b4a6da048cf6b6e700d2c0c7160",
+  "independent_fixture_audit_sha256": "cf65ba1f08c67eac5b762b0bc4e7bd33712a7834016d86e47c6653fe8d99b28d",
+  "tests_sha256": "e787a5193769292313dd37931bca65df5ff0f01b578ce3211a097d0f643f2b19",
+  "production_auditor_sha256": "e2b2d24d4070bf290cc9e7b9065ee8d22cd2e0c7faa2609eee9a11b3c0461cfd",
+  "scope": "Seven focused tests: atomic parent replacement and timeout retention; all unselected regions preserved; altered selected counts rejected; old all-parent receipts remain replayable; threshold/alphabet/full-mask tampering rejected."
+}

@@ -1,0 +1,92 @@
+{
+  "status": "passed",
+  "created_utc": "2026-12-02T06:09:12.820767+00:00",
+  "auditor_sha256": "cda254051861d54b58a913c9aa9e1e230f1a9005983a288c097692cf8ae58d79",
+  "generator": {
+    "status": "passed",
+    "native_sha256": "031f6ba076d0c7c009965bcaabfb4a03d21bd8b537d2552e9d764566a7a69f4f",
+    "cases": [
+      {
+        "core_length": 7,
+        "target_hex": "6161616161",
+        "alphabet": "abs",
+        "complete_candidates": 99
+      },
+      {
+        "core_length": 7,
+        "target_hex": "61616161616161",
+        "alphabet": "abs",
+        "complete_candidates": 99
+      },
+      {
+        "core_length": 7,
+        "target_hex": "616161626262737373",
+        "alphabet": "abs",
+        "complete_candidates": 6
+      },
+      {
+        "core_length": 7,
+        "target_hex": "6161616161616263",
+        "alphabet": "abc",
+        "complete_candidates": 39
+      },
+      {
+        "core_length": 8,
+        "target_hex": "616161626262",
+        "alphabet": "abs",
+        "complete_candidates": 114
+      },
+      {
+        "core_length": 8,
+        "target_hex": "6161616273626273",
+        "alphabet": "abs",
+        "complete_candidates": 64
+      },
+      {
+        "core_length": 8,
+        "target_hex": "61616161616262626262",
+        "alphabet": "abs",
+        "complete_candidates": 3
+      },
+      {
+        "core_length": 7,
+        "target_hex": "6161e78cab73e78cab6161",
+        "alphabet": "as\u732b",
+        "complete_candidates": 167
+      },
+      {
+        "core_length": 8,
+        "target_hex": "6161e78cab73e78cab616161",
+        "alphabet": "as\u732b",
+        "complete_candidates": 189
+      },
+      {
+        "fixture": "bounded-stop-not-complete",
+        "limits": {
+          "max-unique": 1
+        },
+        "distinct_candidates": 1,
+        "stop_reason": "unique_limit"
+      },
+      {
+        "fixture": "bounded-stop-not-complete",
+        "limits": {
+          "max-paths": 1
+        },
+        "distinct_candidates": 1,
+        "stop_reason": "path_limit"
+      },
+      {
+        "fixture": "bounded-stop-not-complete",
+        "limits": {
+          "seconds": 1e-09
+        },
+        "distinct_candidates": 0,
+        "stop_reason": "time_limit"
+      }
+    ],
+    "oracle_sha256": "89b93cf9c591ddd73c18ba77ad588a8af95a16b28bdeb650160ccd3c38e5c541",
+    "elapsed_seconds": 1.0743188000051305,
+    "scope": "Exact full-set equality against independent unrestricted-Damerau matrix over tiny complete alphabets, including mixed edits, Unicode codepoints, L\u00b12 target extremes, terminal-s eligibility and bounded-stop incompleteness."
+  }
+}

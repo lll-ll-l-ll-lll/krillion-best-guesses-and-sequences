@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "created_utc": "2026-12-02T18:23:17.692966+00:00",
+  "tests_run": 8,
+  "reported_seconds": 0.54,
+  "implementation": {
+    "path": "original-workspace\\scripts\\build_positional_candidate_pilot.py",
+    "sha256": "894672519bf6c9716a36c6bbc3f1a33f3df55e93ca171847a81db65fa1829d0c"
+  },
+  "test_source": {
+    "path": "original-workspace\\scripts\\test_positional_candidate_pilot.py",
+    "sha256": "3fbc91ff6aed08005d893a5929a87c90ac00a10e0f5ce5fc32b82da34c4d7af4"
+  },
+  "scope": "Prompt-balanced feature mass; actual same-target pairs/triples; x/z and Unicode target retention; boundary shift kernel; length-specific eligibility; conditional co-occurrence effects and soft CV behavior; deterministic novel canonical proposals; explicit bounded-pool failure. Independent production audit is separate."
+}

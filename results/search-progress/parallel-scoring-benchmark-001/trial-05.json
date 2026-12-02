@@ -1,0 +1,77 @@
+{
+  "status": "passed",
+  "trial_id": 5,
+  "workers": 4,
+  "candidate_count": 1024,
+  "available_ram_bytes_before": 5912600576,
+  "startup_and_warmup_seconds": 2.182450200081803,
+  "scoring_seconds": 5.942517999908887,
+  "end_to_end_seconds": 8.176917300093919,
+  "scoring_candidates_per_second": 172.31752600761166,
+  "end_to_end_candidates_per_second": 125.23056824706279,
+  "scoring_cpu_seconds_all_workers": 23.203125,
+  "average_cpu_cores_used_in_scoring": 3.9045948199661757,
+  "logical_cpu_capacity_fraction": 0.48807435249577197,
+  "ready": [
+    {
+      "event": "ready",
+      "worker_id": 0,
+      "load_and_warmup_seconds": 1.1636111999396235
+    },
+    {
+      "event": "ready",
+      "worker_id": 1,
+      "load_and_warmup_seconds": 1.1941700000315905
+    },
+    {
+      "event": "ready",
+      "worker_id": 2,
+      "load_and_warmup_seconds": 1.1658867000369355
+    },
+    {
+      "event": "ready",
+      "worker_id": 3,
+      "load_and_warmup_seconds": 1.0962363999569789
+    }
+  ],
+  "worker_results": [
+    {
+      "event": "done",
+      "worker_id": 0,
+      "candidate_count": 256,
+      "wall_seconds": 5.689382200012915,
+      "python_cpu_seconds": 0.109375,
+      "native_cpu_seconds": 5.53125,
+      "result_digest": "4eeb69469b640985d4705d74160fb23feb1f253bed228a4177c5ae717d1fe24f"
+    },
+    {
+      "event": "done",
+      "worker_id": 1,
+      "candidate_count": 256,
+      "wall_seconds": 5.941022399929352,
+      "python_cpu_seconds": 0.078125,
+      "native_cpu_seconds": 5.78125,
+      "result_digest": "49fbc0a78f32ba710186852ce59a062c6b680fc4aa0bdd3f467dbe881da6a39e"
+    },
+    {
+      "event": "done",
+      "worker_id": 2,
+      "candidate_count": 256,
+      "wall_seconds": 5.82424380001612,
+      "python_cpu_seconds": 0.0625,
+      "native_cpu_seconds": 5.765625,
+      "result_digest": "dc89cb7e22f69a142eaea84a6f55db817d4c37d5ec72e441282f9f7b4ca2faaf"
+    },
+    {
+      "event": "done",
+      "worker_id": 3,
+      "candidate_count": 256,
+      "wall_seconds": 5.875677900039591,
+      "python_cpu_seconds": 0.078125,
+      "native_cpu_seconds": 5.796875,
+      "result_digest": "4fe48108e31658d0e0230eff5fe284cce69e69552e5032d632928acc1ef34a83"
+    }
+  ],
+  "validated_every_result": true,
+  "cache_reuse": false
+}

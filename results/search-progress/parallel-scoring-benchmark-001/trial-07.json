@@ -1,0 +1,35 @@
+{
+  "status": "passed",
+  "trial_id": 7,
+  "workers": 1,
+  "candidate_count": 1024,
+  "available_ram_bytes_before": 5919543296,
+  "startup_and_warmup_seconds": 1.1773254999425262,
+  "scoring_seconds": 21.883121500024572,
+  "end_to_end_seconds": 23.099537499947473,
+  "scoring_candidates_per_second": 46.79405540927286,
+  "end_to_end_candidates_per_second": 44.32989188646433,
+  "scoring_cpu_seconds_all_workers": 21.078125,
+  "average_cpu_cores_used_in_scoring": 0.9632138175523237,
+  "logical_cpu_capacity_fraction": 0.12040172719404046,
+  "ready": [
+    {
+      "event": "ready",
+      "worker_id": 0,
+      "load_and_warmup_seconds": 0.977397600072436
+    }
+  ],
+  "worker_results": [
+    {
+      "event": "done",
+      "worker_id": 0,
+      "candidate_count": 1024,
+      "wall_seconds": 21.87950549996458,
+      "python_cpu_seconds": 0.25,
+      "native_cpu_seconds": 20.828125,
+      "result_digest": "b4ee47ecacb9490dfb06f993264e1fefba47e5dfe94dd23bb0008fc876f1c1b5"
+    }
+  ],
+  "validated_every_result": true,
+  "cache_reuse": false
+}

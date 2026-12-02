@@ -1,0 +1,339 @@
+{
+  "format": "anchor-filtered-no-xz-plan-v1",
+  "created_utc": "2026-12-02T17:53:49.251152+00:00",
+  "source_sha256": "9ae71de46997b48b8c1617f91b6a73e6254cdd63624c0cd5924df9a4f8b92557",
+  "index_identity": "3f8bd879194f6aea957956cf9c77e9d32aa50a54ff01468d37e63ac6d4e1b6fa",
+  "model_version": "global-deepcut-full-damerau-max8-v1",
+  "rules": {
+    "normalization": "Apply once: strip outer whitespace, lowercase, remove leading whole-word the followed by whitespace, remove all whitespace, remove one final s.",
+    "distance": "Unrestricted Damerau-Levenshtein, unit insertion/deletion/substitution/adjacent transposition, including mixed edits.",
+    "allowance": "Raw Unicode codepoints: lengths1-4=>0,5-7=>1,8=>2.",
+    "raw_length_limit": 8,
+    "target_tier": "deepcut",
+    "source": "official only",
+    "coverage": "Count a prompt once if any indexed Deep-cut target matches.",
+    "compact": "Raw input is lowercase and contains no whitespace.",
+    "ideal_normalization": "Allow case, The and whitespace; ignored characters count toward raw length. Padding behavior is conditional, not live verified.",
+    "aliases": "No inferred aliases.",
+    "index_scope": "All normalized Deep-cut targets, with no target-length truncation. This preserves Unicode lowercase expansions."
+  },
+  "prompt_count": 993,
+  "profile": "compact_without_x_or_z",
+  "excluded_final_characters": "xz",
+  "raw_character_cap": 8,
+  "objective": "Best single guess without x or z, counting distinct historical Deep-cut prompt matches.",
+  "baseline_coverage": 154,
+  "ignored_prompt_count": 75,
+  "fixed_residual_cutoff": 79,
+  "index": "original-workspace\\outputs\\global-deepcut-max8\\index",
+  "inputs": {
+    "path": "original-workspace\\outputs\\global-search-max8\\anchor-benchmark-001\\inputs\\manifest.json",
+    "sha256": "1bd6255dfd315b258f2fe1a1b1a77f59d825ed1c3a120aa3b2661909ffe68fb2"
+  },
+  "input_audit": {
+    "path": "original-workspace\\outputs\\global-search-max8\\anchor-benchmark-001\\validation\\inputs-independent.json",
+    "sha256": "304edd5e880d08736cd4f934ef3bfd7ca0c9de36582e448c21456556faa7b229"
+  },
+  "bounds": {
+    "manifest": {
+      "path": "original-workspace\\outputs\\global-search-max8\\single-threshold-bounds-001\\manifest.json",
+      "sha256": "62b966e4b53abcbb6772e0f6a5c6eec25e423b91118e0b1044c80b5f6b8ba48c"
+    },
+    "independent_audit": {
+      "path": "original-workspace\\outputs\\global-search-max8\\validation\\single-threshold-bounds-audit-001.json",
+      "sha256": "b82ed38494044980642c3c05d4b214aa2049e6121aca9ee3e38db19caba7c5c8"
+    },
+    "weights": {
+      "path": "original-workspace\\outputs\\global-search-max8\\single-weight-design-002\\weights.txt",
+      "sha256": "10a4043d6255cf9dc5033db3097530309d08fe38e38ce3205a1c3c54c2a71d26"
+    },
+    "tables": [
+      {
+        "path": "original-workspace\\outputs\\global-search-max8\\single-threshold-bounds-001\\effective-L7.tsv",
+        "sha256": "77a363694f8e961a92e0268307200ffd82c2b0baa9ca0d3fff4d16d218e0812e"
+      },
+      {
+        "path": "original-workspace\\outputs\\global-search-max8\\single-threshold-bounds-001\\effective-L8.tsv",
+        "sha256": "11ccc102dae96699c07fefbf6882d81fced37213fc20b4b642cc7996c95aadd7"
+      }
+    ]
+  },
+  "native": {
+    "path": "original-workspace\\scripts\\anchor_filtered_stream.exe",
+    "sha256": "d55874eb25214cb830f91bce9740ab11e3694e48d182bf9bc59104a2a94d15de"
+  },
+  "native_audit": {
+    "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\validation\\stream-independent.json",
+    "sha256": "b1c819e2b1b3c66d7ef32ffc71c90979207a5733481b7d28b42a218062835f37"
+  },
+  "controller": {
+    "path": "original-workspace\\scripts\\run_anchor_filtered_search.py",
+    "sha256": "d83bc0d19e0cf6d1912d0d27ac039482b245137074aa8ea7f558c73dbf790d45"
+  },
+  "cache_implementation": {
+    "path": "original-workspace\\scripts\\anchor_score_cache.py",
+    "sha256": "ac2bf4b8d4a12ce743be5e724e169a8f3a84d9b54774222b41acd6ae34ffd937"
+  },
+  "scorer": {
+    "path": "original-workspace\\scripts\\global_deepcut_scorer.exe",
+    "sha256": "708475bc6461095f2d84c22c0498d90eabaf295eee546da3f5f94988784ae301"
+  },
+  "baseline_snapshot": {
+    "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\baseline.sqlite",
+    "sha256": "b2039bcc7c4d17592aa5b4e819b02e98d9667afedb74ced475d95d793b16a055"
+  },
+  "cache_main_file_limit_bytes": 52428800,
+  "original_cache_sha256_at_start": "b2039bcc7c4d17592aa5b4e819b02e98d9667afedb74ced475d95d793b16a055",
+  "benchmark_cases": [
+    {
+      "case_id": "L7-T5-1622349",
+      "core_length": 7,
+      "target_length": 5,
+      "target_id": 1622349,
+      "target": "putty",
+      "alphabet": {
+        "path": "original-workspace\\outputs\\global-search-max8\\anchor-benchmark-001\\inputs\\L7\\alphabet.txt",
+        "sha256": "26caf5991891149e240c775122b55f2f6a2342f909e43e2191bc7d483fcb6df0"
+      },
+      "sample_seed": 2097742550
+    },
+    {
+      "case_id": "L7-T5-1627739",
+      "core_length": 7,
+      "target_length": 5,
+      "target_id": 1627739,
+      "target": "qolqa",
+      "alphabet": {
+        "path": "original-workspace\\outputs\\global-search-max8\\anchor-benchmark-001\\inputs\\L7\\alphabet.txt",
+        "sha256": "26caf5991891149e240c775122b55f2f6a2342f909e43e2191bc7d483fcb6df0"
+      },
+      "sample_seed": 2097747940
+    },
+    {
+      "case_id": "L7-T6-1752702",
+      "core_length": 7,
+      "target_length": 6,
+      "target_id": 1752702,
+      "target": "sarazi",
+      "alphabet": {
+        "path": "original-workspace\\outputs\\global-search-max8\\anchor-benchmark-001\\inputs\\L7\\alphabet.txt",
+        "sha256": "26caf5991891149e240c775122b55f2f6a2342f909e43e2191bc7d483fcb6df0"
+      },
+      "sample_seed": 2097872903
+    },
+    {
+      "case_id": "L7-T6-323160",
+      "core_length": 7,
+      "target_length": 6,
+      "target_id": 323160,
+      "target": "carina",
+      "alphabet": {
+        "path": "original-workspace\\outputs\\global-search-max8\\anchor-benchmark-001\\inputs\\L7\\alphabet.txt",
+        "sha256": "26caf5991891149e240c775122b55f2f6a2342f909e43e2191bc7d483fcb6df0"
+      },
+      "sample_seed": 2096443361
+    },
+    {
+      "case_id": "L7-T7-397320",
+      "core_length": 7,
+      "target_length": 7,
+      "target_id": 397320,
+      "target": "chuvash",
+      "alphabet": {
+        "path": "original-workspace\\outputs\\global-search-max8\\anchor-benchmark-001\\inputs\\L7\\alphabet.txt",
+        "sha256": "26caf5991891149e240c775122b55f2f6a2342f909e43e2191bc7d483fcb6df0"
+      },
+      "sample_seed": 2096517521
+    },
+    {
+      "case_id": "L7-T7-1660491",
+      "core_length": 7,
+      "target_length": 7,
+      "target_id": 1660491,
+      "target": "redbelt",
+      "alphabet": {
+        "path": "original-workspace\\outputs\\global-search-max8\\anchor-benchmark-001\\inputs\\L7\\alphabet.txt",
+        "sha256": "26caf5991891149e240c775122b55f2f6a2342f909e43e2191bc7d483fcb6df0"
+      },
+      "sample_seed": 2097780692
+    },
+    {
+      "case_id": "L7-T8-962970",
+      "core_length": 7,
+      "target_length": 8,
+      "target_id": 962970,
+      "target": "j.b.hunt",
+      "alphabet": {
+        "path": "original-workspace\\outputs\\global-search-max8\\anchor-benchmark-001\\inputs\\L7\\alphabet.txt",
+        "sha256": "26caf5991891149e240c775122b55f2f6a2342f909e43e2191bc7d483fcb6df0"
+      },
+      "sample_seed": 2097083171
+    },
+    {
+      "case_id": "L7-T8-257208",
+      "core_length": 7,
+      "target_length": 8,
+      "target_id": 257208,
+      "target": "bon-d\u014dr\u014d",
+      "alphabet": {
+        "path": "original-workspace\\outputs\\global-search-max8\\anchor-benchmark-001\\inputs\\L7\\alphabet.txt",
+        "sha256": "26caf5991891149e240c775122b55f2f6a2342f909e43e2191bc7d483fcb6df0"
+      },
+      "sample_seed": 2096377409
+    },
+    {
+      "case_id": "L7-T9-657592",
+      "core_length": 7,
+      "target_length": 9,
+      "target_id": 657592,
+      "target": "evil-evil",
+      "alphabet": {
+        "path": "original-workspace\\outputs\\global-search-max8\\anchor-benchmark-001\\inputs\\L7\\alphabet.txt",
+        "sha256": "26caf5991891149e240c775122b55f2f6a2342f909e43e2191bc7d483fcb6df0"
+      },
+      "sample_seed": 2096777793
+    },
+    {
+      "case_id": "L7-T9-908601",
+      "core_length": 7,
+      "target_length": 9,
+      "target_id": 908601,
+      "target": "i/oshield",
+      "alphabet": {
+        "path": "original-workspace\\outputs\\global-search-max8\\anchor-benchmark-001\\inputs\\L7\\alphabet.txt",
+        "sha256": "26caf5991891149e240c775122b55f2f6a2342f909e43e2191bc7d483fcb6df0"
+      },
+      "sample_seed": 2097028802
+    },
+    {
+      "case_id": "L8-T6-676707",
+      "core_length": 8,
+      "target_length": 6,
+      "target_id": 676707,
+      "target": "fdspet",
+      "alphabet": {
+        "path": "original-workspace\\outputs\\global-search-max8\\anchor-benchmark-001\\inputs\\L8\\alphabet.txt",
+        "sha256": "9179d523ccc9b8fad021d89fe460efdd8f3b7bf51ef5e5e5982313318401a9f2"
+      },
+      "sample_seed": 2106796908
+    },
+    {
+      "case_id": "L8-T6-1428994",
+      "core_length": 8,
+      "target_length": 6,
+      "target_id": 1428994,
+      "target": "noibat",
+      "alphabet": {
+        "path": "original-workspace\\outputs\\global-search-max8\\anchor-benchmark-001\\inputs\\L8\\alphabet.txt",
+        "sha256": "9179d523ccc9b8fad021d89fe460efdd8f3b7bf51ef5e5e5982313318401a9f2"
+      },
+      "sample_seed": 2107549195
+    },
+    {
+      "case_id": "L8-T7-1120702",
+      "core_length": 8,
+      "target_length": 7,
+      "target_id": 1120702,
+      "target": "lakeice",
+      "alphabet": {
+        "path": "original-workspace\\outputs\\global-search-max8\\anchor-benchmark-001\\inputs\\L8\\alphabet.txt",
+        "sha256": "9179d523ccc9b8fad021d89fe460efdd8f3b7bf51ef5e5e5982313318401a9f2"
+      },
+      "sample_seed": 2107240903
+    },
+    {
+      "case_id": "L8-T7-1581973",
+      "core_length": 8,
+      "target_length": 7,
+      "target_id": 1581973,
+      "target": "pop-pop",
+      "alphabet": {
+        "path": "original-workspace\\outputs\\global-search-max8\\anchor-benchmark-001\\inputs\\L8\\alphabet.txt",
+        "sha256": "9179d523ccc9b8fad021d89fe460efdd8f3b7bf51ef5e5e5982313318401a9f2"
+      },
+      "sample_seed": 2107702174
+    },
+    {
+      "case_id": "L8-T8-1788713",
+      "core_length": 8,
+      "target_length": 8,
+      "target_id": 1788713,
+      "target": "sevraita",
+      "alphabet": {
+        "path": "original-workspace\\outputs\\global-search-max8\\anchor-benchmark-001\\inputs\\L8\\alphabet.txt",
+        "sha256": "9179d523ccc9b8fad021d89fe460efdd8f3b7bf51ef5e5e5982313318401a9f2"
+      },
+      "sample_seed": 2107908914
+    },
+    {
+      "case_id": "L8-T8-1141137",
+      "core_length": 8,
+      "target_length": 8,
+      "target_id": 1141137,
+      "target": "lawmoose",
+      "alphabet": {
+        "path": "original-workspace\\outputs\\global-search-max8\\anchor-benchmark-001\\inputs\\L8\\alphabet.txt",
+        "sha256": "9179d523ccc9b8fad021d89fe460efdd8f3b7bf51ef5e5e5982313318401a9f2"
+      },
+      "sample_seed": 2107261338
+    },
+    {
+      "case_id": "L8-T9-1651493",
+      "core_length": 8,
+      "target_length": 9,
+      "target_id": 1651493,
+      "target": "raulvarga",
+      "alphabet": {
+        "path": "original-workspace\\outputs\\global-search-max8\\anchor-benchmark-001\\inputs\\L8\\alphabet.txt",
+        "sha256": "9179d523ccc9b8fad021d89fe460efdd8f3b7bf51ef5e5e5982313318401a9f2"
+      },
+      "sample_seed": 2107771694
+    },
+    {
+      "case_id": "L8-T9-1870342",
+      "core_length": 8,
+      "target_length": 9,
+      "target_id": 1870342,
+      "target": "splitgill",
+      "alphabet": {
+        "path": "original-workspace\\outputs\\global-search-max8\\anchor-benchmark-001\\inputs\\L8\\alphabet.txt",
+        "sha256": "9179d523ccc9b8fad021d89fe460efdd8f3b7bf51ef5e5e5982313318401a9f2"
+      },
+      "sample_seed": 2107990543
+    },
+    {
+      "case_id": "L8-T10-2138994",
+      "core_length": 8,
+      "target_length": 10,
+      "target_id": 2138994,
+      "target": "whiteapple",
+      "alphabet": {
+        "path": "original-workspace\\outputs\\global-search-max8\\anchor-benchmark-001\\inputs\\L8\\alphabet.txt",
+        "sha256": "9179d523ccc9b8fad021d89fe460efdd8f3b7bf51ef5e5e5982313318401a9f2"
+      },
+      "sample_seed": 2108259195
+    },
+    {
+      "case_id": "L8-T10-732685",
+      "core_length": 8,
+      "target_length": 10,
+      "target_id": 732685,
+      "target": "gabimartin",
+      "alphabet": {
+        "path": "original-workspace\\outputs\\global-search-max8\\anchor-benchmark-001\\inputs\\L8\\alphabet.txt",
+        "sha256": "9179d523ccc9b8fad021d89fe460efdd8f3b7bf51ef5e5e5982313318401a9f2"
+      },
+      "sample_seed": 2106852886
+    }
+  ],
+  "benchmark_selection": {
+    "path": "original-workspace\\outputs\\global-search-max8\\anchor-benchmark-001\\plan.json",
+    "sha256": "3ebc5cf35d432d3bfcc81e7f7b0d6c40ef7407f49f42554ca5e5f5c2cd8deaf8"
+  },
+  "full_catalog_anchor_count": 116350,
+  "short_length_certificate": {
+    "path": "original-workspace\\outputs\\global-search-max8\\validation\\mixed-length-single-certificate.json",
+    "sha256": "e745902f041524234b79ae77769b85c1b9c472bf6f9fab6fb49ab8d7f872ee0c"
+  },
+  "scope": "No x/z in final guesses only; original answer banks and global generation alphabet remain unchanged. Exhausting the fixed benchmark schedule is not whole-domain completion."
+}

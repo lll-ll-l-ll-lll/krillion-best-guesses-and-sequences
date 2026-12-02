@@ -1,0 +1,33 @@
+{
+  "status": "passed",
+  "created_utc": "2026-12-02T06:08:50.673054+00:00",
+  "auditor_sha256": "cda254051861d54b58a913c9aa9e1e230f1a9005983a288c097692cf8ae58d79",
+  "inputs": {
+    "status": "passed",
+    "manifest_sha256": "1bd6255dfd315b258f2fe1a1b1a77f59d825ed1c3a120aa3b2661909ffe68fb2",
+    "input_directory": "original-workspace\\outputs\\global-search-max8\\anchor-benchmark-001\\inputs",
+    "source_sha256": "9ae71de46997b48b8c1617f91b6a73e6254cdd63624c0cd5924df9a4f8b92557",
+    "index_identity": "3f8bd879194f6aea957956cf9c77e9d32aa50a54ff01468d37e63ac6d4e1b6fa",
+    "original_records_scanned_twice": 2212709,
+    "domains": [
+      {
+        "core_length": 7,
+        "manifest_sha256": "b706d193100aeefe3a50a18c5d3df8162245e5da5171eb72ccae23abfd551dd3",
+        "anchors": 52639,
+        "alphabet_size": 435,
+        "selected_banks": 839,
+        "omitted_banks": 154
+      },
+      {
+        "core_length": 8,
+        "manifest_sha256": "f47dee58a266c89450b83d478066de062d9bc640379b7e7713fae3b51cb65d04",
+        "anchors": 63711,
+        "alphabet_size": 460,
+        "selected_banks": 839,
+        "omitted_banks": 154
+      }
+    ],
+    "elapsed_seconds": 8.962630499969237,
+    "scope": "Independent original-index census checks every anchor inclusion/exclusion, full-before-selection alphabet, bank counts, selection order and839+154 partition. Completeness is input-domain only; no candidate enumeration or new optimum claim."
+  }
+}

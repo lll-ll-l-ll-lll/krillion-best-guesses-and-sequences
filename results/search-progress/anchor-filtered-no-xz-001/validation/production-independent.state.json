@@ -1,0 +1,580 @@
+{
+  "format": "anchor-filtered-no-xz-state-v1",
+  "created_utc": "2026-12-02T17:55:06.493342+00:00",
+  "plan_sha256": "c7a4a17777588a84d34430e9362175dfa210c7aac1ce75b8db5df3acc8577a13",
+  "baseline": {
+    "raw": "maras",
+    "core": "mara",
+    "budget": 1,
+    "coverage_count": 154,
+    "prompt_ids": [
+      17,
+      19,
+      20,
+      42,
+      107,
+      210,
+      261,
+      277,
+      296,
+      312,
+      322,
+      338,
+      345,
+      355,
+      357,
+      359,
+      361,
+      372,
+      373,
+      379,
+      380,
+      390,
+      395,
+      397,
+      403,
+      415,
+      421,
+      454,
+      480,
+      494,
+      495,
+      507,
+      508,
+      520,
+      528,
+      537,
+      540,
+      543,
+      557,
+      560,
+      565,
+      566,
+      569,
+      580,
+      584,
+      587,
+      594,
+      596,
+      601,
+      607,
+      612,
+      615,
+      618,
+      628,
+      631,
+      651,
+      659,
+      662,
+      664,
+      666,
+      672,
+      685,
+      691,
+      697,
+      701,
+      702,
+      704,
+      708,
+      709,
+      710,
+      736,
+      744,
+      749,
+      750,
+      755,
+      758,
+      759,
+      760,
+      761,
+      763,
+      765,
+      769,
+      770,
+      771,
+      776,
+      779,
+      780,
+      787,
+      788,
+      794,
+      798,
+      801,
+      803,
+      812,
+      816,
+      821,
+      827,
+      829,
+      830,
+      831,
+      834,
+      835,
+      836,
+      839,
+      842,
+      844,
+      850,
+      851,
+      855,
+      856,
+      861,
+      867,
+      868,
+      872,
+      874,
+      875,
+      877,
+      878,
+      881,
+      882,
+      887,
+      889,
+      891,
+      893,
+      899,
+      902,
+      903,
+      908,
+      909,
+      910,
+      912,
+      914,
+      918,
+      919,
+      921,
+      923,
+      924,
+      925,
+      927,
+      928,
+      930,
+      931,
+      935,
+      938,
+      942,
+      943,
+      945,
+      948,
+      949,
+      950,
+      954,
+      955,
+      963,
+      990
+    ],
+    "matched_target_count": 130
+  },
+  "best": {
+    "raw": "maras",
+    "core": "mara",
+    "budget": 1,
+    "coverage_count": 154,
+    "prompt_ids": [
+      17,
+      19,
+      20,
+      42,
+      107,
+      210,
+      261,
+      277,
+      296,
+      312,
+      322,
+      338,
+      345,
+      355,
+      357,
+      359,
+      361,
+      372,
+      373,
+      379,
+      380,
+      390,
+      395,
+      397,
+      403,
+      415,
+      421,
+      454,
+      480,
+      494,
+      495,
+      507,
+      508,
+      520,
+      528,
+      537,
+      540,
+      543,
+      557,
+      560,
+      565,
+      566,
+      569,
+      580,
+      584,
+      587,
+      594,
+      596,
+      601,
+      607,
+      612,
+      615,
+      618,
+      628,
+      631,
+      651,
+      659,
+      662,
+      664,
+      666,
+      672,
+      685,
+      691,
+      697,
+      701,
+      702,
+      704,
+      708,
+      709,
+      710,
+      736,
+      744,
+      749,
+      750,
+      755,
+      758,
+      759,
+      760,
+      761,
+      763,
+      765,
+      769,
+      770,
+      771,
+      776,
+      779,
+      780,
+      787,
+      788,
+      794,
+      798,
+      801,
+      803,
+      812,
+      816,
+      821,
+      827,
+      829,
+      830,
+      831,
+      834,
+      835,
+      836,
+      839,
+      842,
+      844,
+      850,
+      851,
+      855,
+      856,
+      861,
+      867,
+      868,
+      872,
+      874,
+      875,
+      877,
+      878,
+      881,
+      882,
+      887,
+      889,
+      891,
+      893,
+      899,
+      902,
+      903,
+      908,
+      909,
+      910,
+      912,
+      914,
+      918,
+      919,
+      921,
+      923,
+      924,
+      925,
+      927,
+      928,
+      930,
+      931,
+      935,
+      938,
+      942,
+      943,
+      945,
+      948,
+      949,
+      950,
+      954,
+      955,
+      963,
+      990
+    ],
+    "matched_target_count": 130
+  },
+  "anchors": {
+    "L7-T5-1622349": {
+      "cursor": 17902,
+      "complete": false
+    },
+    "L7-T5-1627739": {
+      "cursor": 17903,
+      "complete": false
+    },
+    "L7-T6-1752702": {
+      "cursor": 5289654,
+      "complete": false
+    },
+    "L7-T6-323160": {
+      "cursor": 17905,
+      "complete": false
+    },
+    "L7-T7-397320": {
+      "cursor": 1797,
+      "complete": false
+    },
+    "L7-T7-1660491": {
+      "cursor": 1797,
+      "complete": false
+    },
+    "L7-T8-962970": {
+      "cursor": 1793,
+      "complete": false
+    },
+    "L7-T8-257208": {
+      "cursor": 1793,
+      "complete": false
+    },
+    "L7-T9-657592": {
+      "cursor": 82,
+      "complete": true
+    },
+    "L7-T9-908601": {
+      "cursor": 82,
+      "complete": true
+    },
+    "L8-T6-676707": {
+      "cursor": 20263,
+      "complete": false
+    },
+    "L8-T6-1428994": {
+      "cursor": 20263,
+      "complete": false
+    },
+    "L8-T7-1120702": {
+      "cursor": 20263,
+      "complete": false
+    },
+    "L8-T7-1581973": {
+      "cursor": 20264,
+      "complete": false
+    },
+    "L8-T8-1788713": {
+      "cursor": 1858,
+      "complete": false
+    },
+    "L8-T8-1141137": {
+      "cursor": 1858,
+      "complete": false
+    },
+    "L8-T9-1651493": {
+      "cursor": 1855,
+      "complete": false
+    },
+    "L8-T9-1870342": {
+      "cursor": 1855,
+      "complete": false
+    },
+    "L8-T10-2138994": {
+      "cursor": 101,
+      "complete": true
+    },
+    "L8-T10-732685": {
+      "cursor": 101,
+      "complete": true
+    }
+  },
+  "receipts": [
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\chunks\\0000000.json",
+      "sha256": "f5335e4f5f5696bc32a965e9a8b137ce991f7e6a907372d3e1781394052c9c29"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\chunks\\0000001.json",
+      "sha256": "b4ce4019092a9e68cd9b769739d83dd96734146e81d79521d61867f954da582c"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\chunks\\0000002.json",
+      "sha256": "18693413a1cb406b0804fd03270c12f7a559bbc4459dd204592e5ac7170c7cd6"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\chunks\\0000003.json",
+      "sha256": "c633ea45d4bdd52cfe3fea7bd3498c39bb340d23aeae997d702d11923f74d0b6"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\chunks\\0000004.json",
+      "sha256": "bf545602dde2bc8909f752578d56c06dc2072bcd2a542bc39ee7aa18c898c1d3"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\chunks\\0000005.json",
+      "sha256": "b0b89dea13ae779433c74aedb9e5df438af31ba4d6adf34176e5afb62e29026e"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\chunks\\0000006.json",
+      "sha256": "2c2f20f845840e2d27f693d88624ca055227baf732ae82d39c66739d4ced5383"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\chunks\\0000007.json",
+      "sha256": "d64572aa82a30bdd078503f34b448c70ebe8e6e64cdf51d5cb2a85e4b163eee4"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\chunks\\0000008.json",
+      "sha256": "2cc3ae06709e061041f9502726c1172e0350d51f2c484671171da4309db44912"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\chunks\\0000009.json",
+      "sha256": "5302bcb6bff7b6fea9650f0fb6ed6b24a86bf8ce3f0637fa5b76f4aa50f5c7ef"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\chunks\\0000010.json",
+      "sha256": "9c11ccc88b24d186c9c8181fed6d25116a1982d840654563289a6c68149d09b6"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\chunks\\0000011.json",
+      "sha256": "8ee8cb6eda84c4b0e87ea124f209debdc62d1c0d07d4333215a802ed22f1d11d"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\chunks\\0000012.json",
+      "sha256": "aac20e9fddeacce013899b5a32df83ce2cd17b824101dc317231b89d139e5890"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\chunks\\0000013.json",
+      "sha256": "48731f12c6f8494ea2e0e832526ac6408510e1eb0ac771e1e78e0c20a6102d92"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\chunks\\0000014.json",
+      "sha256": "3a3e5a2faacc1a5a328e10cc5075f2a198cb488c877f5903c0d8845e7b69e749"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\chunks\\0000015.json",
+      "sha256": "1855e8c2498bd17352227e9addb073fc71abdf925c592b10424e87db38ac2926"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\chunks\\0000016.json",
+      "sha256": "fd952cacaf6370a6955fbe2247411346c7a9d64904d71af172c0a2264e99b811"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\chunks\\0000017.json",
+      "sha256": "6b968772b3b9e498a66f70ee97d7e89cc43d11cac4d3fb832a0df0b72b8b8bdb"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\chunks\\0000018.json",
+      "sha256": "855901b4cd88f2190fd7fb7f84550a55643ec259e29f98cb20fea683000d1536"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\chunks\\0000019.json",
+      "sha256": "13b8a35df84702fe76b23027e6fa17344e4fb0fb688597865d559ebd97f73bbb"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\chunks\\0000020.json",
+      "sha256": "c076a4968672166b088c227d2f05ae7cdb556d4d8876eb4c93bc1ed7e43de88d"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\chunks\\0000021.json",
+      "sha256": "70a1a80f58e7b8627f86ca95b64419c629c8b638015b235822692215269a3e0c"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\chunks\\0000022.json",
+      "sha256": "4bf8032996f928fe194555d975470bd8798be0f3f0834e3c8bb870a200964eb1"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\chunks\\0000023.json",
+      "sha256": "d8c6eaeb28ebc2a7fe15bdd00895fe108b5fee2b83fb7c7e749482ef0f2b6511"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\chunks\\0000024.json",
+      "sha256": "9444eb40d8fb21f96ab03d6a3f8a9212f89b09b8e6780b4973bf05731d9b8899"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\chunks\\0000025.json",
+      "sha256": "c8c1149659531fdd93094b3fb89962ae273353a482ac221a0ec771255fe71891"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\chunks\\0000026.json",
+      "sha256": "f16f74b38e426df6ee55634b4f62998269525befeea12391cbf532bf25e1dc1c"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\chunks\\0000027.json",
+      "sha256": "2442553b1580959c7a1f8a08fe88654efea5a8098b46fe1ccdf5960d0260baf5"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\chunks\\0000028.json",
+      "sha256": "67a8dff357565d1996266561d29caa5df733e93ba056decd6b6e7a018c8f963f"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\chunks\\0000029.json",
+      "sha256": "cefc22991e001a496f9c64ecc4a08132493c3bf3e8d41c33e339d6fe220fe9e9"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\chunks\\0000030.json",
+      "sha256": "f80c50dd16753ec63831f1fd93f917df80f0080275a66f62983d2e69058e0f93"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\chunks\\0000031.json",
+      "sha256": "f207d2f31ab0ab42ebe6f053aa9ea545f2fc3d0e7e79585c8f1166dc6f3173d8"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\chunks\\0000032.json",
+      "sha256": "6366e84cea9747339c75e71ad0f8cd638c98c444a50fac3a1ae4c0b60510b3e7"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\chunks\\0000033.json",
+      "sha256": "13ad52dbe1d8883bc3b284b66dc7e541a19e03b2e7599d1dd01fac1af9006e38"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\chunks\\0000034.json",
+      "sha256": "1c01940d52557eea18d6caaebc1f25454b1135fe4649dfb363a94e00e81437d5"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\chunks\\0000035.json",
+      "sha256": "2d46066bcef997336716651f7db864549aec0875111c5c8b4ed21e7c0c266155"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\chunks\\0000036.json",
+      "sha256": "e2206b679cabd84ca88624a24e6c67acf200ca92cb64871570c6261d44535ce5"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\chunks\\0000037.json",
+      "sha256": "63201db681ad0bfcf4596b0e088ea11a973f73d946d049eed883f941c9e204f6"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\chunks\\0000038.json",
+      "sha256": "5052b2887198096425c2510a575bac7b52f2b1eca05f8479bf8f1101dbee489a"
+    },
+    {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\chunks\\0000039.json",
+      "sha256": "39324fb277fc0b4434d45deb4fa92c69c0ce0d433db309c34193e66d3f57caa4"
+    }
+  ],
+  "schedule_positions": {
+    "benchmark": 4
+  },
+  "whole_domain_complete": false,
+  "updated_utc": "2026-12-02T17:57:33.617024+00:00"
+}

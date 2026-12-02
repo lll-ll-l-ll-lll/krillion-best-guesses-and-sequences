@@ -1,0 +1,80 @@
+{
+  "status": "passed",
+  "created_utc": "2026-12-02T18:40:59.862158+00:00",
+  "implementation": {
+    "path": "original-workspace\\scripts\\audit_parallel_scoring_benchmark.py",
+    "sha256": "9a314b111cb01854d828df55e6992e1da2c3a3d6f4488bd7575fff152702b12c"
+  },
+  "result": {
+    "path": "original-workspace\\outputs\\global-search-max8\\parallel-scoring-benchmark-001\\result.json",
+    "sha256": "1f2f584df9b347da97e5234d9af62a67fab8b42f25501b95f05c0a4c39d736d3"
+  },
+  "plan": {
+    "path": "original-workspace\\outputs\\global-search-max8\\parallel-scoring-benchmark-001\\plan.json",
+    "sha256": "0cb5a8b3b858a9a5024bc2055c76fd9a1a938675c981f76ded2a09717ba0d480"
+  },
+  "source_audit": {
+    "path": "original-workspace\\outputs\\global-search-max8\\positional-candidates-no-xz-001\\validation\\production-independent.json",
+    "sha256": "b082910e34a4e7184ae9441a95aad7a51c5f621ce3654853f74cb462dfb59af7"
+  },
+  "native_source_reviewed": {
+    "path": "original-workspace\\scripts\\global_deepcut_scorer.rs",
+    "sha256": "03c49acd7e0e1ff64934ad185a7340f51e4cf67372b7940b2a2c78130b262764"
+  },
+  "fixed_selected_queries": 1024,
+  "balanced_core_lengths": {
+    "7": 512,
+    "8": 512
+  },
+  "trials": 8,
+  "worker_shard_digests_checked": 30,
+  "timed_comparisons_accounted": 8192,
+  "additional_warmup_comparisons_accounted": 60,
+  "new_scoring_performed_by_auditor": 0,
+  "new_candidates_evaluated": 0,
+  "source_and_cache_bindings_unchanged": true,
+  "summary_arithmetic_verified": [
+    {
+      "workers": 1,
+      "completed_trials": 2,
+      "mean_scoring_seconds": 22.88500920002116,
+      "mean_end_to_end_seconds": 24.51321399997687,
+      "scoring_candidates_per_second": 44.745448474587164,
+      "mean_cpu_cores_used": 0.9633694645475417,
+      "scoring_speedup": 1.0,
+      "end_to_end_speedup": 1.0
+    },
+    {
+      "workers": 2,
+      "completed_trials": 2,
+      "mean_scoring_seconds": 10.660830200009514,
+      "mean_end_to_end_seconds": 12.0955285000382,
+      "scoring_candidates_per_second": 96.05255695743904,
+      "mean_cpu_cores_used": 1.9522508199165234,
+      "scoring_speedup": 2.1466441891177235,
+      "end_to_end_speedup": 2.0266343880632793
+    },
+    {
+      "workers": 4,
+      "completed_trials": 2,
+      "mean_scoring_seconds": 5.9978211499983445,
+      "mean_end_to_end_seconds": 8.139833700086456,
+      "scoring_candidates_per_second": 170.72866535879996,
+      "mean_cpu_cores_used": 3.9089316062820476,
+      "scoring_speedup": 3.8155537865658893,
+      "end_to_end_speedup": 3.011512876450597
+    },
+    {
+      "workers": 8,
+      "completed_trials": 2,
+      "mean_scoring_seconds": 4.326755649992265,
+      "mean_end_to_end_seconds": 7.716774600034114,
+      "scoring_candidates_per_second": 236.6669354211927,
+      "mean_cpu_cores_used": 6.433118115518411,
+      "scoring_speedup": 5.289184564897274,
+      "end_to_end_speedup": 3.176613970280861
+    }
+  ],
+  "static_review": "Native query scans eligible targets serially and its stdin loop completes each query before reading the next. DirectScorer submits one request then waits for its response. Benchmark creates independent Python/Rust pairs, balances each shard by length, gates timing after load/warmup, captures child CPU before close, and includes cleanup in end-to-end time.",
+  "scope": "Independent readback verifies frozen identities, deterministic selection and all30 shard digests representing8192 timed outputs, plus recorded CPU/throughput/speedup arithmetic. It does not rerun scoring or independently measure wall/CPU clocks. Sixty additional warmup comparisons are accounted from the validated worker protocol. CPU excludes controller and other applications. Two warm-filesystem trials per configuration do not establish a universal scaling factor; no peak RAM measurement is claimed."
+}

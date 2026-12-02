@@ -1,0 +1,32 @@
+{
+  "format": "anchor-score-baseline-snapshot-v1",
+  "created_utc": "2026-12-02T17:53:49.222557+00:00",
+  "source_path": "original-workspace\\outputs\\global-deepcut-max8\\coverage-cache.sqlite",
+  "source_sha256": "b2039bcc7c4d17592aa5b4e819b02e98d9667afedb74ced475d95d793b16a055",
+  "snapshot_path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\baseline.sqlite",
+  "snapshot_sha256": "b2039bcc7c4d17592aa5b4e819b02e98d9667afedb74ced475d95d793b16a055",
+  "bytes": 14589952,
+  "query_rows": 54232,
+  "identity": {
+    "source_sha256": "9ae71de46997b48b8c1617f91b6a73e6254cdd63624c0cd5924df9a4f8b92557",
+    "index_identity": "3f8bd879194f6aea957956cf9c77e9d32aa50a54ff01468d37e63ac6d4e1b6fa",
+    "model_version": "global-deepcut-full-damerau-max8-v1",
+    "rules": {
+      "aliases": "No inferred aliases.",
+      "allowance": "Raw Unicode codepoints: lengths1-4=>0,5-7=>1,8=>2.",
+      "compact": "Raw input is lowercase and contains no whitespace.",
+      "coverage": "Count a prompt once if any indexed Deep-cut target matches.",
+      "distance": "Unrestricted Damerau-Levenshtein, unit insertion/deletion/substitution/adjacent transposition, including mixed edits.",
+      "ideal_normalization": "Allow case, The and whitespace; ignored characters count toward raw length. Padding behavior is conditional, not live verified.",
+      "index_scope": "All normalized Deep-cut targets, with no target-length truncation. This preserves Unicode lowercase expansions.",
+      "normalization": "Apply once: strip outer whitespace, lowercase, remove leading whole-word the followed by whitespace, remove all whitespace, remove one final s.",
+      "raw_length_limit": 8,
+      "source": "official only",
+      "target_tier": "deepcut"
+    },
+    "engine_sha256": "708475bc6461095f2d84c22c0498d90eabaf295eee546da3f5f94988784ae301",
+    "prompt_count": 993,
+    "max_raw_length": 8
+  },
+  "implementation_sha256": "ac2bf4b8d4a12ce743be5e724e169a8f3a84d9b54774222b41acd6ae34ffd937"
+}

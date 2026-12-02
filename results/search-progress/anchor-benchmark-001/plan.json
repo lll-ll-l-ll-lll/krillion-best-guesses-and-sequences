@@ -1,0 +1,373 @@
+{
+  "format": "anchor-benchmark-plan-v1",
+  "created_utc": "2026-12-02T06:10:19.692228+00:00",
+  "index": "original-workspace\\outputs\\global-deepcut-max8\\index",
+  "source_sha256": "9ae71de46997b48b8c1617f91b6a73e6254cdd63624c0cd5924df9a4f8b92557",
+  "index_identity": "3f8bd879194f6aea957956cf9c77e9d32aa50a54ff01468d37e63ac6d4e1b6fa",
+  "model_version": "global-deepcut-full-damerau-max8-v1",
+  "rules": {
+    "normalization": "Apply once: strip outer whitespace, lowercase, remove leading whole-word the followed by whitespace, remove all whitespace, remove one final s.",
+    "distance": "Unrestricted Damerau-Levenshtein, unit insertion/deletion/substitution/adjacent transposition, including mixed edits.",
+    "allowance": "Raw Unicode codepoints: lengths1-4=>0,5-7=>1,8=>2.",
+    "raw_length_limit": 8,
+    "target_tier": "deepcut",
+    "source": "official only",
+    "coverage": "Count a prompt once if any indexed Deep-cut target matches.",
+    "compact": "Raw input is lowercase and contains no whitespace.",
+    "ideal_normalization": "Allow case, The and whitespace; ignored characters count toward raw length. Padding behavior is conditional, not live verified.",
+    "aliases": "No inferred aliases.",
+    "index_scope": "All normalized Deep-cut targets, with no target-length truncation. This preserves Unicode lowercase expansions."
+  },
+  "prompt_count": 993,
+  "inputs_manifest": {
+    "path": "original-workspace\\outputs\\global-search-max8\\anchor-benchmark-001\\inputs\\manifest.json",
+    "sha256": "1bd6255dfd315b258f2fe1a1b1a77f59d825ed1c3a120aa3b2661909ffe68fb2"
+  },
+  "domains": [
+    {
+      "core_length": 7,
+      "manifest": {
+        "path": "original-workspace\\outputs\\global-search-max8\\anchor-benchmark-001\\inputs\\L7\\manifest.json",
+        "sha256": "b706d193100aeefe3a50a18c5d3df8162245e5da5171eb72ccae23abfd551dd3"
+      },
+      "anchor_count": 52639,
+      "global_eligible_count": 494565,
+      "alphabet_size": 435
+    },
+    {
+      "core_length": 8,
+      "manifest": {
+        "path": "original-workspace\\outputs\\global-search-max8\\anchor-benchmark-001\\inputs\\L8\\manifest.json",
+        "sha256": "f47dee58a266c89450b83d478066de062d9bc640379b7e7713fae3b51cb65d04"
+      },
+      "anchor_count": 63711,
+      "global_eligible_count": 607962,
+      "alphabet_size": 460
+    }
+  ],
+  "generator": {
+    "path": "original-workspace\\scripts\\anchor_variant_benchmark.exe",
+    "sha256": "031f6ba076d0c7c009965bcaabfb4a03d21bd8b537d2552e9d764566a7a69f4f"
+  },
+  "scorer": {
+    "path": "original-workspace\\scripts\\global_deepcut_scorer.exe",
+    "sha256": "708475bc6461095f2d84c22c0498d90eabaf295eee546da3f5f94988784ae301"
+  },
+  "implementation": {
+    "path": "original-workspace\\scripts\\run_anchor_benchmark.py",
+    "sha256": "b49ab6657baa788b2b1c1b399e4708c652c2bde2dd07ab9c11d31e7410926a0a"
+  },
+  "selection_seed": 2026120201,
+  "selection": "Before scoring: smallest SHA256(seed:core_length:original_target_id), two per target-length stratum.",
+  "limits": {
+    "seconds": 5,
+    "max_unique": 100000,
+    "max_paths": 5000000,
+    "sample_size": 128
+  },
+  "strata": [
+    {
+      "core_length": 7,
+      "target_length": 5,
+      "population": 5688,
+      "selected": 2
+    },
+    {
+      "core_length": 7,
+      "target_length": 6,
+      "population": 8114,
+      "selected": 2
+    },
+    {
+      "core_length": 7,
+      "target_length": 7,
+      "population": 10371,
+      "selected": 2
+    },
+    {
+      "core_length": 7,
+      "target_length": 8,
+      "population": 12914,
+      "selected": 2
+    },
+    {
+      "core_length": 7,
+      "target_length": 9,
+      "population": 15552,
+      "selected": 2
+    },
+    {
+      "core_length": 8,
+      "target_length": 6,
+      "population": 8728,
+      "selected": 2
+    },
+    {
+      "core_length": 8,
+      "target_length": 7,
+      "population": 10806,
+      "selected": 2
+    },
+    {
+      "core_length": 8,
+      "target_length": 8,
+      "population": 12928,
+      "selected": 2
+    },
+    {
+      "core_length": 8,
+      "target_length": 9,
+      "population": 14748,
+      "selected": 2
+    },
+    {
+      "core_length": 8,
+      "target_length": 10,
+      "population": 16501,
+      "selected": 2
+    }
+  ],
+  "cases": [
+    {
+      "case_id": "L7-T5-1622349",
+      "core_length": 7,
+      "target_length": 5,
+      "target_id": 1622349,
+      "target": "putty",
+      "alphabet": {
+        "path": "original-workspace\\outputs\\global-search-max8\\anchor-benchmark-001\\inputs\\L7\\alphabet.txt",
+        "sha256": "26caf5991891149e240c775122b55f2f6a2342f909e43e2191bc7d483fcb6df0"
+      },
+      "sample_seed": 2097742550
+    },
+    {
+      "case_id": "L7-T5-1627739",
+      "core_length": 7,
+      "target_length": 5,
+      "target_id": 1627739,
+      "target": "qolqa",
+      "alphabet": {
+        "path": "original-workspace\\outputs\\global-search-max8\\anchor-benchmark-001\\inputs\\L7\\alphabet.txt",
+        "sha256": "26caf5991891149e240c775122b55f2f6a2342f909e43e2191bc7d483fcb6df0"
+      },
+      "sample_seed": 2097747940
+    },
+    {
+      "case_id": "L7-T6-1752702",
+      "core_length": 7,
+      "target_length": 6,
+      "target_id": 1752702,
+      "target": "sarazi",
+      "alphabet": {
+        "path": "original-workspace\\outputs\\global-search-max8\\anchor-benchmark-001\\inputs\\L7\\alphabet.txt",
+        "sha256": "26caf5991891149e240c775122b55f2f6a2342f909e43e2191bc7d483fcb6df0"
+      },
+      "sample_seed": 2097872903
+    },
+    {
+      "case_id": "L7-T6-323160",
+      "core_length": 7,
+      "target_length": 6,
+      "target_id": 323160,
+      "target": "carina",
+      "alphabet": {
+        "path": "original-workspace\\outputs\\global-search-max8\\anchor-benchmark-001\\inputs\\L7\\alphabet.txt",
+        "sha256": "26caf5991891149e240c775122b55f2f6a2342f909e43e2191bc7d483fcb6df0"
+      },
+      "sample_seed": 2096443361
+    },
+    {
+      "case_id": "L7-T7-397320",
+      "core_length": 7,
+      "target_length": 7,
+      "target_id": 397320,
+      "target": "chuvash",
+      "alphabet": {
+        "path": "original-workspace\\outputs\\global-search-max8\\anchor-benchmark-001\\inputs\\L7\\alphabet.txt",
+        "sha256": "26caf5991891149e240c775122b55f2f6a2342f909e43e2191bc7d483fcb6df0"
+      },
+      "sample_seed": 2096517521
+    },
+    {
+      "case_id": "L7-T7-1660491",
+      "core_length": 7,
+      "target_length": 7,
+      "target_id": 1660491,
+      "target": "redbelt",
+      "alphabet": {
+        "path": "original-workspace\\outputs\\global-search-max8\\anchor-benchmark-001\\inputs\\L7\\alphabet.txt",
+        "sha256": "26caf5991891149e240c775122b55f2f6a2342f909e43e2191bc7d483fcb6df0"
+      },
+      "sample_seed": 2097780692
+    },
+    {
+      "case_id": "L7-T8-962970",
+      "core_length": 7,
+      "target_length": 8,
+      "target_id": 962970,
+      "target": "j.b.hunt",
+      "alphabet": {
+        "path": "original-workspace\\outputs\\global-search-max8\\anchor-benchmark-001\\inputs\\L7\\alphabet.txt",
+        "sha256": "26caf5991891149e240c775122b55f2f6a2342f909e43e2191bc7d483fcb6df0"
+      },
+      "sample_seed": 2097083171
+    },
+    {
+      "case_id": "L7-T8-257208",
+      "core_length": 7,
+      "target_length": 8,
+      "target_id": 257208,
+      "target": "bon-d\u014dr\u014d",
+      "alphabet": {
+        "path": "original-workspace\\outputs\\global-search-max8\\anchor-benchmark-001\\inputs\\L7\\alphabet.txt",
+        "sha256": "26caf5991891149e240c775122b55f2f6a2342f909e43e2191bc7d483fcb6df0"
+      },
+      "sample_seed": 2096377409
+    },
+    {
+      "case_id": "L7-T9-657592",
+      "core_length": 7,
+      "target_length": 9,
+      "target_id": 657592,
+      "target": "evil-evil",
+      "alphabet": {
+        "path": "original-workspace\\outputs\\global-search-max8\\anchor-benchmark-001\\inputs\\L7\\alphabet.txt",
+        "sha256": "26caf5991891149e240c775122b55f2f6a2342f909e43e2191bc7d483fcb6df0"
+      },
+      "sample_seed": 2096777793
+    },
+    {
+      "case_id": "L7-T9-908601",
+      "core_length": 7,
+      "target_length": 9,
+      "target_id": 908601,
+      "target": "i/oshield",
+      "alphabet": {
+        "path": "original-workspace\\outputs\\global-search-max8\\anchor-benchmark-001\\inputs\\L7\\alphabet.txt",
+        "sha256": "26caf5991891149e240c775122b55f2f6a2342f909e43e2191bc7d483fcb6df0"
+      },
+      "sample_seed": 2097028802
+    },
+    {
+      "case_id": "L8-T6-676707",
+      "core_length": 8,
+      "target_length": 6,
+      "target_id": 676707,
+      "target": "fdspet",
+      "alphabet": {
+        "path": "original-workspace\\outputs\\global-search-max8\\anchor-benchmark-001\\inputs\\L8\\alphabet.txt",
+        "sha256": "9179d523ccc9b8fad021d89fe460efdd8f3b7bf51ef5e5e5982313318401a9f2"
+      },
+      "sample_seed": 2106796908
+    },
+    {
+      "case_id": "L8-T6-1428994",
+      "core_length": 8,
+      "target_length": 6,
+      "target_id": 1428994,
+      "target": "noibat",
+      "alphabet": {
+        "path": "original-workspace\\outputs\\global-search-max8\\anchor-benchmark-001\\inputs\\L8\\alphabet.txt",
+        "sha256": "9179d523ccc9b8fad021d89fe460efdd8f3b7bf51ef5e5e5982313318401a9f2"
+      },
+      "sample_seed": 2107549195
+    },
+    {
+      "case_id": "L8-T7-1120702",
+      "core_length": 8,
+      "target_length": 7,
+      "target_id": 1120702,
+      "target": "lakeice",
+      "alphabet": {
+        "path": "original-workspace\\outputs\\global-search-max8\\anchor-benchmark-001\\inputs\\L8\\alphabet.txt",
+        "sha256": "9179d523ccc9b8fad021d89fe460efdd8f3b7bf51ef5e5e5982313318401a9f2"
+      },
+      "sample_seed": 2107240903
+    },
+    {
+      "case_id": "L8-T7-1581973",
+      "core_length": 8,
+      "target_length": 7,
+      "target_id": 1581973,
+      "target": "pop-pop",
+      "alphabet": {
+        "path": "original-workspace\\outputs\\global-search-max8\\anchor-benchmark-001\\inputs\\L8\\alphabet.txt",
+        "sha256": "9179d523ccc9b8fad021d89fe460efdd8f3b7bf51ef5e5e5982313318401a9f2"
+      },
+      "sample_seed": 2107702174
+    },
+    {
+      "case_id": "L8-T8-1788713",
+      "core_length": 8,
+      "target_length": 8,
+      "target_id": 1788713,
+      "target": "sevraita",
+      "alphabet": {
+        "path": "original-workspace\\outputs\\global-search-max8\\anchor-benchmark-001\\inputs\\L8\\alphabet.txt",
+        "sha256": "9179d523ccc9b8fad021d89fe460efdd8f3b7bf51ef5e5e5982313318401a9f2"
+      },
+      "sample_seed": 2107908914
+    },
+    {
+      "case_id": "L8-T8-1141137",
+      "core_length": 8,
+      "target_length": 8,
+      "target_id": 1141137,
+      "target": "lawmoose",
+      "alphabet": {
+        "path": "original-workspace\\outputs\\global-search-max8\\anchor-benchmark-001\\inputs\\L8\\alphabet.txt",
+        "sha256": "9179d523ccc9b8fad021d89fe460efdd8f3b7bf51ef5e5e5982313318401a9f2"
+      },
+      "sample_seed": 2107261338
+    },
+    {
+      "case_id": "L8-T9-1651493",
+      "core_length": 8,
+      "target_length": 9,
+      "target_id": 1651493,
+      "target": "raulvarga",
+      "alphabet": {
+        "path": "original-workspace\\outputs\\global-search-max8\\anchor-benchmark-001\\inputs\\L8\\alphabet.txt",
+        "sha256": "9179d523ccc9b8fad021d89fe460efdd8f3b7bf51ef5e5e5982313318401a9f2"
+      },
+      "sample_seed": 2107771694
+    },
+    {
+      "case_id": "L8-T9-1870342",
+      "core_length": 8,
+      "target_length": 9,
+      "target_id": 1870342,
+      "target": "splitgill",
+      "alphabet": {
+        "path": "original-workspace\\outputs\\global-search-max8\\anchor-benchmark-001\\inputs\\L8\\alphabet.txt",
+        "sha256": "9179d523ccc9b8fad021d89fe460efdd8f3b7bf51ef5e5e5982313318401a9f2"
+      },
+      "sample_seed": 2107990543
+    },
+    {
+      "case_id": "L8-T10-2138994",
+      "core_length": 8,
+      "target_length": 10,
+      "target_id": 2138994,
+      "target": "whiteapple",
+      "alphabet": {
+        "path": "original-workspace\\outputs\\global-search-max8\\anchor-benchmark-001\\inputs\\L8\\alphabet.txt",
+        "sha256": "9179d523ccc9b8fad021d89fe460efdd8f3b7bf51ef5e5e5982313318401a9f2"
+      },
+      "sample_seed": 2108259195
+    },
+    {
+      "case_id": "L8-T10-732685",
+      "core_length": 8,
+      "target_length": 10,
+      "target_id": 732685,
+      "target": "gabimartin",
+      "alphabet": {
+        "path": "original-workspace\\outputs\\global-search-max8\\anchor-benchmark-001\\inputs\\L8\\alphabet.txt",
+        "sha256": "9179d523ccc9b8fad021d89fe460efdd8f3b7bf51ef5e5e5982313318401a9f2"
+      },
+      "sample_seed": 2106852886
+    }
+  ],
+  "scope": "Engineering benchmark only. Samples are selected from visited unique candidates, not necessarily complete balls; no population-success or optimum inference."
+}

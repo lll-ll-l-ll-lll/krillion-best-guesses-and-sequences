@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "command": [
+    "python",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "scripts",
+    "-p",
+    "test_build_promising_followup.py",
+    "-v"
+  ],
+  "returncode": 0,
+  "test_count": 9,
+  "elapsed_seconds": 1.4197673000162467,
+  "stdout": "",
+  "stderr": "test_conflicting_nonparent_payload_rejected (test_build_promising_followup.CacheTests.test_conflicting_nonparent_payload_rejected) ... ok\ntest_identity_and_checksum_failure_rejected (test_build_promising_followup.CacheTests.test_identity_and_checksum_failure_rejected) ... ok\ntest_prior_keys_include_nonparent_and_conditional_profiles_without_writes (test_build_promising_followup.CacheTests.test_prior_keys_include_nonparent_and_conditional_profiles_without_writes) ... ok\ntest_bounded_failure_does_not_silently_return_partial_batch (test_build_promising_followup.ProposalTests.test_bounded_failure_does_not_silently_return_partial_batch) ... ok\ntest_canonical_raw_length_and_normalization (test_build_promising_followup.ProposalTests.test_canonical_raw_length_and_normalization) ... ok\ntest_diverse_parent_ranking_and_cap_relaxation (test_build_promising_followup.ProposalTests.test_diverse_parent_ranking_and_cap_relaxation) ... ok\ntest_fallback_is_explicit_and_final_s_disallowed (test_build_promising_followup.ProposalTests.test_fallback_is_explicit_and_final_s_disallowed) ... ok\ntest_mutations_reconstruct_all_one_edit_families (test_build_promising_followup.ProposalTests.test_mutations_reconstruct_all_one_edit_families) ... ok\ntest_proposal_novelty_lineage_determinism_and_strongest_parent (test_build_promising_followup.ProposalTests.test_proposal_novelty_lineage_determinism_and_strongest_parent) ... ok\n\n----------------------------------------------------------------------\nRan 9 tests in 0.972s\n\nOK\n",
+  "bindings": {
+    "scripts/build_promising_followup.py": {
+      "path": "original-workspace\\scripts\\build_promising_followup.py",
+      "sha256": "cb09b4d242d34adf02612ca3141bee52532e6917fed5abebeb43d9c737593a20"
+    },
+    "scripts/test_build_promising_followup.py": {
+      "path": "original-workspace\\scripts\\test_build_promising_followup.py",
+      "sha256": "917fdd1b730b2aeacffc99ad1a644943d29fbaf8b8951e7f9fd9fef498894f29"
+    }
+  }
+}

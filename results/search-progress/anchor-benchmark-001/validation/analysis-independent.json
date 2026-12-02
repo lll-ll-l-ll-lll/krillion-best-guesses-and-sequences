@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "analysis_sha256": "fdb8da058c2cfd389995c05664e4d04ff6065a1e52c84690bf9b8c7a197bc99c",
+  "production_audit_sha256": "88dacf98d4c1695871920c62f6560525b1c85787b4d6c53902d458ad4fbbdb31",
+  "bounds_audit_sha256": "b82ed38494044980642c3c05d4b214aa2049e6121aca9ee3e38db19caba7c5c8",
+  "all_sample_bounds_checked": 2202,
+  "safe_rejections": 1897,
+  "retained": 305,
+  "operation_family_domains": [
+    {
+      "core_length": 7,
+      "two_changed_position_family_sum": 41022241596,
+      "same_length_anchors": 10371,
+      "ending_s": 74
+    },
+    {
+      "core_length": 8,
+      "two_changed_position_family_sum": 75752978112,
+      "same_length_anchors": 12928,
+      "ending_s": 106
+    }
+  ],
+  "operation_family_sum": 116775219708,
+  "created_utc": "2026-12-02T06:14:54.321003+00:00",
+  "auditor_sha256": "7132da74769a4f04fa5b60d68c78f62ba512976ec4e03edcdd586ce6d85f5ac2",
+  "scope": "Read-only arithmetic/premise verification. Exact same-length two-position replacement counts include L8 terminal-s eligibility; distinct per anchor only, with cross-anchor duplicates retained. All2202 existing sample bounds independently recomputed. No new candidate generation, full-bank scoring, population pruning inference, runtime bound or global proof."
+}

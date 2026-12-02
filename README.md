@@ -32,13 +32,23 @@ It is not proved optimal over every possible input. All 720 orders of the select
 
 These are modeled opportunities to reach a Deep cut, not measured live-game acceptance rates.
 
+## Search progress — December 2, 2026
+
+The headline results remain **154/993 for one guess** and **357/993 for six**. The single-guess proof now places the optimum between **154 and 758**; normalized core lengths 0–6 cannot improve on 154, while lengths 7–8 remain unresolved. This does not establish near-optimality. The six-string proof still applies only to the original 49,490-input pool; the later candidates have not been included in a new sequence optimization.
+
+Two further 10,000-input batches were scored against all 993 prompts. Positional letter/co-occurrence proposals reached `maranias` at **135**. A follow-up guided by previously scored parents reached `marianas` at **149**, a score already recorded in earlier research. “New” batch inputs means absent from the specified prior caches, not never evaluated anywhere in the project.
+
+The follow-up used **seven persistent workers**: **35.298 seconds** for its scoring stages and **39.580 seconds** for the measured scoring session including worker startup and shutdown. These are workload-specific measurements. Recent proposals exclude `x` and `z`; **all answer targets remain in the scorer**. The two batches use a narrower 24-letter ASCII proposal alphabet.
+
+See [search progress and limitations](docs/SEARCH-PROGRESS.md), the [latest batch evidence](results/search-progress/promising-parallel-no-xz-002/README.md), and [research code notes](research/README.md).
+
 ## Quick start
 
 Use **Python 3.11 or later**. The normal workflow does not require Rust, Git LFS, or the old generated archive.
 
 ```sh
-git clone https://github.com/lll-ll-l-ll-lll/krillion-best-word-and-string.git
-cd krillion-best-word-and-string
+git clone https://github.com/lll-ll-l-ll-lll/krillion-best-guesses-and-sequences.git
+cd krillion-best-guesses-and-sequences
 python -m pip install -r requirements.txt
 python krillion.py verify
 python krillion.py summary
@@ -92,6 +102,9 @@ There are **two spaces** in that example. Padding's effect on the edit allowance
 - **`results/best.json`** — concise headline results and their complete covered-prompt lists.
 - **`results/pool-result.json` and `results/solver/`** — the final evaluated-pool result, selected sequence, solver status, and optimization log.
 - **`results/pricing.json` and `results/pricing.weights.txt`** — weights used to guide further candidate discovery. Their bounds apply to the saved pool until an exhaustive search establishes otherwise.
+- **`results/search-progress/`** — later single-guess proof receipts, bounded discovery batches, parallel-scoring measurements and their validation evidence.
+- **`docs/SEARCH-PROGRESS.md`** — what the later work established, what remains unresolved, and how cache-scoped novelty differs from a first-ever discovery.
+- **`research/`** — reference implementations and environment notes for the later research workflow; see [its README](research/README.md).
 - **`validation/`** — saved source/index and independent score audits, plus literal-collision evidence. Publication-specific checks are included here too.
 - **`scripts/optimize_global_candidate_pool.py`** — re-optimize sequences over the saved cache without generating new guesses.
 - **`scripts/optimize_coverage_groups.py`, `order_optimized_sequence.py`, and `model.py`** — the solver, ordering, and model helpers used by that optimizer.

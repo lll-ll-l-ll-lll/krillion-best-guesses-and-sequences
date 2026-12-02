@@ -1,0 +1,83 @@
+{
+  "created_utc": "2026-12-02T06:06:59.047495+00:00",
+  "format": "anchor-search-inputs-v1",
+  "source_sha256": "9ae71de46997b48b8c1617f91b6a73e6254cdd63624c0cd5924df9a4f8b92557",
+  "source_path": "original-workspace\\3\\krillion-answers-main\\data\\krillion-answers.jsonl\\krillion-answers.jsonl",
+  "index_identity": "3f8bd879194f6aea957956cf9c77e9d32aa50a54ff01468d37e63ac6d4e1b6fa",
+  "index_file_hashes": {
+    "targets.bin": "eb01c59d6f92696324a32c63dac16c40635f4667fea6420cd0f614145f2e584c",
+    "memberships.bin": "7463fb0a3131fe4fc0e98424627c6b347906c925edb73786d0019a6bb010be21",
+    "questions.json": "ee40c587f17f9f1b055c79f61295e115c04bf8bdd3768dfd8254b22bb8bfba26"
+  },
+  "original_index_path": "original-workspace\\outputs\\global-deepcut-max8\\index",
+  "original_index_metadata_sha256": "6b185aa0a953f453260ee562a4135f6656b241c2d51d1f4c0983c14178bca192",
+  "original_target_count": 2212709,
+  "model_version": "global-deepcut-full-damerau-max8-v1",
+  "rules": {
+    "normalization": "Apply once: strip outer whitespace, lowercase, remove leading whole-word the followed by whitespace, remove all whitespace, remove one final s.",
+    "distance": "Unrestricted Damerau-Levenshtein, unit insertion/deletion/substitution/adjacent transposition, including mixed edits.",
+    "allowance": "Raw Unicode codepoints: lengths1-4=>0,5-7=>1,8=>2.",
+    "raw_length_limit": 8,
+    "target_tier": "deepcut",
+    "source": "official only",
+    "coverage": "Count a prompt once if any indexed Deep-cut target matches.",
+    "compact": "Raw input is lowercase and contains no whitespace.",
+    "ideal_normalization": "Allow case, The and whitespace; ignored characters count toward raw length. Padding behavior is conditional, not live verified.",
+    "aliases": "No inferred aliases.",
+    "index_scope": "All normalized Deep-cut targets, with no target-length truncation. This preserves Unicode lowercase expansions."
+  },
+  "prompt_count": 993,
+  "baseline": {
+    "raw": "maras",
+    "coverage": 154,
+    "denominator": 993,
+    "receipt": {
+      "path": "original-workspace\\outputs\\global-search-max8\\single-proof-2026-12-02\\result.json",
+      "sha256": "562806e3ab67400c52f427c81a34291f0f376b233a8c8646576704be3362b932"
+    },
+    "independent_audit": {
+      "path": "original-workspace\\outputs\\global-search-max8\\validation\\single-frontier-proof-001-L7-audit-003.json",
+      "sha256": "34fa848f3bf2d4686df82933ce7ea5087eb00edce19dd6bfeefd3e3f9df76205"
+    },
+    "audited_snapshot": {
+      "path": "original-workspace\\outputs\\global-search-max8\\validation\\single-frontier-proof-001-L7-audit-003-state.json",
+      "sha256": "1a1eede489635fe4f1b3c1f8abb6fdb6eed146086013ade87feff9196e1010fa"
+    },
+    "scoring_scope": "Full original index; inherited independent RapidFuzz audit, not rescored by this builder."
+  },
+  "implementation_sha256": "e98c79c6ed766673ca75bd6f9c934f5bcda3f16cdcfe15143c65781a2bde119c",
+  "generated_variants": 0,
+  "completeness_argument": {
+    "N": 993,
+    "baseline": 154,
+    "selected": 839,
+    "omitted": 154,
+    "strict_improvement_minimum": 155,
+    "statement": "Any guess covering at least155 of993 prompts must cover at least one of839 selected banks, since only154 lie outside. Enumerating every valid compact radius2 candidate around every selected eligible target therefore includes every improvement for this fixed length. All candidates must still be scored against all993 original prompt banks.",
+    "limits": "Input completeness only. This builder does not enumerate candidates or establish an optimum. Outside-alphabet dominance follows the existing compact-domain proof; full relevant global alphabet is retained."
+  },
+  "status": "built_pending_independent_audit",
+  "domains": [
+    {
+      "core_length": 7,
+      "anchor_target_count": 52639,
+      "global_eligible_target_count": 494565,
+      "alphabet_size": 435,
+      "manifest": {
+        "path": "original-workspace\\outputs\\global-search-max8\\anchor-benchmark-001\\inputs\\L7\\manifest.json",
+        "sha256": "b706d193100aeefe3a50a18c5d3df8162245e5da5171eb72ccae23abfd551dd3"
+      }
+    },
+    {
+      "core_length": 8,
+      "anchor_target_count": 63711,
+      "global_eligible_target_count": 607962,
+      "alphabet_size": 460,
+      "manifest": {
+        "path": "original-workspace\\outputs\\global-search-max8\\anchor-benchmark-001\\inputs\\L8\\manifest.json",
+        "sha256": "f47dee58a266c89450b83d478066de062d9bc640379b7e7713fae3b51cb65d04"
+      }
+    }
+  ],
+  "elapsed_seconds": 6.4863760999869555
+}

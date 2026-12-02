@@ -1,0 +1,171 @@
+{
+  "status": "independently_audited_partial_proof",
+  "created_utc": "2026-12-02T01:41:39.594197+00:00",
+  "source_sha256": "9ae71de46997b48b8c1617f91b6a73e6254cdd63624c0cd5924df9a4f8b92557",
+  "index_identity": "3f8bd879194f6aea957956cf9c77e9d32aa50a54ff01468d37e63ac6d4e1b6fa",
+  "model_version": "global-deepcut-full-damerau-max8-v1",
+  "profile": "compact",
+  "max_raw_length": 8,
+  "prompt_count": 993,
+  "objective": "Maximum number of archived prompt occurrences with at least one modeled official Deep-cut match.",
+  "best_verified_single": {
+    "raw": "maras",
+    "coverage": 154,
+    "denominator": 993
+  },
+  "whole_universe_optimality_proven": false,
+  "certified_global_upper_bound": 758,
+  "absolute_upper_lower_gap": 604,
+  "starting_certified_global_upper_bound": 905,
+  "starting_bound_evidence": [
+    {
+      "path": "outputs/global-search-max8/validation/single-search-resume-L7-before-audit.json",
+      "sha256": "759684bbc3dd27eea7bc97cf832b63980d9a23899fc525ea8278c22ae7520388"
+    },
+    {
+      "path": "outputs/global-search-max8/validation/main-L8-bounded-pass-audit.json",
+      "sha256": "239ecfb0a9f0fd5bd74f363e8795603e17637d34188a3e6c2a8970bd2d14fcb3"
+    }
+  ],
+  "short_lengths": {
+    "core_lengths": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "upper_bound": 154,
+    "complete_no_improvement_certificate": true,
+    "evidence": {
+      "path": "outputs/global-search-max8/validation/mixed-length-single-certificate.json",
+      "sha256": "e745902f041524234b79ae77769b85c1b9c472bf6f9fab6fb49ab8d7f872ee0c"
+    }
+  },
+  "long_lengths": [
+    {
+      "core_length": 7,
+      "best_verified_full_coverage": 154,
+      "certified_fixed_length_upper_bound": 580,
+      "exception_count": 5,
+      "pending_regions": 209304,
+      "complete": false,
+      "audit": {
+        "path": "outputs/global-search-max8/validation/single-frontier-proof-001-L7-audit-003.json",
+        "sha256": "34fa848f3bf2d4686df82933ce7ea5087eb00edce19dd6bfeefd3e3f9df76205"
+      },
+      "snapshot": {
+        "path": "outputs/global-search-max8/validation/single-frontier-proof-001-L7-audit-003-state.json",
+        "sha256": "1a1eede489635fe4f1b3c1f8abb6fdb6eed146086013ade87feff9196e1010fa"
+      },
+      "current_checkpoint": "outputs/global-search-max8/single-frontier-proof-001/L7/state.json",
+      "audited_passes": 7,
+      "exceptions": [
+        {
+          "raw": "marianas",
+          "residual_coverage": 86,
+          "full_coverage": 149
+        },
+        {
+          "raw": "martanas",
+          "residual_coverage": 86,
+          "full_coverage": 149
+        },
+        {
+          "raw": "marmanas",
+          "residual_coverage": 81,
+          "full_coverage": 136
+        },
+        {
+          "raw": "mantanas",
+          "residual_coverage": 80,
+          "full_coverage": 136
+        },
+        {
+          "raw": "mandaras",
+          "residual_coverage": 80,
+          "full_coverage": 143
+        }
+      ],
+      "priority_batch": {
+        "passes": 3,
+        "seconds_limit_per_pass": 15,
+        "parents_selected_per_pass": [
+          128,
+          128,
+          128
+        ],
+        "native_wall_seconds": [
+          5.402316000079736,
+          2.5323774999706075,
+          4.896438900032081
+        ]
+      }
+    },
+    {
+      "core_length": 8,
+      "best_verified_full_coverage": 154,
+      "certified_fixed_length_upper_bound": 758,
+      "exception_count": 0,
+      "pending_regions": 101625,
+      "complete": false,
+      "audit": {
+        "path": "outputs/global-search-max8/validation/single-frontier-proof-001-L8-audit-001.json",
+        "sha256": "a8ae34d1188b3aeaff652ab301908275d35f43a07f7d7e7f275cc6936895d347"
+      },
+      "snapshot": {
+        "path": "outputs/global-search-max8/validation/single-frontier-proof-001-L8-audit-001-state.json",
+        "sha256": "3138da729de98f1f7212f79b0961181ab00204aa5a2541524cc1f22d88947517"
+      },
+      "current_checkpoint": "outputs/global-search-max8/single-frontier-proof-001/L8/state.json",
+      "audited_passes": 6,
+      "exceptions": [],
+      "priority_batch": {
+        "passes": 3,
+        "seconds_limit_per_pass": 15,
+        "parents_selected_per_pass": [
+          128,
+          128,
+          128
+        ],
+        "native_wall_seconds": [
+          9.856103400001302,
+          11.035919199930504,
+          8.110165399964899
+        ]
+      }
+    }
+  ],
+  "sequence_optimization_this_continuation": false,
+  "unchanged_six_string_pool_optimum": 357,
+  "generated_variant_archive": false,
+  "completion_fraction": null,
+  "limitations": [
+    "The remaining upper bound is a conservative ceiling, not a discovered attainable result.",
+    "Pending-region and evaluated-input counts are not fractions of total computational work.",
+    "The model measures potential historical Deep-cut matches, not live suggestion selection.",
+    "The eight-character compact profile excludes conditional ignored-padding sensitivity."
+  ],
+  "validation": [
+    {
+      "path": "outputs/global-search-max8/validation/single-frontier-controller-audit-002.json",
+      "sha256": "a8447a1f1995f5edf060721f314d18a4806294ca907782b703e24741f4db1e4a"
+    },
+    {
+      "path": "outputs/global-search-max8/validation/single-frontier-expander-independent-fixtures-001.json",
+      "sha256": "cf65ba1f08c67eac5b762b0bc4e7bd33712a7834016d86e47c6653fe8d99b28d"
+    },
+    {
+      "path": "outputs/global-search-max8/validation/single-search-index-L7-audit-001.json",
+      "sha256": "21af627b692cbd38bbe7cced78fbfb9db2962982ba60ab62ae03b5d784c6efc3"
+    },
+    {
+      "path": "outputs/global-search-max8/validation/single-search-index-L8-audit-001.json",
+      "sha256": "8b53595a7690fc7d3ad88eb900dcf46f043cbd484fce12e81fa329bca35689bb"
+    }
+  ],
+  "proof_notes": "outputs/global-search-max8/single-proof-2026-12-02/README.md",
+  "published_github_snapshot_updated": false
+}

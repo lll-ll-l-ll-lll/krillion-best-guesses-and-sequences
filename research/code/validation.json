@@ -1,0 +1,269 @@
+{
+  "status": "passed",
+  "recorded_utc": "2026-12-02T19:17:22.453118+00:00",
+  "scope": "Published source compiled freshly; fixture-only test subset, no production scoring or search.",
+  "command": [
+    "python",
+    "research/code/run_focused_tests.py",
+    "--native",
+    "<temporary freshly compiled scorer>"
+  ],
+  "elapsed_seconds": 22.20070010004565,
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "test_context_exception_cleanup_and_idempotent_close (test_persistent_deepcut_pool.PersistentPoolTests.test_context_exception_cleanup_and_idempotent_close) ... ok\ntest_dead_worker_discards_call_and_cleans_other_native_children (test_persistent_deepcut_pool.PersistentPoolTests.test_dead_worker_discards_call_and_cleans_other_native_children) ... ok\ntest_identity_mismatch_rejects_startup_and_cleans_workers (test_persistent_deepcut_pool.PersistentPoolTests.test_identity_mismatch_rejects_startup_and_cleans_workers) ... ok\ntest_inactivity_timeout_discards_call_and_kills_real_native_child (test_persistent_deepcut_pool.PersistentPoolTests.test_inactivity_timeout_discards_call_and_kills_real_native_child) ... ok\ntest_memory_guard_and_invalid_inputs_do_not_dispatch (test_persistent_deepcut_pool.PersistentPoolTests.test_memory_guard_and_invalid_inputs_do_not_dispatch) ... ok\ntest_real_native_one_vs_three_order_duplicates_and_reuse (test_persistent_deepcut_pool.PersistentPoolTests.test_real_native_one_vs_three_order_duplicates_and_reuse) ... ok\ntest_startup_timeout_kills_even_unreported_native_child (test_persistent_deepcut_pool.PersistentPoolTests.test_startup_timeout_kills_even_unreported_native_child) ... ok\ntest_actual_native_scorer_retains_no_internal_query_archive (test_anchor_score_cache.CacheTests.test_actual_native_scorer_retains_no_internal_query_archive) ... ok\ntest_bulk_commit_and_reopen_without_fresh_scores (test_anchor_score_cache.CacheTests.test_bulk_commit_and_reopen_without_fresh_scores) ... ok\ntest_core_budget_reuse_and_distinct_budgets (test_anchor_score_cache.CacheTests.test_core_budget_reuse_and_distinct_budgets) ... ok\ntest_corrupted_row_rejected_even_if_bitcount_unchanged (test_anchor_score_cache.CacheTests.test_corrupted_row_rejected_even_if_bitcount_unchanged) ... ok\ntest_frozen_baseline_readonly_equivalent_lookup (test_anchor_score_cache.CacheTests.test_frozen_baseline_readonly_equivalent_lookup) ... ok\ntest_identity_mismatch_rejects_cache_and_baseline (test_anchor_score_cache.CacheTests.test_identity_mismatch_rejects_cache_and_baseline) ... ok\ntest_invalid_inputs_do_not_reach_scorer (test_anchor_score_cache.CacheTests.test_invalid_inputs_do_not_reach_scorer) ... ok\ntest_lru_eviction_rescores_without_omission (test_anchor_score_cache.CacheTests.test_lru_eviction_rescores_without_omission) ... ok\ntest_small_disk_cap_recovers_sqlite_full (test_anchor_score_cache.CacheTests.test_small_disk_cap_recovers_sqlite_full) ... ok\ntest_conflicting_nonparent_payload_rejected (test_build_promising_followup.CacheTests.test_conflicting_nonparent_payload_rejected) ... ok\ntest_identity_and_checksum_failure_rejected (test_build_promising_followup.CacheTests.test_identity_and_checksum_failure_rejected) ... ok\ntest_prior_keys_include_nonparent_and_conditional_profiles_without_writes (test_build_promising_followup.CacheTests.test_prior_keys_include_nonparent_and_conditional_profiles_without_writes) ... ok\ntest_bounded_failure_does_not_silently_return_partial_batch (test_build_promising_followup.ProposalTests.test_bounded_failure_does_not_silently_return_partial_batch) ... ok\ntest_canonical_raw_length_and_normalization (test_build_promising_followup.ProposalTests.test_canonical_raw_length_and_normalization) ... ok\ntest_diverse_parent_ranking_and_cap_relaxation (test_build_promising_followup.ProposalTests.test_diverse_parent_ranking_and_cap_relaxation) ... ok\ntest_fallback_is_explicit_and_final_s_disallowed (test_build_promising_followup.ProposalTests.test_fallback_is_explicit_and_final_s_disallowed) ... ok\ntest_mutations_reconstruct_all_one_edit_families (test_build_promising_followup.ProposalTests.test_mutations_reconstruct_all_one_edit_families) ... ok\ntest_proposal_novelty_lineage_determinism_and_strongest_parent (test_build_promising_followup.ProposalTests.test_proposal_novelty_lineage_determinism_and_strongest_parent) ... ok\ntest_cooccurrence_changes_conditional_scores_and_cv_is_soft (test_positional_candidate_pilot.FeatureTests.test_cooccurrence_changes_conditional_scores_and_cv_is_soft) ... ok\ntest_eligibility_differs_by_core_length (test_positional_candidate_pilot.FeatureTests.test_eligibility_differs_by_core_length) ... ok\ntest_joint_grams_come_from_one_target (test_positional_candidate_pilot.FeatureTests.test_joint_grams_come_from_one_target) ... ok\ntest_prompt_balance_and_mass_conservation (test_positional_candidate_pilot.FeatureTests.test_prompt_balance_and_mass_conservation) ... ok\ntest_shift_kernel_respects_source_position (test_positional_candidate_pilot.FeatureTests.test_shift_kernel_respects_source_position) ... ok\ntest_xz_and_unicode_targets_are_not_dropped (test_positional_candidate_pilot.FeatureTests.test_xz_and_unicode_targets_are_not_dropped) ... ok\ntest_bounded_pool_failure_is_explicit (test_positional_candidate_pilot.ProposalTests.test_bounded_pool_failure_is_explicit) ... ok\ntest_deterministic_novel_canonical_proposals (test_positional_candidate_pilot.ProposalTests.test_deterministic_novel_canonical_proposals) ... ok\ntest_chunk_replay_requires_complete_exact_candidate_interval (test_positional_candidate_scoring.CandidateScoringTests.test_chunk_replay_requires_complete_exact_candidate_interval) ... ok\ntest_partial_score_failure_preserves_committed_chunk_and_reuses_retry (test_positional_candidate_scoring.CandidateScoringTests.test_partial_score_failure_preserves_committed_chunk_and_reuses_retry) ... ok\ntest_score_rejects_provenance_and_mask_tampering (test_positional_candidate_scoring.CandidateScoringTests.test_score_rejects_provenance_and_mask_tampering) ... ok\ntest_valid_canonical_quotas_and_invalid_normalization (test_positional_candidate_scoring.CandidateScoringTests.test_valid_canonical_quotas_and_invalid_normalization) ... ok\ntest_partial_central_store_failure_is_reused_without_false_checkpoint (test_parallel_promising_batch.ParallelControllerTests.test_partial_central_store_failure_is_reused_without_false_checkpoint) ... ok\ntest_persistent_single_pool_and_exact_chunk_tamper_checks (test_parallel_promising_batch.ParallelControllerTests.test_persistent_single_pool_and_exact_chunk_tamper_checks) ... ok\ntest_pool_closed_even_if_central_cache_close_raises (test_parallel_promising_batch.ParallelControllerTests.test_pool_closed_even_if_central_cache_close_raises) ... ok\ntest_pool_failure_and_resume_preserve_prior_committed_chunk (test_parallel_promising_batch.ParallelControllerTests.test_pool_failure_and_resume_preserve_prior_committed_chunk) ... ok\ntest_prefetched_adapter_refuses_serial_fallback_and_wrong_order (test_parallel_promising_batch.ParallelControllerTests.test_prefetched_adapter_refuses_serial_fallback_and_wrong_order) ... ok\n\n----------------------------------------------------------------------\nRan 42 tests in 21.626s\n\nOK\n",
+  "compiler": "rustc 1.99.1 (58cf8f9c3 2026-10-13)",
+  "native_sha256": "0bb7db1da4dc518bdae2410d0c0ccdabd60ab3d65782289b200e5da298b0952e",
+  "build_stdout": "",
+  "build_stderr": "warn: could not canonicalize path original-user-home\n",
+  "bindings": {
+    "research\\code\\original\\scripts\\analyze_anchor_benchmark.py": {
+      "sha256": "f2e66424c6fd166369636085aaed651922f9207f60d32ba53bf6b73431515cf0",
+      "bytes": 16990
+    },
+    "research\\code\\original\\scripts\\anchor_filtered_stream.rs": {
+      "sha256": "fcf35bfdc14cc774804046ff17441c626d90e6f3f384b35590df7194a0c25d56",
+      "bytes": 19096
+    },
+    "research\\code\\original\\scripts\\anchor_score_cache.py": {
+      "sha256": "ac2bf4b8d4a12ce743be5e724e169a8f3a84d9b54774222b41acd6ae34ffd937",
+      "bytes": 19296
+    },
+    "research\\code\\original\\scripts\\anchor_variant_benchmark.rs": {
+      "sha256": "92cae67a4f8d46047fd20b7f81f4b6a8b3249785450601ab191ae8773e0c6bec",
+      "bytes": 16415
+    },
+    "research\\code\\original\\scripts\\audit_anchor_filtered_search.py": {
+      "sha256": "b1edd19bab2034454cfa981ac95a8d856e4007571da3af1a6418414e28bc25c3",
+      "bytes": 21959
+    },
+    "research\\code\\original\\scripts\\audit_anchor_filtered_stream.py": {
+      "sha256": "3f6d5121bfd41876f2bc0f32a35c4032442ffe377d4a8ee358d1e126894c880b",
+      "bytes": 9461
+    },
+    "research\\code\\original\\scripts\\audit_anchor_packing.py": {
+      "sha256": "0eaac4a0a5ae99e395b28d0f12c1cf605e22df6974292b3229d177ee085507fb",
+      "bytes": 6434
+    },
+    "research\\code\\original\\scripts\\audit_parallel_promising_batch.py": {
+      "sha256": "0c22e487b391d7832fb732b713656397040fe22c3345e317b55d3569eb5c18d1",
+      "bytes": 16251
+    },
+    "research\\code\\original\\scripts\\audit_parallel_promising_inputs.py": {
+      "sha256": "b6ea5fe6a74b69190ec2426fe01b1488f62dd2f9db696f4feccee90ee5721abf",
+      "bytes": 13604
+    },
+    "research\\code\\original\\scripts\\audit_parallel_scoring_benchmark.py": {
+      "sha256": "9a314b111cb01854d828df55e6992e1da2c3a3d6f4488bd7575fff152702b12c",
+      "bytes": 9879
+    },
+    "research\\code\\original\\scripts\\audit_positional_candidate_pilot.py": {
+      "sha256": "1da85eedeee8ccaf056708f3b99ca37b4addd0a26e2f9f18ea5b37661de85f0c",
+      "bytes": 26868
+    },
+    "research\\code\\original\\scripts\\audit_single_frontier_expander.py": {
+      "sha256": "c6d0d51ae18b0577b8de71d76e7b41c116fe27efd0b774528e4fc1966e02ffb7",
+      "bytes": 9241
+    },
+    "research\\code\\original\\scripts\\audit_single_frontier_proof.py": {
+      "sha256": "e2b2d24d4070bf290cc9e7b9065ee8d22cd2e0c7faa2609eee9a11b3c0461cfd",
+      "bytes": 16033
+    },
+    "research\\code\\original\\scripts\\audit_single_threshold_bounds.py": {
+      "sha256": "dab66fcb0d5d4ec87f7806ffeab7f80b46cd3eaa2d928790a3e45b9d19bb7977",
+      "bytes": 9387
+    },
+    "research\\code\\original\\scripts\\audit_single_threshold_search.py": {
+      "sha256": "89b93cf9c591ddd73c18ba77ad588a8af95a16b28bdeb650160ccd3c38e5c541",
+      "bytes": 10923
+    },
+    "research\\code\\original\\scripts\\audit_single_threshold_state.py": {
+      "sha256": "f26f3081576680ca734a68fc603aec1b92a723a90b7d143cfcc3a6b818850585",
+      "bytes": 19279
+    },
+    "research\\code\\original\\scripts\\benchmark_global_deepcut_cache.py": {
+      "sha256": "c32b5046b76a44f03308d111d6f23b90dd6b9266f05abcdbd7de2ad87fc8e15e",
+      "bytes": 7489
+    },
+    "research\\code\\original\\scripts\\benchmark_parallel_scoring.py": {
+      "sha256": "70a711c8dfd12d40dedd810cbb34da53a458acfce9f7d3e4dd069a0d4da2171e",
+      "bytes": 15099
+    },
+    "research\\code\\original\\scripts\\build_anchor_search_inputs.py": {
+      "sha256": "e98c79c6ed766673ca75bd6f9c934f5bcda3f16cdcfe15143c65781a2bde119c",
+      "bytes": 13105
+    },
+    "research\\code\\original\\scripts\\build_positional_candidate_pilot.py": {
+      "sha256": "894672519bf6c9716a36c6bbc3f1a33f3df55e93ca171847a81db65fa1829d0c",
+      "bytes": 22787
+    },
+    "research\\code\\original\\scripts\\build_positional_character_bounds.py": {
+      "sha256": "869226b323d37caa206d764abd70dde7c0e5dfae66907280887f3f8a4e2c9ef3",
+      "bytes": 11928
+    },
+    "research\\code\\original\\scripts\\build_promising_followup.py": {
+      "sha256": "cb09b4d242d34adf02612ca3141bee52532e6917fed5abebeb43d9c737593a20",
+      "bytes": 21513
+    },
+    "research\\code\\original\\scripts\\build_single_threshold_bounds.py": {
+      "sha256": "dce6a63fc9d0e77660555aee8dbb7d267f87223e8c6ff9d2a60b955a28628b32",
+      "bytes": 8139
+    },
+    "research\\code\\original\\scripts\\compute_anchor_triangle_bounds.py": {
+      "sha256": "aec93a1a646b810502124329bc575bb1448461b176e54251941a30af2f3efc48",
+      "bytes": 8340
+    },
+    "research\\code\\original\\scripts\\deepcut_no_substitution.py": {
+      "sha256": "83a7ef583e541d14749e2ba5e7cab75d1a86278696e76ffac34a423c997d27d9",
+      "bytes": 5606
+    },
+    "research\\code\\original\\scripts\\global_character_bound_search.rs": {
+      "sha256": "52145bc969377db0fe6411b55614b81ad9bc798b1855f7ee61bb5784f6a28f68",
+      "bytes": 39479
+    },
+    "research\\code\\original\\scripts\\global_deepcut_cache.py": {
+      "sha256": "9e46d61add3e8b50200b702f2d95819d7d712c298f811b71d22a202d66ea571c",
+      "bytes": 18169
+    },
+    "research\\code\\original\\scripts\\global_deepcut_scorer.rs": {
+      "sha256": "03c49acd7e0e1ff64934ad185a7340f51e4cf67372b7940b2a2c78130b262764",
+      "bytes": 14822
+    },
+    "research\\code\\original\\scripts\\global_deepcut_search.rs": {
+      "sha256": "f6d399d4e5d7e3fd3cbc64777c6e619be498329279335e32a7257bbaf659d603",
+      "bytes": 25584
+    },
+    "research\\code\\original\\scripts\\persistent_deepcut_pool.py": {
+      "sha256": "dfae3c4264895ab118b68433331f3b0a9c28d765e0d9d7dc17974537ece3483e",
+      "bytes": 27100
+    },
+    "research\\code\\original\\scripts\\report_anchor_filtered_search.py": {
+      "sha256": "51ff63d4d143fa5c3a4cda3e504e2c5c1c1ba940df5306b9b0f7bb676a2be0d7",
+      "bytes": 23628
+    },
+    "research\\code\\original\\scripts\\report_parallel_promising_batch.py": {
+      "sha256": "8abf5ac2c7b97edab2dfbc5cdc37155071edeeb55fb3b0bda36b54feb7ddc62d",
+      "bytes": 19859
+    },
+    "research\\code\\original\\scripts\\report_positional_candidate_pilot.py": {
+      "sha256": "de1155ce9b4efb2f4dbe1d0ae6a3a66a661543c42aafd8499d24d374a2c9ac4e",
+      "bytes": 17178
+    },
+    "research\\code\\original\\scripts\\run_anchor_benchmark.py": {
+      "sha256": "b49ab6657baa788b2b1c1b399e4708c652c2bde2dd07ab9c11d31e7410926a0a",
+      "bytes": 15896
+    },
+    "research\\code\\original\\scripts\\run_anchor_filtered_search.py": {
+      "sha256": "d83bc0d19e0cf6d1912d0d27ac039482b245137074aa8ea7f558c73dbf790d45",
+      "bytes": 19611
+    },
+    "research\\code\\original\\scripts\\run_character_bound_search.py": {
+      "sha256": "5d628d26f97a5746b1578da8dd42d9d31f3a091f7d66a40f35497a6377ebdc42",
+      "bytes": 25742
+    },
+    "research\\code\\original\\scripts\\run_global_bound_search.py": {
+      "sha256": "590794227c60b9678439be874758c9c90908224e8db680c1ea4d8d2de8c2ad82",
+      "bytes": 38613
+    },
+    "research\\code\\original\\scripts\\run_parallel_promising_batch.py": {
+      "sha256": "f606f0deda925455f991fecc4e98426a14364e6b566515e587229a07568fa039",
+      "bytes": 17888
+    },
+    "research\\code\\original\\scripts\\run_positional_candidate_pilot.py": {
+      "sha256": "a07df228c50439048ae53804d1e164ee516edd076d61f9fbc81194893339435b",
+      "bytes": 12908
+    },
+    "research\\code\\original\\scripts\\run_single_frontier_proof.py": {
+      "sha256": "303791a299e945c46136c3c75b76f1ffa51966aa5cf7dbe333c745fc504345ea",
+      "bytes": 19985
+    },
+    "research\\code\\original\\scripts\\run_single_threshold_search.py": {
+      "sha256": "093d5ff8817a298b3293b54ffda79bb03cf91e1365e2dc3d831102aeafe951d2",
+      "bytes": 24303
+    },
+    "research\\code\\original\\scripts\\run_single_threshold_search_v2.py": {
+      "sha256": "a53d025126232b33eaf3777efde27b164e5437885d2e239b20628071d4112a39",
+      "bytes": 26371
+    },
+    "research\\code\\original\\scripts\\single_frontier_expander.rs": {
+      "sha256": "ff4444399070cd18c9334293b25e6bbda39e74bda26c73d8446f095b2dd1d2e5",
+      "bytes": 60498
+    },
+    "research\\code\\original\\scripts\\single_threshold_search.rs": {
+      "sha256": "3b6839c21cbf729fec2d6de39158b59749c0de9f86af789031a923516e77ae03",
+      "bytes": 42715
+    },
+    "research\\code\\original\\scripts\\single_threshold_search_inputs.py": {
+      "sha256": "a54d9c3829c1569ad529848fbc7f984d8a4bd09e05b549b04a4c14cb2f54a0cd",
+      "bytes": 4539
+    },
+    "research\\code\\original\\scripts\\test_anchor_filtered_search.py": {
+      "sha256": "87ceda31245d4ad51a259d699be6ab90236293702fd249ca1745514a7f80685c",
+      "bytes": 7884
+    },
+    "research\\code\\original\\scripts\\test_anchor_score_cache.py": {
+      "sha256": "477c1856bce465739766f7c01d39c5808b875be97845ed5c6361ff6fc81ca46a",
+      "bytes": 10374
+    },
+    "research\\code\\original\\scripts\\test_build_anchor_search_inputs.py": {
+      "sha256": "f78d14d2accba2cca7755c5b8a046b492e4b60bbf6d7392655300b105967f1c0",
+      "bytes": 3643
+    },
+    "research\\code\\original\\scripts\\test_build_promising_followup.py": {
+      "sha256": "917fdd1b730b2aeacffc99ad1a644943d29fbaf8b8951e7f9fd9fef498894f29",
+      "bytes": 7828
+    },
+    "research\\code\\original\\scripts\\test_parallel_promising_batch.py": {
+      "sha256": "f3dae2f5016996bf8cce25af7c173bd466640336f84c2a0100ae7ca056d54e6f",
+      "bytes": 12278
+    },
+    "research\\code\\original\\scripts\\test_persistent_deepcut_pool.py": {
+      "sha256": "2a606ab8a6d3af4248949b481fbb47d2016e203d0cf6a81b54cbae6bd14336aa",
+      "bytes": 10518
+    },
+    "research\\code\\original\\scripts\\test_positional_candidate_pilot.py": {
+      "sha256": "3fbc91ff6aed08005d893a5929a87c90ac00a10e0f5ce5fc32b82da34c4d7af4",
+      "bytes": 4809
+    },
+    "research\\code\\original\\scripts\\test_positional_candidate_scoring.py": {
+      "sha256": "0e3bef38f5e83ffddddf11500940b2b509b3194e274c19ff6c8cfcd7d944598b",
+      "bytes": 8304
+    },
+    "research\\code\\original\\scripts\\test_single_frontier_proof.py": {
+      "sha256": "e787a5193769292313dd37931bca65df5ff0f01b578ce3211a097d0f643f2b19",
+      "bytes": 9577
+    },
+    "research\\code\\original\\scripts\\test_single_threshold_controller.py": {
+      "sha256": "82383f179a1736cc2103d29fc2928a9ef2887d1f7c370c0382baa197b9785eda",
+      "bytes": 13038
+    },
+    "research\\code\\original\\scripts\\test_single_threshold_parallel.py": {
+      "sha256": "245d15fc878a1fd641fc8f9e4746b0196d8e47f801e11e827569851a16b85aca",
+      "bytes": 8776
+    },
+    "research\\code\\original\\scripts\\test_single_threshold_search_inputs.py": {
+      "sha256": "06dcd6a9444538a92c635b02b144fd982ebe8c78814e0db9a0283774f2478bd7",
+      "bytes": 6497
+    },
+    "research\\code\\original\\scripts\\validate_anchor_benchmark.py": {
+      "sha256": "595a471a0cad671f3ef1fe94adab1a62a296039bfcf2ba249574cbae65448eaa",
+      "bytes": 26658
+    },
+    "research\\code\\run_focused_tests.py": {
+      "sha256": "5c9151b2874cf2940433eea005498f1ebc2384a734a6be04dfac3f156542a520",
+      "bytes": 1222
+    },
+    "research\\code\\score_with_workers.py": {
+      "sha256": "ede2865727fd46c0ae8d6a613b99fbd5dec1f834272360503c54f8b9e4798a3a",
+      "bytes": 8954
+    },
+    "research\\code\\test_publication_adapter.py": {
+      "sha256": "d2617c3348805f3a2be7b9f4feaedca63b7550df34917bf0b355d14054c1db8f",
+      "bytes": 4805
+    }
+  },
+  "publication_path_redactions": {
+    "prior_receipt_sha256": "c7c7c7ff2bf3d0de9ff671e74e8f330b81c0ae6d32c4cd191d1f2f73cfc922fe",
+    "description": "Machine-local user, checkout and temporary-output paths replaced by repository-relative or descriptive placeholders. Numeric results and test outcomes unchanged."
+  }
+}

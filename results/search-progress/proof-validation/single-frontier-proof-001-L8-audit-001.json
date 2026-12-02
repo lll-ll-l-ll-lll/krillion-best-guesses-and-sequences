@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "state_directory": "original-workspace\\outputs\\global-search-max8\\single-frontier-proof-001\\L8",
+  "state_sha256": "3138da729de98f1f7212f79b0961181ab00204aa5a2541524cc1f22d88947517",
+  "source_state_sha256": "3193739f9159bdd998dd3e6f388e078d9bb4fb6c7242fcb330883ede0c68c6d0",
+  "core_length": 8,
+  "fixed_threshold": 79,
+  "native_sha256": "39a085fc6d3af6ba41d9999f76c08f44e9631b4a6da048cf6b6e700d2c0c7160",
+  "independently_replayed_passes": 6,
+  "successful_passes": 6,
+  "failed_passes_retaining_whole_cover": 0,
+  "parent_transitions_checked": 93746,
+  "unprocessed_parents_retained": 90935,
+  "unselected_parents_retained": 247724,
+  "regions_closed_by_audited_refinement": 0,
+  "independently_scored_inputs": 1,
+  "bounds": {
+    "best_verified_full_coverage": 154,
+    "certified_fixed_length_upper_bound": 758,
+    "exception_count": 0,
+    "pending_regions": 101625,
+    "complete": false
+  },
+  "created_utc": "2026-12-02T01:40:29.734045+00:00",
+  "auditor_sha256": "e2b2d24d4070bf290cc9e7b9065ee8d22cd2e0c7faa2609eee9a11b3c0461cfd",
+  "elapsed_seconds": 9.928519999957643,
+  "scope": "Source checkpoint and optional transferred refinement premise independently bound; native fixture identity pinned; every parent transition independently replayed and failed passes retained; baseline and all exception masks rescored through full original index with RapidFuzz unrestricted Damerau. Pending regions remain unproved.",
+  "snapshot_path": "original-workspace\\outputs\\global-search-max8\\validation\\single-frontier-proof-001-L8-audit-001-state.json"
+}

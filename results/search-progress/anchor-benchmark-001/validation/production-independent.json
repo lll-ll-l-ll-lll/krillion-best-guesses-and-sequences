@@ -1,0 +1,408 @@
+{
+  "status": "passed",
+  "created_utc": "2026-12-02T06:12:24.459930+00:00",
+  "auditor_sha256": "595a471a0cad671f3ef1fe94adab1a62a296039bfcf2ba249574cbae65448eaa",
+  "benchmark": {
+    "status": "passed",
+    "result_sha256": "a022909feaa7d8f4d7cb461b5a9b9130d27addc64a5ba25c3fb8378a8fced11a",
+    "plan_sha256": "3ebc5cf35d432d3bfcc81e7f7b0d6c40ef7407f49f42554ca5e5f5c2cd8deaf8",
+    "input_audit_sha256": "304edd5e880d08736cd4f934ef3bfd7ca0c9de36582e448c21456556faa7b229",
+    "generator_audit_sha256": "a8c9172830735dc10956b594284819787e8d23b121d30ec649eae5b8ffa2611a",
+    "source_sha256": "9ae71de46997b48b8c1617f91b6a73e6254cdd63624c0cd5924df9a4f8b92557",
+    "index_identity": "3f8bd879194f6aea957956cf9c77e9d32aa50a54ff01468d37e63ac6d4e1b6fa",
+    "cases": 20,
+    "complete_balls_independently_regenerated": [
+      {
+        "case_id": "L7-T8-962970",
+        "independently_regenerated_candidates": 21294
+      },
+      {
+        "case_id": "L7-T8-257208",
+        "independently_regenerated_candidates": 21295
+      },
+      {
+        "case_id": "L7-T9-657592",
+        "independently_regenerated_candidates": 36
+      },
+      {
+        "case_id": "L7-T9-908601",
+        "independently_regenerated_candidates": 36
+      },
+      {
+        "case_id": "L8-T9-1651493",
+        "independently_regenerated_candidates": 29410
+      },
+      {
+        "case_id": "L8-T9-1870342",
+        "independently_regenerated_candidates": 26185
+      },
+      {
+        "case_id": "L8-T10-2138994",
+        "independently_regenerated_candidates": 37
+      },
+      {
+        "case_id": "L8-T10-732685",
+        "independently_regenerated_candidates": 45
+      }
+    ],
+    "capped_cases_not_claimed_complete": [
+      "L7-T5-1622349",
+      "L7-T5-1627739",
+      "L7-T6-1752702",
+      "L7-T6-323160",
+      "L7-T7-397320",
+      "L7-T7-1660491",
+      "L8-T6-676707",
+      "L8-T6-1428994",
+      "L8-T7-1120702",
+      "L8-T7-1581973",
+      "L8-T8-1788713",
+      "L8-T8-1141137"
+    ],
+    "all_sample_eligibility_occurrences_checked": 2202,
+    "all_sampled_score_records_bound": 2202,
+    "deterministic_base_rescore_count": 64,
+    "independent_global_rescores": [
+      {
+        "raw": "\"awmoo\u30e0e",
+        "coverage_count": 1,
+        "matched_target_count": 1
+      },
+      {
+        "raw": "\"f\u6bcddspet",
+        "coverage_count": 1,
+        "matched_target_count": 1
+      },
+      {
+        "raw": "\"huva\u021bhs",
+        "coverage_count": 4,
+        "matched_target_count": 1
+      },
+      {
+        "raw": "#\u030cakeice",
+        "coverage_count": 1,
+        "matched_target_count": 1
+      },
+      {
+        "raw": "#\u8bbauvashs",
+        "coverage_count": 4,
+        "matched_target_count": 1
+      },
+      {
+        "raw": "%akei\u0121ce",
+        "coverage_count": 1,
+        "matched_target_count": 1
+      },
+      {
+        "raw": "&araz\u4e1ais",
+        "coverage_count": 5,
+        "matched_target_count": 5
+      },
+      {
+        "raw": "&ar\u1ed9inas",
+        "coverage_count": 41,
+        "matched_target_count": 32
+      },
+      {
+        "raw": "&o\u00bbp-pop",
+        "coverage_count": 2,
+        "matched_target_count": 1
+      },
+      {
+        "raw": "'awmoo\u1e25e",
+        "coverage_count": 1,
+        "matched_target_count": 1
+      },
+      {
+        "raw": "'awmoo\u1ecde",
+        "coverage_count": 1,
+        "matched_target_count": 1
+      },
+      {
+        "raw": ")\u01c1op-pop",
+        "coverage_count": 2,
+        "matched_target_count": 1
+      },
+      {
+        "raw": "+h\u20acvashs",
+        "coverage_count": 5,
+        "matched_target_count": 2
+      },
+      {
+        "raw": "+\u4e5cnoibat",
+        "coverage_count": 1,
+        "matched_target_count": 1
+      },
+      {
+        "raw": ",ar\u5f35inas",
+        "coverage_count": 41,
+        "matched_target_count": 32
+      },
+      {
+        "raw": ",darinas",
+        "coverage_count": 51,
+        "matched_target_count": 50
+      },
+      {
+        "raw": "-f\u61b6dspet",
+        "coverage_count": 1,
+        "matched_target_count": 1
+      },
+      {
+        "raw": ".b.hu\u30dets",
+        "coverage_count": 2,
+        "matched_target_count": 1
+      },
+      {
+        "raw": "/op-\u0307pop",
+        "coverage_count": 2,
+        "matched_target_count": 1
+      },
+      {
+        "raw": "/pu\u1e96ttys",
+        "coverage_count": 3,
+        "matched_target_count": 1
+      },
+      {
+        "raw": "1arlazis",
+        "coverage_count": 8,
+        "matched_target_count": 8
+      },
+      {
+        "raw": "2fd\u1e45spet",
+        "coverage_count": 1,
+        "matched_target_count": 1
+      },
+      {
+        "raw": "3noibat\u0303",
+        "coverage_count": 1,
+        "matched_target_count": 1
+      },
+      {
+        "raw": "4awmoo\u5316e",
+        "coverage_count": 1,
+        "matched_target_count": 1
+      },
+      {
+        "raw": "5ev5aita",
+        "coverage_count": 1,
+        "matched_target_count": 1
+      },
+      {
+        "raw": "5q\u012bolqas",
+        "coverage_count": 1,
+        "matched_target_count": 1
+      },
+      {
+        "raw": "7noiba\u00b2t",
+        "coverage_count": 1,
+        "matched_target_count": 1
+      },
+      {
+        "raw": "7q\u1ea7olqas",
+        "coverage_count": 1,
+        "matched_target_count": 1
+      },
+      {
+        "raw": "7\u5e33arazis",
+        "coverage_count": 5,
+        "matched_target_count": 4
+      },
+      {
+        "raw": "8q\u0129olqas",
+        "coverage_count": 1,
+        "matched_target_count": 1
+      },
+      {
+        "raw": ";edbel\u8a18s",
+        "coverage_count": 4,
+        "matched_target_count": 3
+      },
+      {
+        "raw": ";h\u00e9vashs",
+        "coverage_count": 5,
+        "matched_target_count": 2
+      },
+      {
+        "raw": ";qo\u01b0lqas",
+        "coverage_count": 1,
+        "matched_target_count": 1
+      },
+      {
+        "raw": "<\u0648akeice",
+        "coverage_count": 1,
+        "matched_target_count": 1
+      },
+      {
+        "raw": "<\u25c6dbelts",
+        "coverage_count": 2,
+        "matched_target_count": 1
+      },
+      {
+        "raw": "?qo\u00a1lqas",
+        "coverage_count": 1,
+        "matched_target_count": 1
+      },
+      {
+        "raw": "bn\u010dd\u014dr\u014ds",
+        "coverage_count": 1,
+        "matched_target_count": 1
+      },
+      {
+        "raw": "bo-d\u014d\u5229\u014ds",
+        "coverage_count": 1,
+        "matched_target_count": 1
+      },
+      {
+        "raw": "bon-d'rs",
+        "coverage_count": 3,
+        "matched_target_count": 3
+      },
+      {
+        "raw": "bond\u014d\u2212\u014ds",
+        "coverage_count": 1,
+        "matched_target_count": 1
+      },
+      {
+        "raw": "b\u00e0n-dr\u014ds",
+        "coverage_count": 1,
+        "matched_target_count": 1
+      },
+      {
+        "raw": "gabmrtin",
+        "coverage_count": 3,
+        "matched_target_count": 3
+      },
+      {
+        "raw": "j.b.u!ts",
+        "coverage_count": 2,
+        "matched_target_count": 1
+      },
+      {
+        "raw": "jb.hun\u1eabs",
+        "coverage_count": 2,
+        "matched_target_count": 1
+      },
+      {
+        "raw": "maras",
+        "coverage_count": 154,
+        "matched_target_count": 130
+      },
+      {
+        "raw": "marianas",
+        "coverage_count": 149,
+        "matched_target_count": 316
+      },
+      {
+        "raw": "on-{\u014dr\u014ds",
+        "coverage_count": 1,
+        "matched_target_count": 1
+      },
+      {
+        "raw": "oshields",
+        "coverage_count": 11,
+        "matched_target_count": 10
+      },
+      {
+        "raw": "pli\u30cagill",
+        "coverage_count": 4,
+        "matched_target_count": 2
+      },
+      {
+        "raw": "ralv\u00e4rga",
+        "coverage_count": 1,
+        "matched_target_count": 1
+      },
+      {
+        "raw": "r\u0173ulvaga",
+        "coverage_count": 1,
+        "matched_target_count": 1
+      },
+      {
+        "raw": "se\u2642vrita",
+        "coverage_count": 9,
+        "matched_target_count": 6
+      },
+      {
+        "raw": "slit\u0105ill",
+        "coverage_count": 3,
+        "matched_target_count": 1
+      },
+      {
+        "raw": "spltgilu",
+        "coverage_count": 3,
+        "matched_target_count": 1
+      },
+      {
+        "raw": "spltgil\u201d",
+        "coverage_count": 3,
+        "matched_target_count": 1
+      },
+      {
+        "raw": "s\u014dlitgil",
+        "coverage_count": 3,
+        "matched_target_count": 1
+      },
+      {
+        "raw": "vil-evls",
+        "coverage_count": 1,
+        "matched_target_count": 1
+      },
+      {
+        "raw": "whiapple",
+        "coverage_count": 11,
+        "matched_target_count": 7
+      },
+      {
+        "raw": "\u01055arazis",
+        "coverage_count": 5,
+        "matched_target_count": 4
+      },
+      {
+        "raw": "\u0113pligill",
+        "coverage_count": 3,
+        "matched_target_count": 1
+      },
+      {
+        "raw": "\u01557op-pop",
+        "coverage_count": 2,
+        "matched_target_count": 1
+      },
+      {
+        "raw": "\u1e35=arazis",
+        "coverage_count": 5,
+        "matched_target_count": 4
+      },
+      {
+        "raw": "\u1e6fulvarga",
+        "coverage_count": 1,
+        "matched_target_count": 1
+      },
+      {
+        "raw": "\u4e167arinas",
+        "coverage_count": 36,
+        "matched_target_count": 25
+      },
+      {
+        "raw": "\u529balvarga",
+        "coverage_count": 4,
+        "matched_target_count": 3
+      },
+      {
+        "raw": "\u5e33aularga",
+        "coverage_count": 2,
+        "matched_target_count": 2
+      },
+      {
+        "raw": "\u751fplitgll",
+        "coverage_count": 3,
+        "matched_target_count": 1
+      }
+    ],
+    "full_rescore_seconds": 32.92592319997493,
+    "best_sample_coverage": 51,
+    "best_including_baseline": 154,
+    "elapsed_seconds": 41.91269979998469,
+    "scope": "Every input, selected case, generation receipt, sample eligibility, sample priority and scored-query binding checked. Every completed individual ball independently regenerated and exact bottom-k sample checked. Full masks independently rescored for64 deterministic queries spanning every case, every tied sampled winner and controls. Other score records inherit the separately validated native scorer; capped generation and unscored candidates remain unexhausted. No new global bound or optimality claim."
+  }
+}

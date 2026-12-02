@@ -1,0 +1,125 @@
+{
+  "status": "passed",
+  "mathematical_controls": "Previously passed; not rerun for this source/checkpoint/design audit.",
+  "mixed_single_certificate": {
+    "status": "verified_partial_mixed_length_certificate",
+    "profile": "compact",
+    "max_raw_length": 8,
+    "source_sha256": "9ae71de46997b48b8c1617f91b6a73e6254cdd63624c0cd5924df9a4f8b92557",
+    "index_identity": "3f8bd879194f6aea957956cf9c77e9d32aa50a54ff01468d37e63ac6d4e1b6fa",
+    "model_version": "global-deepcut-full-damerau-max8-v1",
+    "rules": {
+      "normalization": "Apply once: strip outer whitespace, lowercase, remove leading whole-word the followed by whitespace, remove all whitespace, remove one final s.",
+      "distance": "Unrestricted Damerau-Levenshtein, unit insertion/deletion/substitution/adjacent transposition, including mixed edits.",
+      "allowance": "Raw Unicode codepoints: lengths1-4=>0,5-7=>1,8=>2.",
+      "raw_length_limit": 8,
+      "target_tier": "deepcut",
+      "source": "official only",
+      "coverage": "Count a prompt once if any indexed Deep-cut target matches.",
+      "compact": "Raw input is lowercase and contains no whitespace.",
+      "ideal_normalization": "Allow case, The and whitespace; ignored characters count toward raw length. Padding behavior is conditional, not live verified.",
+      "aliases": "No inferred aliases.",
+      "index_scope": "All normalized Deep-cut targets, with no target-length truncation. This preserves Unicode lowercase expansions."
+    },
+    "certified_lengths": [
+      {
+        "core_length": 0,
+        "unweighted_upper_bound": 154,
+        "proof_weight_system": "all prompts weight1",
+        "weight_conversion": null,
+        "complete_no_improvement_certificate": true,
+        "state_sha256": "cd9448f987b15241c955db1e9fc0ebf917c355adc8cd6e9b94090043c3f9b179"
+      },
+      {
+        "core_length": 1,
+        "unweighted_upper_bound": 154,
+        "proof_weight_system": "all prompts weight1",
+        "weight_conversion": null,
+        "complete_no_improvement_certificate": true,
+        "state_sha256": "b1c5577786fa193383ac95db4ce0af18bac13c156c5754e339be819f61efdeab"
+      },
+      {
+        "core_length": 2,
+        "unweighted_upper_bound": 154,
+        "proof_weight_system": "all prompts weight1",
+        "weight_conversion": null,
+        "complete_no_improvement_certificate": true,
+        "state_sha256": "4ed3efb50a56c287355e093e9cd2492dba90bac80e79c90a98903138516d546c"
+      },
+      {
+        "core_length": 3,
+        "unweighted_upper_bound": 154,
+        "proof_weight_system": "all prompts weight1",
+        "weight_conversion": null,
+        "complete_no_improvement_certificate": true,
+        "state_sha256": "1c2a4089c6e204d016bcaf88217c6b6d60f75fb716882da525875ed277de622b"
+      },
+      {
+        "core_length": 4,
+        "unweighted_upper_bound": 154,
+        "proof_weight_system": "all prompts weight1",
+        "weight_conversion": null,
+        "complete_no_improvement_certificate": true,
+        "state_sha256": "bad601062cdc9479bf2c87de50e45705e6dcc92f8227f63a7ff01ed771b75aa6"
+      },
+      {
+        "core_length": 5,
+        "unweighted_upper_bound": 154,
+        "proof_weight_system": "all prompts weight1",
+        "weight_conversion": null,
+        "complete_no_improvement_certificate": true,
+        "state_sha256": "3382a4f858d22d6a0678b483eebe03d63ffd20bc24df71e78c748edf58716082"
+      },
+      {
+        "core_length": 6,
+        "unweighted_upper_bound": 154,
+        "proof_weight_system": "design002:75 ignored prompts weight0; others weight1",
+        "weight_conversion": {
+          "weighted_upper_bound": 79,
+          "maximum_ignored_prompt_contribution": 75,
+          "sum": 154
+        },
+        "complete_no_improvement_certificate": true,
+        "state_sha256": "950fb6613d48e14d1f5b433ebe4501b1b8f15e23cfaab1e66a361e2fe957442e"
+      }
+    ],
+    "verified_global_feasible_string": "maras",
+    "verified_global_lower_bound": 154,
+    "remaining_unresolved_lengths": [
+      {
+        "core_length": 7,
+        "complete": false,
+        "known_unweighted_upper_bound": 900,
+        "pending_regions_in_audited_snapshot": 304,
+        "state_sha256": "4c097f08c32046edaf95db4f7cf219dc65ddcb448b5e4b3e7872ab8d36ed07f5"
+      },
+      {
+        "core_length": 8,
+        "complete": false,
+        "known_unweighted_upper_bound": 959,
+        "pending_regions_in_audited_snapshot": 1144,
+        "state_sha256": "586e6b49eaf33c478a292f63e6f77326d34296c6392d6c55f84bfb2dcad59efc"
+      }
+    ],
+    "known_global_upper_bound_from_these_snapshots": 959,
+    "whole_profile_optimum_certified": false,
+    "evidence": [
+      {
+        "path": "original-workspace\\outputs\\global-search-max8\\validation\\compact-nine-partition-audit.json",
+        "sha256": "667d922086b80ede38f3260d6e3db7bd1f9955ac742d32aa124f0b0aa02e5413"
+      },
+      {
+        "path": "original-workspace\\outputs\\global-search-max8\\validation\\main-L6-state-audit.json",
+        "sha256": "99d5834504407c68a1104d1e7c4415102833906d0020a576e61087759c6a41af"
+      },
+      {
+        "path": "original-workspace\\outputs\\global-search-max8\\validation\\main-L7-state-audit.json",
+        "sha256": "eafc5c05bd235b236171c492ffb5c1fe02aaf908c1432f9291c89ae018a87df0"
+      }
+    ],
+    "scope": "Every compact normalized core length0 through6 is certified unable to beat154. Original unweighted bounds and weighted L6 bounds are compared only after the explicit 79+75 conversion. L7/L8 remain unresolved. Different audited engines implement the same pinned source/model; padding and ideal Unicode-expansion profiles are excluded."
+  },
+  "created_utc": "2026-12-01T22:14:33.781860+00:00",
+  "validator_sha256": "4381ee627ff5e9f99c3ae693429756ab7bb35266741638835a69bf75df0d5af6",
+  "elapsed_seconds": 0.05178889993112534
+}

@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "tests_run": 4,
+  "bindings": {
+    "scripts/run_positional_candidate_pilot.py": "a07df228c50439048ae53804d1e164ee516edd076d61f9fbc81194893339435b",
+    "scripts/test_positional_candidate_scoring.py": "0e3bef38f5e83ffddddf11500940b2b509b3194e274c19ff6c8cfcd7d944598b",
+    "scripts/anchor_score_cache.py": "ac2bf4b8d4a12ce743be5e724e169a8f3a84d9b54774222b41acd6ae34ffd937",
+    "scripts/global_deepcut_scorer.exe": "708475bc6461095f2d84c22c0498d90eabaf295eee546da3f5f94988784ae301"
+  },
+  "scope": "Canonical10k/5000-per-length validation; score mask and provenance tamper rejection; complete exact chunk interval replay; injected failure after a committed250-score chunk, then resume with cached retry and unchanged earlier receipt."
+}

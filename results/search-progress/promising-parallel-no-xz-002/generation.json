@@ -1,0 +1,264 @@
+{
+  "available_parent_keys": 43402,
+  "bindings": {
+    "cache_validation_implementation": {
+      "bytes": 19296,
+      "path": "original-workspace\\scripts\\anchor_score_cache.py",
+      "sha256": "ac2bf4b8d4a12ce743be5e724e169a8f3a84d9b54774222b41acd6ae34ffd937"
+    },
+    "feature_model": {
+      "bytes": 5780081,
+      "path": "original-workspace\\outputs\\global-search-max8\\positional-candidates-no-xz-001\\feature-model.json",
+      "sha256": "fe2797850348a626b0dd775456f96eedfe64ae773f66cb7d1f419717ebd7dfe8"
+    },
+    "feature_scorer_implementation": {
+      "bytes": 22787,
+      "path": "original-workspace\\scripts\\build_positional_candidate_pilot.py",
+      "sha256": "894672519bf6c9716a36c6bbc3f1a33f3df55e93ca171847a81db65fa1829d0c"
+    },
+    "implementation": {
+      "bytes": 21513,
+      "path": "original-workspace\\scripts\\build_promising_followup.py",
+      "sha256": "cb09b4d242d34adf02612ca3141bee52532e6917fed5abebeb43d9c737593a20"
+    },
+    "prior_evaluated_keys": {
+      "bytes": 798747,
+      "path": "original-workspace\\outputs\\global-search-max8\\promising-parallel-no-xz-002\\prior-evaluated-keys.json",
+      "sha256": "1266bfc125c99f25fba6892992fc70c4cef7aabad5868fa469eb630987fdf52a"
+    },
+    "scorer": {
+      "bytes": 222208,
+      "path": "original-workspace\\scripts\\global_deepcut_scorer.exe",
+      "sha256": "708475bc6461095f2d84c22c0498d90eabaf295eee546da3f5f94988784ae301"
+    },
+    "selected_parent_receipts": {
+      "bytes": 565188,
+      "path": "original-workspace\\outputs\\global-search-max8\\promising-parallel-no-xz-002\\selected-parent-receipts.json",
+      "sha256": "e5379882027711d7862ca022d734ff9444f6b6c7148d92d2171cf516b50e7226"
+    },
+    "source_generation_receipt": {
+      "bytes": 8972,
+      "path": "original-workspace\\outputs\\global-search-max8\\positional-candidates-no-xz-001\\generation.json",
+      "sha256": "331f9faaab59d649d54ccd43badc1ee9128abbfdb6e9af575777f21593852734"
+    }
+  },
+  "candidate_count": 10000,
+  "candidates_path": "original-workspace\\outputs\\global-search-max8\\promising-parallel-no-xz-002\\candidates.jsonl",
+  "candidates_sha256": "2cec07dde9b4623adf623aee60628ddf047ce190a8ba4a0c234b3f28dcc4e9cf",
+  "config": {
+    "candidate_ranking": "Strongest observed producing-parent coverage descending, frozen positional heuristic score descending, then core spelling. Parent/prefix diversity caps are applied before final sorting.",
+    "conditional_fallback_limit": 60000,
+    "fallback_rule": "Only if novel pool has fewer than the requested quota; mark no parent and rank below all parent-derived candidates.",
+    "feature_role": "Frozen prior ProposalScorer is secondary heuristic only; not candidate coverage or probability.",
+    "novelty": "Exclude all(core,budget2) keys in the pinned caches regardless of original query profile.",
+    "one_edit_families": [
+      "same-length substitution",
+      "unequal adjacent swap",
+      "cross-length insertion",
+      "cross-length deletion"
+    ],
+    "parent_limits": {
+      "7": 192,
+      "8": 96
+    },
+    "parent_prefix_caps": [
+      8,
+      16,
+      null
+    ],
+    "parent_provenance_retention": "Keep strongest observed producing parent in the bounded pool; ties by parent_id. Keep first edit trace for an equal parent, and record all observed producing-parent IDs.",
+    "parent_ranking": "Verified cached full prompt coverage first; core spelling resolves parent ties.",
+    "pool_limit_per_length": 120000,
+    "proposal_alphabet": "abcdefghijklmnopqrstuvwy",
+    "proposal_alphabet_size": 24,
+    "quota_reason": "The preceding10k positional pilot had a much stronger observed length7+s batch than length8; retain2000 length8 proposals for diversity.",
+    "scope": "Bounded heuristic24-ASCII-letter candidate discovery; not exhaustive over the full no-x/z domain.",
+    "selected_per_length": {
+      "7": 8000,
+      "8": 2000
+    },
+    "target_bank_filtering": "None. This builder proposes inputs only; all original targets and normalization/scoring rules remain unchanged.",
+    "two_edit_family": "1600 seeded distinct-position two-substitution draws per selected parent;24 parents atL7,16 atL8 with prefix caps2,4,unlimited."
+  },
+  "created_utc": "2026-12-02T18:54:18.016194+00:00",
+  "domains": [
+    {
+      "core_length": 7,
+      "distinct_selected_parent_ids": 65,
+      "distinct_selected_two_letter_prefixes": 482,
+      "duplicate_pool_proposals": 9903,
+      "elapsed_seconds": 3.7694870000705123,
+      "invalid_final_candidates": 14,
+      "prior_key_rejections": 5712,
+      "proposal_occurrences": 71222,
+      "seed": 2026120209,
+      "selected": 8000,
+      "selected_method_counts": {
+        "adjacent_swap": 156,
+        "one_substitution": 2808,
+        "two_substitutions": 5036
+      },
+      "selection_cap_stages": [
+        {
+          "added": 8000,
+          "per_parent_cap": 250,
+          "per_two_letter_prefix_cap": 200
+        }
+      ],
+      "two_edit_draws_per_parent": 1600,
+      "two_edit_parent_ids": [
+        0,
+        1,
+        4,
+        9,
+        10,
+        11,
+        14,
+        15,
+        17,
+        20,
+        22,
+        23,
+        26,
+        27,
+        30,
+        31,
+        32,
+        33,
+        34,
+        38,
+        39,
+        40,
+        44,
+        45
+      ],
+      "unique_novel_pool": 55593
+    },
+    {
+      "core_length": 8,
+      "distinct_selected_parent_ids": 30,
+      "distinct_selected_two_letter_prefixes": 303,
+      "duplicate_pool_proposals": 8132,
+      "elapsed_seconds": 4.15987969993148,
+      "invalid_final_candidates": 905,
+      "prior_key_rejections": 6926,
+      "proposal_occurrences": 80787,
+      "seed": 2026120210,
+      "selected": 2000,
+      "selected_method_counts": {
+        "cross_length_insertion": 2000
+      },
+      "selection_cap_stages": [
+        {
+          "added": 2000,
+          "per_parent_cap": 100,
+          "per_two_letter_prefix_cap": 80
+        }
+      ],
+      "two_edit_draws_per_parent": 1600,
+      "two_edit_parent_ids": [
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        201,
+        203,
+        204,
+        205,
+        210,
+        211,
+        213,
+        214,
+        215,
+        218
+      ],
+      "unique_novel_pool": 64824
+    }
+  ],
+  "elapsed_seconds": 26.768684500013478,
+  "existing_caches_modified": false,
+  "format": "promising-followup-generation-v1",
+  "generated_variant_archive": false,
+  "index_identity": "3f8bd879194f6aea957956cf9c77e9d32aa50a54ff01468d37e63ac6d4e1b6fa",
+  "model_version": "global-deepcut-full-damerau-max8-v1",
+  "prior_budget2_keys": 48320,
+  "prior_cache_bindings": [
+    {
+      "budget2_rows_read": 34068,
+      "bytes": 14589952,
+      "cache_id": 0,
+      "path": "original-workspace\\outputs\\global-deepcut-max8\\coverage-cache.sqlite",
+      "sha256": "b2039bcc7c4d17592aa5b4e819b02e98d9667afedb74ced475d95d793b16a055",
+      "table": "queries",
+      "total_rows": 54232
+    },
+    {
+      "budget2_rows_read": 4593,
+      "bytes": 1286144,
+      "cache_id": 1,
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\scores.sqlite",
+      "sha256": "af32d2e41c1d92fcb302afe2ec6a625caf30d5f46c8177ee825e7e8e53e91b8c",
+      "table": "scores",
+      "total_rows": 4593
+    },
+    {
+      "budget2_rows_read": 10000,
+      "bytes": 2588672,
+      "cache_id": 2,
+      "path": "original-workspace\\outputs\\global-search-max8\\positional-candidates-no-xz-001\\scores.sqlite",
+      "sha256": "f97162820004c1537d6ca76c22d710101821dfd24a7b0768be9b8abf8cb32a8e",
+      "table": "scores",
+      "total_rows": 10000
+    }
+  ],
+  "profile": "compact_without_x_or_z",
+  "prompt_count": 993,
+  "raw_character_cap": 8,
+  "rules": {
+    "aliases": "No inferred aliases.",
+    "allowance": "Raw Unicode codepoints: lengths1-4=>0,5-7=>1,8=>2.",
+    "compact": "Raw input is lowercase and contains no whitespace.",
+    "coverage": "Count a prompt once if any indexed Deep-cut target matches.",
+    "distance": "Unrestricted Damerau-Levenshtein, unit insertion/deletion/substitution/adjacent transposition, including mixed edits.",
+    "ideal_normalization": "Allow case, The and whitespace; ignored characters count toward raw length. Padding behavior is conditional, not live verified.",
+    "index_scope": "All normalized Deep-cut targets, with no target-length truncation. This preserves Unicode lowercase expansions.",
+    "normalization": "Apply once: strip outer whitespace, lowercase, remove leading whole-word the followed by whitespace, remove all whitespace, remove one final s.",
+    "raw_length_limit": 8,
+    "source": "official only",
+    "target_tier": "deepcut"
+  },
+  "scored_candidates": 0,
+  "seed": 2026120202,
+  "selected_parent_count": 288,
+  "selected_parent_receipts": {
+    "bytes": 565188,
+    "path": "original-workspace\\outputs\\global-search-max8\\promising-parallel-no-xz-002\\selected-parent-receipts.json",
+    "sha256": "e5379882027711d7862ca022d734ff9444f6b6c7148d92d2171cf516b50e7226"
+  },
+  "source_sha256": "9ae71de46997b48b8c1617f91b6a73e6254cdd63624c0cd5924df9a4f8b92557",
+  "sourcebindings": {
+    "index_metadata": {
+      "bytes": 14528,
+      "path": "original-workspace\\outputs\\global-deepcut-max8\\index\\metadata.json",
+      "sha256": "6b185aa0a953f453260ee562a4135f6656b241c2d51d1f4c0983c14178bca192"
+    },
+    "memberships": {
+      "bytes": 9621376,
+      "path": "original-workspace\\outputs\\global-deepcut-max8\\index\\memberships.bin",
+      "sha256": "7463fb0a3131fe4fc0e98424627c6b347906c925edb73786d0019a6bb010be21"
+    },
+    "questions": {
+      "bytes": 479033,
+      "path": "original-workspace\\outputs\\global-deepcut-max8\\index\\questions.json",
+      "sha256": "ee40c587f17f9f1b055c79f61295e115c04bf8bdd3768dfd8254b22bb8bfba26"
+    },
+    "targets": {
+      "bytes": 37678347,
+      "path": "original-workspace\\outputs\\global-deepcut-max8\\index\\targets.bin",
+      "sha256": "eb01c59d6f92696324a32c63dac16c40635f4667fea6420cd0f614145f2e584c"
+    }
+  },
+  "status": "generated_not_scored"
+}

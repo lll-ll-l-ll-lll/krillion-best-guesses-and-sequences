@@ -1,0 +1,719 @@
+{
+  "command": [
+    "original-workspace\\scripts\\anchor_variant_benchmark.exe",
+    "--target-hex",
+    "636172696e61",
+    "--alphabet",
+    "original-workspace\\outputs\\global-search-max8\\anchor-benchmark-001\\inputs\\L7\\alphabet.txt",
+    "--core-length",
+    "7",
+    "--seconds",
+    "5",
+    "--max-unique",
+    "100000",
+    "--max-paths",
+    "5000000",
+    "--sample-size",
+    "128",
+    "--seed",
+    "2096443361"
+  ],
+  "wall_seconds": 0.023856600048020482,
+  "native": {
+    "engine_version": "anchor-variant-benchmark-v1",
+    "target_hex": "636172696e61",
+    "target_length": 6,
+    "core_length": 7,
+    "raw_length": 8,
+    "edit_budget": 2,
+    "alphabet_hex": "2122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f405b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7ec2a1c2a3c2a7c2aac2aec2b0c2b1c2b2c2b3c2b7c2b9c2bac2bdc2bfc397c39fc3a0c3a1c3a2c3a3c3a4c3a5c3a6c3a7c3a8c3a9c3aac3abc3acc3adc3aec3afc3b0c3b1c3b2c3b3c3b4c3b5c3b6c3b8c3b9c3bac3bbc3bcc3bdc3bec3bfc481c483c485c487c489c48bc48dc48fc491c493c495c497c499c49bc49fc4a1c4a3c4a5c4a7c4a9c4abc4adc4afc4b1c4b7c4bac4bcc4bec582c584c586c588c58bc58dc58fc591c593c595c599c59bc59dc59fc5a1c5a3c5a5c5a9c5abc5adc5afc5b1c5b3c5b5c5b7c5bac5bcc5bec6a1c6b0c780c781c782c783c78ec790c794c79dc7a7c899c89bc999c9a8ca94cab9cabbcabccabecabfcc80cc81cc83cc84cc87ceb1ceb2ceb8cebacebccebecf83cf86cf89d0b0d0b8d0bcd0bed0bfd182d18ed18fd397d687e0b894e0b8b3e1b88de1b88fe1b891e1b8a5e1b8a9e1b8abe1b8afe1b8b1e1b8b3e1b8b5e1b8b7e1b983e1b985e1b987e1b99fe1b9a3e1b9ade1b9afe1ba87e1ba93e1ba96e1baa1e1baa3e1baa5e1baa7e1baa9e1baabe1baade1baafe1bab1e1bab3e1bab5e1bab7e1bab9e1babbe1babfe1bb81e1bb83e1bb85e1bb87e1bb89e1bb8be1bb8de1bb8fe1bb91e1bb93e1bb95e1bb97e1bb99e1bb9be1bb9de1bb9fe1bba3e1bba5e1bba7e1bba9e1bbabe1bbade1bbafe1bbb1e1bbb7e1bbb9e28090e28093e28094e28098e28099e2809de280a0e280a2e280a6e280b3e281b4e28282e282ace28483e284a2e28891e28892e288a0e289a0e289a1e296bce296bde29786e29885e29886e29982e299a1e299a5e299aae29cb0e29d97e29da4e3818ce38197e3819fe381b3e381b6e38289e38292e382a4e382a8e382afe382b1e382b9e382bfe38380e3838ae38390e38393e3839be3839ee383a0e383a1e383a2e383a9e383abe383bbe383bce4b896e4b89ae4b98be4bea7e58395e58699e587bae58898e588a9e588bae58a9be58c96e58db3e58e9fe58f8be59083e5909be594b1e59586e5a0b4e5a4a7e5a4abe5a682e5ad97e5adb8e5aea2e5b281e5b8b3e5b8b6e5bcb5e681a9e683b3e6849be686b6e688a6e68c89e68eb0e697a5e697b6e69a97e69c83e6a091e6a684e6a882e6a984e6a99fe6af8de6af94e6b3a2e6b4bbe6bc94e781abe7828ee78e8be7949fe799bde79e8ee7a781e7a98ee7a9bae7acace7b4a2e7baaae7be8ee7bf8ae8809ce881b2e889b2e88fb2e893aee8999ae8a3bde8a880e8a88ae8a898e8aa8ce8ab96e8aebae8af84e9809ae980a0e980b2e9818ae98984e98bbce998b3e99a90e99ba8e99da1e99fb3e99fbfe9a5adea9e8ceca791efb88fefbc8befbc9a",
+    "alphabet_size": 435,
+    "complete": false,
+    "stop_reason": "unique_limit",
+    "visited_edit_paths": 101356,
+    "edit_paths_by_depth": [
+      1,
+      34,
+      101321
+    ],
+    "length_pruned_edit_paths": 88916,
+    "eligible_emissions": 101321,
+    "distinct_candidates": 100000,
+    "duplicate_emissions": 1321,
+    "invalid_terminal_s_emissions": 0,
+    "generation_seconds": 0.0101275,
+    "loading_seconds": 0.0002434,
+    "elapsed_seconds": 0.0107803,
+    "max_unique": 100000,
+    "max_paths": 5000000,
+    "seconds_limit": 5,
+    "sample_size_limit": 128,
+    "seed": 2096443361,
+    "peak_working_set_bytes": 8458240,
+    "sample_method": "deterministic_bottom_k_splitmix64_over_unique_visited_cores",
+    "sample_scope": "All distinct candidates only when complete; otherwise deterministic visited prefix, not a sample of the unvisited universe.",
+    "samples": [
+      {
+        "core_hex": "3e617269e1bbaf6e61",
+        "raw_hex": "3e617269e1bbaf6e6173",
+        "priority_hex": "0001722fe9fc0643"
+      },
+      {
+        "core_hex": "316172696e61c3af",
+        "raw_hex": "316172696e61c3af73",
+        "priority_hex": "000253a642e1e5c0"
+      },
+      {
+        "core_hex": "e1bbad326172696e61",
+        "raw_hex": "e1bbad326172696e6173",
+        "priority_hex": "00039069be320d90"
+      },
+      {
+        "core_hex": "3e617269c5ab6e61",
+        "raw_hex": "3e617269c5ab6e6173",
+        "priority_hex": "00041411824afb6c"
+      },
+      {
+        "core_hex": "23617269e8a88a6e61",
+        "raw_hex": "23617269e8a88a6e6173",
+        "priority_hex": "000437ad59b61e0d"
+      },
+      {
+        "core_hex": "216172696ee383a061",
+        "raw_hex": "216172696ee383a06173",
+        "priority_hex": "00053ceb3f5e71c4"
+      },
+      {
+        "core_hex": "2261e2828272696e61",
+        "raw_hex": "2261e2828272696e6173",
+        "priority_hex": "0005ac52f1f4e40a"
+      },
+      {
+        "core_hex": "2461e781ab72696e61",
+        "raw_hex": "2461e781ab72696e6173",
+        "priority_hex": "000662a9ed2a24ff"
+      },
+      {
+        "core_hex": "3861e284a272696e61",
+        "raw_hex": "3861e284a272696e6173",
+        "priority_hex": "0006cb9fdbb47584"
+      },
+      {
+        "core_hex": "e7b4a23f6172696e61",
+        "raw_hex": "e7b4a23f6172696e6173",
+        "priority_hex": "000738592d5c6251"
+      },
+      {
+        "core_hex": "34617269766e61",
+        "raw_hex": "34617269766e6173",
+        "priority_hex": "000768ca9255d9b7"
+      },
+      {
+        "core_hex": "5bc3b16172696e61",
+        "raw_hex": "5bc3b16172696e6173",
+        "priority_hex": "0008023d77c892cb"
+      },
+      {
+        "core_hex": "3c617221696e61",
+        "raw_hex": "3c617221696e6173",
+        "priority_hex": "00083d8a67a5d306"
+      },
+      {
+        "core_hex": "2e617269e594b16e61",
+        "raw_hex": "2e617269e594b16e6173",
+        "priority_hex": "0008f6262d166be7"
+      },
+      {
+        "core_hex": "256172696e61e280a6",
+        "raw_hex": "256172696e61e280a673",
+        "priority_hex": "0009e81adaee2536"
+      },
+      {
+        "core_hex": "2861e1bab972696e61",
+        "raw_hex": "2861e1bab972696e6173",
+        "priority_hex": "000a153b754f524c"
+      },
+      {
+        "core_hex": "2561e7b4a272696e61",
+        "raw_hex": "2561e7b4a272696e6173",
+        "priority_hex": "000a3e9a0b7fe696"
+      },
+      {
+        "core_hex": "2f6172696e61e8a880",
+        "raw_hex": "2f6172696e61e8a88073",
+        "priority_hex": "000b60a49187e34f"
+      },
+      {
+        "core_hex": "386172696e3561",
+        "raw_hex": "386172696e356173",
+        "priority_hex": "000c49f12bd38eb4"
+      },
+      {
+        "core_hex": "2461723e696e61",
+        "raw_hex": "2461723e696e6173",
+        "priority_hex": "000cda02bb2ebfad"
+      },
+      {
+        "core_hex": "296172696e61e8999a",
+        "raw_hex": "296172696e61e8999a73",
+        "priority_hex": "000d2eb6c4fc506b"
+      },
+      {
+        "core_hex": "29c5be6172696e61",
+        "raw_hex": "29c5be6172696e6173",
+        "priority_hex": "000d9c2dbb6ee3fb"
+      },
+      {
+        "core_hex": "c5be226172696e61",
+        "raw_hex": "c5be226172696e6173",
+        "priority_hex": "000dbac0be23af14"
+      },
+      {
+        "core_hex": "216172696ec4af61",
+        "raw_hex": "216172696ec4af6173",
+        "priority_hex": "000f21f3f8621bf5"
+      },
+      {
+        "core_hex": "32e799bd6172696e61",
+        "raw_hex": "32e799bd6172696e6173",
+        "priority_hex": "000fd551a35bbe29"
+      },
+      {
+        "core_hex": "3061e5bcb572696e61",
+        "raw_hex": "3061e5bcb572696e6173",
+        "priority_hex": "00102596584f35f5"
+      },
+      {
+        "core_hex": "36617269e1b8a96e61",
+        "raw_hex": "36617269e1b8a96e6173",
+        "priority_hex": "001080dbe6dc22c3"
+      },
+      {
+        "core_hex": "e280a2226172696e61",
+        "raw_hex": "e280a2226172696e6173",
+        "priority_hex": "0010e925ca69ab05"
+      },
+      {
+        "core_hex": "2d617269e280996e61",
+        "raw_hex": "2d617269e280996e6173",
+        "priority_hex": "0010fbd85fb5a609"
+      },
+      {
+        "core_hex": "246172d0b8696e61",
+        "raw_hex": "246172d0b8696e6173",
+        "priority_hex": "0011f4b9868a4273"
+      },
+      {
+        "core_hex": "246172696e61e6a091",
+        "raw_hex": "246172696e61e6a09173",
+        "priority_hex": "00138a2db88190c2"
+      },
+      {
+        "core_hex": "c7802f6172696e61",
+        "raw_hex": "c7802f6172696e6173",
+        "priority_hex": "00143d56e942b4f3"
+      },
+      {
+        "core_hex": "276172696e61e893ae",
+        "raw_hex": "276172696e61e893ae73",
+        "priority_hex": "001469bdf3cca036"
+      },
+      {
+        "core_hex": "2d6172696e61c794",
+        "raw_hex": "2d6172696e61c79473",
+        "priority_hex": "0014edd9f8e2fe26"
+      },
+      {
+        "core_hex": "e1b8b7326172696e61",
+        "raw_hex": "e1b8b7326172696e6173",
+        "priority_hex": "0014fb3cba9bcdc5"
+      },
+      {
+        "core_hex": "2d6172e889b2696e61",
+        "raw_hex": "2d6172e889b2696e6173",
+        "priority_hex": "001578cb87e884c7"
+      },
+      {
+        "core_hex": "27e6a0916172696e61",
+        "raw_hex": "27e6a0916172696e6173",
+        "priority_hex": "0015805b7846f3dc"
+      },
+      {
+        "core_hex": "5b61e29da472696e61",
+        "raw_hex": "5b61e29da472696e6173",
+        "priority_hex": "0015e46939adf36c"
+      },
+      {
+        "core_hex": "c3a9236172696e61",
+        "raw_hex": "c3a9236172696e6173",
+        "priority_hex": "00163958b5507e7a"
+      },
+      {
+        "core_hex": "236172e6a984696e61",
+        "raw_hex": "236172e6a984696e6173",
+        "priority_hex": "0016ce1b3e0375ca"
+      },
+      {
+        "core_hex": "236172696e61c3bd",
+        "raw_hex": "236172696e61c3bd73",
+        "priority_hex": "0017934bec71698d"
+      },
+      {
+        "core_hex": "e280b32d6172696e61",
+        "raw_hex": "e280b32d6172696e6173",
+        "priority_hex": "0018c8f8f3e0ee7a"
+      },
+      {
+        "core_hex": "35617269e29da46e61",
+        "raw_hex": "35617269e29da46e6173",
+        "priority_hex": "0019dced41dabfaf"
+      },
+      {
+        "core_hex": "2261e383bb72696e61",
+        "raw_hex": "2261e383bb72696e6173",
+        "priority_hex": "001a5f9803201a5f"
+      },
+      {
+        "core_hex": "2d617269e88fb26e61",
+        "raw_hex": "2d617269e88fb26e6173",
+        "priority_hex": "001b33022401b09c"
+      },
+      {
+        "core_hex": "e383bb346172696e61",
+        "raw_hex": "e383bb346172696e6173",
+        "priority_hex": "001c44edfa4eb6b8"
+      },
+      {
+        "core_hex": "356172e29d97696e61",
+        "raw_hex": "356172e29d97696e6173",
+        "priority_hex": "001c5be5789c436c"
+      },
+      {
+        "core_hex": "3f61e5a4ab72696e61",
+        "raw_hex": "3f61e5a4ab72696e6173",
+        "priority_hex": "001c8b8fb5830f54"
+      },
+      {
+        "core_hex": "2d6172c4af696e61",
+        "raw_hex": "2d6172c4af696e6173",
+        "priority_hex": "001f416c74bb2daf"
+      },
+      {
+        "core_hex": "2f6172e1ba93696e61",
+        "raw_hex": "2f6172e1ba93696e6173",
+        "priority_hex": "001f51d865ea0a87"
+      },
+      {
+        "core_hex": "2a6172696e61cc87",
+        "raw_hex": "2a6172696e61cc8773",
+        "priority_hex": "00200f879a4d73df"
+      },
+      {
+        "core_hex": "246172c39f696e61",
+        "raw_hex": "246172c39f696e6173",
+        "priority_hex": "00210227550e96af"
+      },
+      {
+        "core_hex": "e980b23d6172696e61",
+        "raw_hex": "e980b23d6172696e6173",
+        "priority_hex": "0021316ea048ea03"
+      },
+      {
+        "core_hex": "21c4a76172696e61",
+        "raw_hex": "21c4a76172696e6173",
+        "priority_hex": "002153699130b0e7"
+      },
+      {
+        "core_hex": "26e1b88f6172696e61",
+        "raw_hex": "26e1b88f6172696e6173",
+        "priority_hex": "0022c0974b0d3c9c"
+      },
+      {
+        "core_hex": "336172e1b983696e61",
+        "raw_hex": "336172e1b983696e6173",
+        "priority_hex": "002610e7ad5d9904"
+      },
+      {
+        "core_hex": "2f617269e1b8b56e61",
+        "raw_hex": "2f617269e1b8b56e6173",
+        "priority_hex": "00274b426685ee67"
+      },
+      {
+        "core_hex": "376172d18e696e61",
+        "raw_hex": "376172d18e696e6173",
+        "priority_hex": "00284c39b2e0cf1a"
+      },
+      {
+        "core_hex": "3d6172696eefb88f61",
+        "raw_hex": "3d6172696eefb88f6173",
+        "priority_hex": "00294144b9a10825"
+      },
+      {
+        "core_hex": "32c58f6172696e61",
+        "raw_hex": "32c58f6172696e6173",
+        "priority_hex": "002b0852ba6e8823"
+      },
+      {
+        "core_hex": "2c646172696e61",
+        "raw_hex": "2c646172696e6173",
+        "priority_hex": "002b534e79c64287"
+      },
+      {
+        "core_hex": "3a6172696ee5a0b461",
+        "raw_hex": "3a6172696ee5a0b46173",
+        "priority_hex": "002b79f1fcb64b7d"
+      },
+      {
+        "core_hex": "246172696ee1b8b161",
+        "raw_hex": "246172696ee1b8b16173",
+        "priority_hex": "002b86498cebb2f2"
+      },
+      {
+        "core_hex": "39e282ac6172696e61",
+        "raw_hex": "39e282ac6172696e6173",
+        "priority_hex": "002bb3fb50e88ffc"
+      },
+      {
+        "core_hex": "3561c3ac72696e61",
+        "raw_hex": "3561c3ac72696e6173",
+        "priority_hex": "002c0d0eb79e10ed"
+      },
+      {
+        "core_hex": "366172c3b5696e61",
+        "raw_hex": "366172c3b5696e6173",
+        "priority_hex": "002dc988437a1738"
+      },
+      {
+        "core_hex": "37617269346e61",
+        "raw_hex": "37617269346e6173",
+        "priority_hex": "002dd099fc2b1d35"
+      },
+      {
+        "core_hex": "3361e280a672696e61",
+        "raw_hex": "3361e280a672696e6173",
+        "priority_hex": "002e56928d249a10"
+      },
+      {
+        "core_hex": "376172c49f696e61",
+        "raw_hex": "376172c49f696e6173",
+        "priority_hex": "002f156843026821"
+      },
+      {
+        "core_hex": "2d61e1b8a572696e61",
+        "raw_hex": "2d61e1b8a572696e6173",
+        "priority_hex": "002f2ccf8211d6b4"
+      },
+      {
+        "core_hex": "216172e382b1696e61",
+        "raw_hex": "216172e382b1696e6173",
+        "priority_hex": "002f65c574834c40"
+      },
+      {
+        "core_hex": "3a617269e6a99f6e61",
+        "raw_hex": "3a617269e6a99f6e6173",
+        "priority_hex": "002f877cb90ba702"
+      },
+      {
+        "core_hex": "346172696e61e1baa7",
+        "raw_hex": "346172696e61e1baa773",
+        "priority_hex": "002f8df1b8c3d8ca"
+      },
+      {
+        "core_hex": "2c617269e78e8b6e61",
+        "raw_hex": "2c617269e78e8b6e6173",
+        "priority_hex": "00305afdc20f3fdc"
+      },
+      {
+        "core_hex": "296172e8a898696e61",
+        "raw_hex": "296172e8a898696e6173",
+        "priority_hex": "0030a784ee77bddd"
+      },
+      {
+        "core_hex": "346172696e61e29982",
+        "raw_hex": "346172696e61e2998273",
+        "priority_hex": "0031d4646939f756"
+      },
+      {
+        "core_hex": "31e282ac6172696e61",
+        "raw_hex": "31e282ac6172696e6173",
+        "priority_hex": "0032497655b1c008"
+      },
+      {
+        "core_hex": "e4b89a2f6172696e61",
+        "raw_hex": "e4b89a2f6172696e6173",
+        "priority_hex": "00343b79abb275f4"
+      },
+      {
+        "core_hex": "226172e29885696e61",
+        "raw_hex": "226172e29885696e6173",
+        "priority_hex": "0034edfd14135963"
+      },
+      {
+        "core_hex": "22617269e1bb996e61",
+        "raw_hex": "22617269e1bb996e6173",
+        "priority_hex": "00356bcc32cbffde"
+      },
+      {
+        "core_hex": "3661c79472696e61",
+        "raw_hex": "3661c79472696e6173",
+        "priority_hex": "00357b1058667920"
+      },
+      {
+        "core_hex": "e382925b6172696e61",
+        "raw_hex": "e382925b6172696e6173",
+        "priority_hex": "0035d120f255b46d"
+      },
+      {
+        "core_hex": "3e6172696ec3ac61",
+        "raw_hex": "3e6172696ec3ac6173",
+        "priority_hex": "00367f51ccb64cd2"
+      },
+      {
+        "core_hex": "266172e1bb99696e61",
+        "raw_hex": "266172e1bb99696e6173",
+        "priority_hex": "00382bc7f53891f5"
+      },
+      {
+        "core_hex": "3d617269246e61",
+        "raw_hex": "3d617269246e6173",
+        "priority_hex": "00382fb0cbaf7ea8"
+      },
+      {
+        "core_hex": "40e1bb936172696e61",
+        "raw_hex": "40e1bb936172696e6173",
+        "priority_hex": "0038cefa2caf1e06"
+      },
+      {
+        "core_hex": "40606172696e61",
+        "raw_hex": "40606172696e6173",
+        "priority_hex": "0038e4c3c840987e"
+      },
+      {
+        "core_hex": "2a61c3a772696e61",
+        "raw_hex": "2a61c3a772696e6173",
+        "priority_hex": "00397d15324823b0"
+      },
+      {
+        "core_hex": "2c6172e5bcb5696e61",
+        "raw_hex": "2c6172e5bcb5696e6173",
+        "priority_hex": "00397d9aa6f8d134"
+      },
+      {
+        "core_hex": "296172696e6175",
+        "raw_hex": "296172696e617573",
+        "priority_hex": "003d4741d6a0d530"
+      },
+      {
+        "core_hex": "3f6172696e61e8aeba",
+        "raw_hex": "3f6172696e61e8aeba73",
+        "priority_hex": "003d6b255c43692c"
+      },
+      {
+        "core_hex": "236172696ee382af61",
+        "raw_hex": "236172696ee382af6173",
+        "priority_hex": "003e1c7d546ee10d"
+      },
+      {
+        "core_hex": "2ee280946172696e61",
+        "raw_hex": "2ee280946172696e6173",
+        "priority_hex": "003e4e01d4401902"
+      },
+      {
+        "core_hex": "e68c89276172696e61",
+        "raw_hex": "e68c89276172696e6173",
+        "priority_hex": "003ea82bdba788fc"
+      },
+      {
+        "core_hex": "3d617269306e61",
+        "raw_hex": "3d617269306e6173",
+        "priority_hex": "003f3d3c4b871c7f"
+      },
+      {
+        "core_hex": "226172696e61d0b0",
+        "raw_hex": "226172696e61d0b073",
+        "priority_hex": "003f8314675c905c"
+      },
+      {
+        "core_hex": "cf892e6172696e61",
+        "raw_hex": "cf892e6172696e6173",
+        "priority_hex": "004002147c3d3480"
+      },
+      {
+        "core_hex": "e7949f2b6172696e61",
+        "raw_hex": "e7949f2b6172696e6173",
+        "priority_hex": "0040d67be4b4afa2"
+      },
+      {
+        "core_hex": "e4b896376172696e61",
+        "raw_hex": "e4b896376172696e6173",
+        "priority_hex": "004198fe78a804f7"
+      },
+      {
+        "core_hex": "3561e69a9772696e61",
+        "raw_hex": "3561e69a9772696e6173",
+        "priority_hex": "00419ed24a713510"
+      },
+      {
+        "core_hex": "2961e5a0b472696e61",
+        "raw_hex": "2961e5a0b472696e6173",
+        "priority_hex": "0042f35e301d9359"
+      },
+      {
+        "core_hex": "2e6172696e61c4ab",
+        "raw_hex": "2e6172696e61c4ab73",
+        "priority_hex": "004368898aaa76f8"
+      },
+      {
+        "core_hex": "3a6172e28891696e61",
+        "raw_hex": "3a6172e28891696e6173",
+        "priority_hex": "004383ea50a1de67"
+      },
+      {
+        "core_hex": "226172e28094696e61",
+        "raw_hex": "226172e28094696e6173",
+        "priority_hex": "0043b7adbb9c8a73"
+      },
+      {
+        "core_hex": "23617269e0b8b36e61",
+        "raw_hex": "23617269e0b8b36e6173",
+        "priority_hex": "0045bdcd39207759"
+      },
+      {
+        "core_hex": "2be6b4bb6172696e61",
+        "raw_hex": "2be6b4bb6172696e6173",
+        "priority_hex": "0045c6beaddb445c"
+      },
+      {
+        "core_hex": "40cf896172696e61",
+        "raw_hex": "40cf896172696e6173",
+        "priority_hex": "0046c37417b59630"
+      },
+      {
+        "core_hex": "366172692b6e61",
+        "raw_hex": "366172692b6e6173",
+        "priority_hex": "0047e5ac6350e31e"
+      },
+      {
+        "core_hex": "65236172696e61",
+        "raw_hex": "65236172696e6173",
+        "priority_hex": "004869cd3c4b5a55"
+      },
+      {
+        "core_hex": "36617269e1bbaf6e61",
+        "raw_hex": "36617269e1bbaf6e6173",
+        "priority_hex": "00489223829d9186"
+      },
+      {
+        "core_hex": "2c6172696e61e5ad97",
+        "raw_hex": "2c6172696e61e5ad9773",
+        "priority_hex": "0048e70666cdfb90"
+      },
+      {
+        "core_hex": "c3b42f6172696e61",
+        "raw_hex": "c3b42f6172696e6173",
+        "priority_hex": "004a47aa43060bec"
+      },
+      {
+        "core_hex": "e4b98b326172696e61",
+        "raw_hex": "e4b98b326172696e6173",
+        "priority_hex": "004bddf4a1bbc02e"
+      },
+      {
+        "core_hex": "376172696e61e29982",
+        "raw_hex": "376172696e61e2998273",
+        "priority_hex": "004c418bc8d18e05"
+      },
+      {
+        "core_hex": "36617269c4af6e61",
+        "raw_hex": "36617269c4af6e6173",
+        "priority_hex": "004d8697881c6916"
+      },
+      {
+        "core_hex": "32e1bb856172696e61",
+        "raw_hex": "32e1bb856172696e6173",
+        "priority_hex": "004db0a13de90c84"
+      },
+      {
+        "core_hex": "23617269d3976e61",
+        "raw_hex": "23617269d3976e6173",
+        "priority_hex": "004e603f65cb39b1"
+      },
+      {
+        "core_hex": "3d617269e6af8d6e61",
+        "raw_hex": "3d617269e6af8d6e6173",
+        "priority_hex": "004eb15f963d7e6e"
+      },
+      {
+        "core_hex": "31c5a16172696e61",
+        "raw_hex": "31c5a16172696e6173",
+        "priority_hex": "004f5d46f3fb8c5c"
+      },
+      {
+        "core_hex": "216172696e61c3ba",
+        "raw_hex": "216172696e61c3ba73",
+        "priority_hex": "004f90475898969e"
+      },
+      {
+        "core_hex": "3861c3ae72696e61",
+        "raw_hex": "3861c3ae72696e6173",
+        "priority_hex": "004fe6ac890cc15b"
+      },
+      {
+        "core_hex": "e58e9f286172696e61",
+        "raw_hex": "e58e9f286172696e6173",
+        "priority_hex": "005312a7ac66784e"
+      },
+      {
+        "core_hex": "2f6172696e616d",
+        "raw_hex": "2f6172696e616d73",
+        "priority_hex": "005351a13907d0b0"
+      },
+      {
+        "core_hex": "3e6172696e61c790",
+        "raw_hex": "3e6172696e61c79073",
+        "priority_hex": "00538e35071acd82"
+      },
+      {
+        "core_hex": "29617269e1b8a56e61",
+        "raw_hex": "29617269e1b8a56e6173",
+        "priority_hex": "0053a9f489328ea3"
+      },
+      {
+        "core_hex": "306172696ec3a961",
+        "raw_hex": "306172696ec3a96173",
+        "priority_hex": "005423ab9e02ab56"
+      },
+      {
+        "core_hex": "2e617269c4876e61",
+        "raw_hex": "2e617269c4876e6173",
+        "priority_hex": "0054402d8e678d59"
+      },
+      {
+        "core_hex": "612d6172696e61",
+        "raw_hex": "612d6172696e6173",
+        "priority_hex": "005485aa11269ce9"
+      }
+    ]
+  },
+  "stderr": "",
+  "memory": {
+    "observed_peak_working_set_bytes": 8458240,
+    "observed_peak_private_bytes": 724992,
+    "samples": 2
+  },
+  "memory_note": "10ms polling of OS lifetime peak working set; observations can miss the final interval and are lower bounds.",
+  "case": {
+    "case_id": "L7-T6-323160",
+    "core_length": 7,
+    "target_length": 6,
+    "target_id": 323160,
+    "target": "carina",
+    "alphabet": {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-benchmark-001\\inputs\\L7\\alphabet.txt",
+      "sha256": "26caf5991891149e240c775122b55f2f6a2342f909e43e2191bc7d483fcb6df0"
+    },
+    "sample_seed": 2096443361
+  },
+  "generator_sha256": "031f6ba076d0c7c009965bcaabfb4a03d21bd8b537d2552e9d764566a7a69f4f",
+  "created_utc": "2026-12-02T06:10:34.241686+00:00"
+}

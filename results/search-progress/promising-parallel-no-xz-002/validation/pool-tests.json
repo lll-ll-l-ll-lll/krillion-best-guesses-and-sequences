@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "status": "passed",
+  "recorded_utc": "2026-12-02T19:01:01.998767+00:00",
+  "command": [
+    "python",
+    "scripts/test_persistent_deepcut_pool.py"
+  ],
+  "tests_run": 7,
+  "failures": 0,
+  "errors": 0,
+  "exit_code": 0,
+  "elapsed_seconds": 10.473419500049204,
+  "stdout": "",
+  "stderr": "test_context_exception_cleanup_and_idempotent_close (__main__.PersistentPoolTests.test_context_exception_cleanup_and_idempotent_close) ... ok\ntest_dead_worker_discards_call_and_cleans_other_native_children (__main__.PersistentPoolTests.test_dead_worker_discards_call_and_cleans_other_native_children) ... ok\ntest_identity_mismatch_rejects_startup_and_cleans_workers (__main__.PersistentPoolTests.test_identity_mismatch_rejects_startup_and_cleans_workers) ... ok\ntest_inactivity_timeout_discards_call_and_kills_real_native_child (__main__.PersistentPoolTests.test_inactivity_timeout_discards_call_and_kills_real_native_child) ... ok\ntest_memory_guard_and_invalid_inputs_do_not_dispatch (__main__.PersistentPoolTests.test_memory_guard_and_invalid_inputs_do_not_dispatch) ... ok\ntest_real_native_one_vs_three_order_duplicates_and_reuse (__main__.PersistentPoolTests.test_real_native_one_vs_three_order_duplicates_and_reuse) ... ok\ntest_startup_timeout_kills_even_unreported_native_child (__main__.PersistentPoolTests.test_startup_timeout_kills_even_unreported_native_child) ... ok\n\n----------------------------------------------------------------------\nRan 7 tests in 10.126s\n\nOK\n",
+  "bindings": {
+    "pool": {
+      "path": "original-workspace\\scripts\\persistent_deepcut_pool.py",
+      "sha256": "dfae3c4264895ab118b68433331f3b0a9c28d765e0d9d7dc17974537ece3483e"
+    },
+    "tests": {
+      "path": "original-workspace\\scripts\\test_persistent_deepcut_pool.py",
+      "sha256": "2a606ab8a6d3af4248949b481fbb47d2016e203d0cf6a81b54cbae6bd14336aa"
+    },
+    "native": {
+      "path": "original-workspace\\scripts\\global_deepcut_scorer.exe",
+      "sha256": "708475bc6461095f2d84c22c0498d90eabaf295eee546da3f5f94988784ae301"
+    }
+  },
+  "source_state": "All seven tests rerun against the final pinned pool source, after the defensive startup CPU-baseline fix. Hashes unchanged before and after the run.",
+  "scope": [
+    "real native one-versus-three worker equality, ordered duplicate inputs and PID reuse across two calls",
+    "dead Python worker fails whole call and cleans all owned native children",
+    "hung Python worker inactivity timeout and native cleanup",
+    "startup identity mismatch after native ownership fails and cleans workers",
+    "available-memory guard and invalid inputs dispatch no queries",
+    "context exception cleanup and idempotent close",
+    "startup timeout kills native child even before it announces its PID"
+  ],
+  "limitations": [
+    "Uses a tiny immutable fixture; this receipt does not independently score production candidates or prove search optimality."
+  ]
+}

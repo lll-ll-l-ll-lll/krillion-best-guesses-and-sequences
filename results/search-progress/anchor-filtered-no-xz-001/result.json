@@ -1,0 +1,1287 @@
+{
+  "format": "anchor-filtered-no-xz-report-v1",
+  "created_utc": "2026-12-02T18:02:23.457515+00:00",
+  "status": "audited_bounded_pilot_complete_whole_optimization_unresolved",
+  "source_sha256": "9ae71de46997b48b8c1617f91b6a73e6254cdd63624c0cd5924df9a4f8b92557",
+  "index_identity": "3f8bd879194f6aea957956cf9c77e9d32aa50a54ff01468d37e63ac6d4e1b6fa",
+  "model_version": "global-deepcut-full-damerau-max8-v1",
+  "profile": "compact_without_x_or_z",
+  "objective": "Best single guess without x or z, counting distinct historical Deep-cut prompt matches.",
+  "prompt_count": 993,
+  "raw_character_cap": 8,
+  "excluded_final_characters": "xz",
+  "answers_and_intermediate_edit_paths_keep_xz": true,
+  "best_verified_single": {
+    "raw": "maras",
+    "coverage": 154,
+    "denominator": 993
+  },
+  "whole_domain_complete": false,
+  "whole_domain_optimality_proven": false,
+  "new_global_upper_bound": null,
+  "inherited_upper_bound": {
+    "value": 758,
+    "evidence": {
+      "path": "original-workspace\\outputs\\global-search-max8\\single-proof-2026-12-02\\result.json",
+      "sha256": "562806e3ab67400c52f427c81a34291f0f376b233a8c8646576704be3362b932"
+    },
+    "scope": "Earlier bound for the larger unrestricted compact universe remains valid for this subset; this pilot did not tighten it."
+  },
+  "catalog": {
+    "total_anchor_length_pairs": 116350,
+    "selection_prompts_per_length": 839,
+    "excluded_prompts_per_length": 154,
+    "domains": [
+      {
+        "core_length": 7,
+        "anchor_target_count": 52639
+      },
+      {
+        "core_length": 8,
+        "anchor_target_count": 63711
+      }
+    ],
+    "completeness_argument": "Any guess covering at least155 of993 prompts must hit at least one of any selected839 banks. All eligible guesses within two edits of their targets therefore contain every possible improvement. The full global alphabet and all993 scoring banks are retained."
+  },
+  "count_only_measurements": {
+    "anchors": 20,
+    "completed_neighborhood_counts": 20,
+    "summed_survivors_before_cross_anchor_deduplication": 1324524,
+    "native_generation_seconds_sum": 3.6887711000000003,
+    "process_wall_seconds_sum": 3.9585952997440472,
+    "peak_generator_working_set_bytes": 12210176,
+    "scope": "Complete within each of20 fixed anchor neighborhoods after no-x/no-z and certified positional filtering. No full survivor list is saved or globally scored by count-only measurements. Counts may overlap across anchors."
+  },
+  "scored_stream": {
+    "chunks": 40,
+    "survivor_score_visits": 4606,
+    "fresh_global_scores": 4593,
+    "reused_score_visits": 13,
+    "cache_kinds": {
+      "computed": 4593,
+      "survivor_core_and_budget": 13
+    },
+    "controller_complete_anchors": 4,
+    "controller_complete_anchor_ids": [
+      "L7-T9-657592",
+      "L7-T9-908601",
+      "L8-T10-2138994",
+      "L8-T10-732685"
+    ],
+    "scoring_seconds": 38.201309400144964,
+    "observed_score_visits_per_scoring_second": 120.57178333218393,
+    "native_generation_seconds_sum": 0.176094,
+    "generator_process_wall_seconds_sum": 0.6905720001086593,
+    "run_elapsed_seconds_sum": 39.65648050000891,
+    "run_elapsed_seconds": [
+      17.858153700013645,
+      21.798326799995266
+    ],
+    "cache_startup_seconds_sum_separate": 1.5842872000066563,
+    "peak_generator_working_set_bytes": 4599808,
+    "scope": "Every emitted survivor in committed chunks was globally scored or identity-matched cache reused before cursor advancement. Repeated visits are counted, and the baseline initialization lookup is excluded. Run timers exclude cache startup and all audit/implementation time."
+  },
+  "triangle_bound_census": {
+    "evidence": {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\triangle-bounds.json",
+      "sha256": "d30b82d4dae783b15cfdedf1af26c614eb20e681d66edec70710fcad0dbe3072"
+    },
+    "anchors": 20,
+    "whole_balls_closed_against_154": 8,
+    "closed_case_ids": [
+      "L7-T8-962970",
+      "L7-T8-257208",
+      "L7-T9-657592",
+      "L7-T9-908601",
+      "L8-T9-1651493",
+      "L8-T9-1870342",
+      "L8-T10-2138994",
+      "L8-T10-732685"
+    ],
+    "remaining_balls": 12,
+    "summed_survivors_in_closed_balls": 13681,
+    "summed_survivors_in_unclosed_balls": 1310843,
+    "seconds": 14.10192280006595,
+    "scope": "Separate whole-ball coverage certificates; they are not applied to the controller state in this report. A bound above154 is not a feasible guess score and does not close the ball."
+  },
+  "disjoint_ball_packing": {
+    "all_twenty_anchors": {
+      "method": "Per core length, descending complete survivor count then case_id; retain an anchor only if its unrestricted Damerau distance from every retained anchor exceeds four.",
+      "selected_cases": [
+        {
+          "case_id": "L7-T6-323160",
+          "core_length": 7,
+          "target": "carina",
+          "survivor_count": 121179
+        },
+        {
+          "case_id": "L7-T7-1660491",
+          "core_length": 7,
+          "target": "redbelt",
+          "survivor_count": 73637
+        },
+        {
+          "case_id": "L7-T7-397320",
+          "core_length": 7,
+          "target": "chuvash",
+          "survivor_count": 73637
+        },
+        {
+          "case_id": "L7-T5-1622349",
+          "core_length": 7,
+          "target": "putty",
+          "survivor_count": 70179
+        },
+        {
+          "case_id": "L7-T5-1627739",
+          "core_length": 7,
+          "target": "qolqa",
+          "survivor_count": 70179
+        },
+        {
+          "case_id": "L7-T8-257208",
+          "core_length": 7,
+          "target": "bon-d\u014dr\u014d",
+          "survivor_count": 2857
+        },
+        {
+          "case_id": "L7-T8-962970",
+          "core_length": 7,
+          "target": "j.b.hunt",
+          "survivor_count": 2856
+        },
+        {
+          "case_id": "L7-T9-657592",
+          "core_length": 7,
+          "target": "evil-evil",
+          "survivor_count": 36
+        },
+        {
+          "case_id": "L7-T9-908601",
+          "core_length": 7,
+          "target": "i/oshield",
+          "survivor_count": 8
+        },
+        {
+          "case_id": "L8-T7-1120702",
+          "core_length": 8,
+          "target": "lakeice",
+          "survivor_count": 204024
+        },
+        {
+          "case_id": "L8-T7-1581973",
+          "core_length": 8,
+          "target": "pop-pop",
+          "survivor_count": 204024
+        },
+        {
+          "case_id": "L8-T8-1788713",
+          "core_length": 8,
+          "target": "sevraita",
+          "survivor_count": 121261
+        },
+        {
+          "case_id": "L8-T8-1141137",
+          "core_length": 8,
+          "target": "lawmoose",
+          "survivor_count": 119599
+        },
+        {
+          "case_id": "L8-T6-1428994",
+          "core_length": 8,
+          "target": "noibat",
+          "survivor_count": 115874
+        },
+        {
+          "case_id": "L8-T6-676707",
+          "core_length": 8,
+          "target": "fdspet",
+          "survivor_count": 115874
+        },
+        {
+          "case_id": "L8-T9-1651493",
+          "core_length": 8,
+          "target": "raulvarga",
+          "survivor_count": 4154
+        },
+        {
+          "case_id": "L8-T9-1870342",
+          "core_length": 8,
+          "target": "splitgill",
+          "survivor_count": 3688
+        },
+        {
+          "case_id": "L8-T10-732685",
+          "core_length": 8,
+          "target": "gabimartin",
+          "survivor_count": 45
+        },
+        {
+          "case_id": "L8-T10-2138994",
+          "core_length": 8,
+          "target": "whiteapple",
+          "survivor_count": 37
+        }
+      ],
+      "pairwise_distance_checks": [
+        {
+          "case_a": "L7-T6-323160",
+          "case_b": "L7-T7-1660491",
+          "core_length": 7,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L7-T6-323160",
+          "case_b": "L7-T7-397320",
+          "core_length": 7,
+          "anchor_distance": 6
+        },
+        {
+          "case_a": "L7-T7-1660491",
+          "case_b": "L7-T7-397320",
+          "core_length": 7,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L7-T6-323160",
+          "case_b": "L7-T5-1622349",
+          "core_length": 7,
+          "anchor_distance": 6
+        },
+        {
+          "case_a": "L7-T7-1660491",
+          "case_b": "L7-T5-1622349",
+          "core_length": 7,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L7-T7-397320",
+          "case_b": "L7-T5-1622349",
+          "core_length": 7,
+          "anchor_distance": 6
+        },
+        {
+          "case_a": "L7-T6-323160",
+          "case_b": "L7-T5-1627739",
+          "core_length": 7,
+          "anchor_distance": 5
+        },
+        {
+          "case_a": "L7-T7-1660491",
+          "case_b": "L7-T5-1627739",
+          "core_length": 7,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L7-T7-397320",
+          "case_b": "L7-T5-1627739",
+          "core_length": 7,
+          "anchor_distance": 6
+        },
+        {
+          "case_a": "L7-T5-1622349",
+          "case_b": "L7-T5-1627739",
+          "core_length": 7,
+          "anchor_distance": 5
+        },
+        {
+          "case_a": "L7-T6-323160",
+          "case_b": "L7-T8-257208",
+          "core_length": 7,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L7-T7-1660491",
+          "case_b": "L7-T8-257208",
+          "core_length": 7,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L7-T7-397320",
+          "case_b": "L7-T8-257208",
+          "core_length": 7,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L7-T5-1622349",
+          "case_b": "L7-T8-257208",
+          "core_length": 7,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L7-T5-1627739",
+          "case_b": "L7-T8-257208",
+          "core_length": 7,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L7-T6-323160",
+          "case_b": "L7-T8-962970",
+          "core_length": 7,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L7-T7-1660491",
+          "case_b": "L7-T8-962970",
+          "core_length": 7,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L7-T7-397320",
+          "case_b": "L7-T8-962970",
+          "core_length": 7,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L7-T5-1622349",
+          "case_b": "L7-T8-962970",
+          "core_length": 7,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L7-T5-1627739",
+          "case_b": "L7-T8-962970",
+          "core_length": 7,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L7-T8-257208",
+          "case_b": "L7-T8-962970",
+          "core_length": 7,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L7-T6-323160",
+          "case_b": "L7-T9-657592",
+          "core_length": 7,
+          "anchor_distance": 9
+        },
+        {
+          "case_a": "L7-T7-1660491",
+          "case_b": "L7-T9-657592",
+          "core_length": 7,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L7-T7-397320",
+          "case_b": "L7-T9-657592",
+          "core_length": 7,
+          "anchor_distance": 9
+        },
+        {
+          "case_a": "L7-T5-1622349",
+          "case_b": "L7-T9-657592",
+          "core_length": 7,
+          "anchor_distance": 9
+        },
+        {
+          "case_a": "L7-T5-1627739",
+          "case_b": "L7-T9-657592",
+          "core_length": 7,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L7-T8-257208",
+          "case_b": "L7-T9-657592",
+          "core_length": 7,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L7-T8-962970",
+          "case_b": "L7-T9-657592",
+          "core_length": 7,
+          "anchor_distance": 9
+        },
+        {
+          "case_a": "L7-T6-323160",
+          "case_b": "L7-T9-908601",
+          "core_length": 7,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L7-T7-1660491",
+          "case_b": "L7-T9-908601",
+          "core_length": 7,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L7-T7-397320",
+          "case_b": "L7-T9-908601",
+          "core_length": 7,
+          "anchor_distance": 9
+        },
+        {
+          "case_a": "L7-T5-1622349",
+          "case_b": "L7-T9-908601",
+          "core_length": 7,
+          "anchor_distance": 9
+        },
+        {
+          "case_a": "L7-T5-1627739",
+          "case_b": "L7-T9-908601",
+          "core_length": 7,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L7-T8-257208",
+          "case_b": "L7-T9-908601",
+          "core_length": 7,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L7-T8-962970",
+          "case_b": "L7-T9-908601",
+          "core_length": 7,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L7-T9-657592",
+          "case_b": "L7-T9-908601",
+          "core_length": 7,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L8-T7-1120702",
+          "case_b": "L8-T7-1581973",
+          "core_length": 8,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L8-T7-1120702",
+          "case_b": "L8-T8-1788713",
+          "core_length": 8,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L8-T7-1581973",
+          "case_b": "L8-T8-1788713",
+          "core_length": 8,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L8-T7-1120702",
+          "case_b": "L8-T8-1141137",
+          "core_length": 8,
+          "anchor_distance": 5
+        },
+        {
+          "case_a": "L8-T7-1581973",
+          "case_b": "L8-T8-1141137",
+          "core_length": 8,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L8-T8-1788713",
+          "case_b": "L8-T8-1141137",
+          "core_length": 8,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L8-T7-1120702",
+          "case_b": "L8-T6-1428994",
+          "core_length": 8,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L8-T7-1581973",
+          "case_b": "L8-T6-1428994",
+          "core_length": 8,
+          "anchor_distance": 6
+        },
+        {
+          "case_a": "L8-T8-1788713",
+          "case_b": "L8-T6-1428994",
+          "core_length": 8,
+          "anchor_distance": 6
+        },
+        {
+          "case_a": "L8-T8-1141137",
+          "case_b": "L8-T6-1428994",
+          "core_length": 8,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L8-T7-1120702",
+          "case_b": "L8-T6-676707",
+          "core_length": 8,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L8-T7-1581973",
+          "case_b": "L8-T6-676707",
+          "core_length": 8,
+          "anchor_distance": 6
+        },
+        {
+          "case_a": "L8-T8-1788713",
+          "case_b": "L8-T6-676707",
+          "core_length": 8,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L8-T8-1141137",
+          "case_b": "L8-T6-676707",
+          "core_length": 8,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L8-T6-1428994",
+          "case_b": "L8-T6-676707",
+          "core_length": 8,
+          "anchor_distance": 5
+        },
+        {
+          "case_a": "L8-T7-1120702",
+          "case_b": "L8-T9-1651493",
+          "core_length": 8,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L8-T7-1581973",
+          "case_b": "L8-T9-1651493",
+          "core_length": 8,
+          "anchor_distance": 9
+        },
+        {
+          "case_a": "L8-T8-1788713",
+          "case_b": "L8-T9-1651493",
+          "core_length": 8,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L8-T8-1141137",
+          "case_b": "L8-T9-1651493",
+          "core_length": 8,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L8-T6-1428994",
+          "case_b": "L8-T9-1651493",
+          "core_length": 8,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L8-T6-676707",
+          "case_b": "L8-T9-1651493",
+          "core_length": 8,
+          "anchor_distance": 9
+        },
+        {
+          "case_a": "L8-T7-1120702",
+          "case_b": "L8-T9-1870342",
+          "core_length": 8,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L8-T7-1581973",
+          "case_b": "L8-T9-1870342",
+          "core_length": 8,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L8-T8-1788713",
+          "case_b": "L8-T9-1870342",
+          "core_length": 8,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L8-T8-1141137",
+          "case_b": "L8-T9-1870342",
+          "core_length": 8,
+          "anchor_distance": 9
+        },
+        {
+          "case_a": "L8-T6-1428994",
+          "case_b": "L8-T9-1870342",
+          "core_length": 8,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L8-T6-676707",
+          "case_b": "L8-T9-1870342",
+          "core_length": 8,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L8-T9-1651493",
+          "case_b": "L8-T9-1870342",
+          "core_length": 8,
+          "anchor_distance": 9
+        },
+        {
+          "case_a": "L8-T7-1120702",
+          "case_b": "L8-T10-732685",
+          "core_length": 8,
+          "anchor_distance": 9
+        },
+        {
+          "case_a": "L8-T7-1581973",
+          "case_b": "L8-T10-732685",
+          "core_length": 8,
+          "anchor_distance": 10
+        },
+        {
+          "case_a": "L8-T8-1788713",
+          "case_b": "L8-T10-732685",
+          "core_length": 8,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L8-T8-1141137",
+          "case_b": "L8-T10-732685",
+          "core_length": 8,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L8-T6-1428994",
+          "case_b": "L8-T10-732685",
+          "core_length": 8,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L8-T6-676707",
+          "case_b": "L8-T10-732685",
+          "core_length": 8,
+          "anchor_distance": 9
+        },
+        {
+          "case_a": "L8-T9-1651493",
+          "case_b": "L8-T10-732685",
+          "core_length": 8,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L8-T9-1870342",
+          "case_b": "L8-T10-732685",
+          "core_length": 8,
+          "anchor_distance": 9
+        },
+        {
+          "case_a": "L8-T7-1120702",
+          "case_b": "L8-T10-2138994",
+          "core_length": 8,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L8-T7-1581973",
+          "case_b": "L8-T10-2138994",
+          "core_length": 8,
+          "anchor_distance": 9
+        },
+        {
+          "case_a": "L8-T8-1788713",
+          "case_b": "L8-T10-2138994",
+          "core_length": 8,
+          "anchor_distance": 9
+        },
+        {
+          "case_a": "L8-T8-1141137",
+          "case_b": "L8-T10-2138994",
+          "core_length": 8,
+          "anchor_distance": 9
+        },
+        {
+          "case_a": "L8-T6-1428994",
+          "case_b": "L8-T10-2138994",
+          "core_length": 8,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L8-T6-676707",
+          "case_b": "L8-T10-2138994",
+          "core_length": 8,
+          "anchor_distance": 9
+        },
+        {
+          "case_a": "L8-T9-1651493",
+          "case_b": "L8-T10-2138994",
+          "core_length": 8,
+          "anchor_distance": 9
+        },
+        {
+          "case_a": "L8-T9-1870342",
+          "case_b": "L8-T10-2138994",
+          "core_length": 8,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L8-T10-732685",
+          "case_b": "L8-T10-2138994",
+          "core_length": 8,
+          "anchor_distance": 9
+        }
+      ],
+      "distinct_surviving_core_lower_bound": 1303148,
+      "proof": "Radius-two balls around anchors more than four edits apart are disjoint by the triangle inequality. Filtering preserves disjointness. Cores of lengths seven and eight are distinct; their canonical raw representatives also differ. Summing complete counts in this packing therefore lower-bounds unique surviving guesses in the stated benchmark cohort.",
+      "limitations": "Greedy packing need not maximize this lower bound. It is not a coverage-score bound, a whole-catalog workload estimate, or a runtime projection."
+    },
+    "triangle_unclosed_anchors_only": {
+      "method": "Per core length, descending complete survivor count then case_id; retain an anchor only if its unrestricted Damerau distance from every retained anchor exceeds four.",
+      "selected_cases": [
+        {
+          "case_id": "L7-T6-323160",
+          "core_length": 7,
+          "target": "carina",
+          "survivor_count": 121179
+        },
+        {
+          "case_id": "L7-T7-1660491",
+          "core_length": 7,
+          "target": "redbelt",
+          "survivor_count": 73637
+        },
+        {
+          "case_id": "L7-T7-397320",
+          "core_length": 7,
+          "target": "chuvash",
+          "survivor_count": 73637
+        },
+        {
+          "case_id": "L7-T5-1622349",
+          "core_length": 7,
+          "target": "putty",
+          "survivor_count": 70179
+        },
+        {
+          "case_id": "L7-T5-1627739",
+          "core_length": 7,
+          "target": "qolqa",
+          "survivor_count": 70179
+        },
+        {
+          "case_id": "L8-T7-1120702",
+          "core_length": 8,
+          "target": "lakeice",
+          "survivor_count": 204024
+        },
+        {
+          "case_id": "L8-T7-1581973",
+          "core_length": 8,
+          "target": "pop-pop",
+          "survivor_count": 204024
+        },
+        {
+          "case_id": "L8-T8-1788713",
+          "core_length": 8,
+          "target": "sevraita",
+          "survivor_count": 121261
+        },
+        {
+          "case_id": "L8-T8-1141137",
+          "core_length": 8,
+          "target": "lawmoose",
+          "survivor_count": 119599
+        },
+        {
+          "case_id": "L8-T6-1428994",
+          "core_length": 8,
+          "target": "noibat",
+          "survivor_count": 115874
+        },
+        {
+          "case_id": "L8-T6-676707",
+          "core_length": 8,
+          "target": "fdspet",
+          "survivor_count": 115874
+        }
+      ],
+      "pairwise_distance_checks": [
+        {
+          "case_a": "L7-T6-323160",
+          "case_b": "L7-T7-1660491",
+          "core_length": 7,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L7-T6-323160",
+          "case_b": "L7-T7-397320",
+          "core_length": 7,
+          "anchor_distance": 6
+        },
+        {
+          "case_a": "L7-T7-1660491",
+          "case_b": "L7-T7-397320",
+          "core_length": 7,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L7-T6-323160",
+          "case_b": "L7-T5-1622349",
+          "core_length": 7,
+          "anchor_distance": 6
+        },
+        {
+          "case_a": "L7-T7-1660491",
+          "case_b": "L7-T5-1622349",
+          "core_length": 7,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L7-T7-397320",
+          "case_b": "L7-T5-1622349",
+          "core_length": 7,
+          "anchor_distance": 6
+        },
+        {
+          "case_a": "L7-T6-323160",
+          "case_b": "L7-T5-1627739",
+          "core_length": 7,
+          "anchor_distance": 5
+        },
+        {
+          "case_a": "L7-T7-1660491",
+          "case_b": "L7-T5-1627739",
+          "core_length": 7,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L7-T7-397320",
+          "case_b": "L7-T5-1627739",
+          "core_length": 7,
+          "anchor_distance": 6
+        },
+        {
+          "case_a": "L7-T5-1622349",
+          "case_b": "L7-T5-1627739",
+          "core_length": 7,
+          "anchor_distance": 5
+        },
+        {
+          "case_a": "L8-T7-1120702",
+          "case_b": "L8-T7-1581973",
+          "core_length": 8,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L8-T7-1120702",
+          "case_b": "L8-T8-1788713",
+          "core_length": 8,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L8-T7-1581973",
+          "case_b": "L8-T8-1788713",
+          "core_length": 8,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L8-T7-1120702",
+          "case_b": "L8-T8-1141137",
+          "core_length": 8,
+          "anchor_distance": 5
+        },
+        {
+          "case_a": "L8-T7-1581973",
+          "case_b": "L8-T8-1141137",
+          "core_length": 8,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L8-T8-1788713",
+          "case_b": "L8-T8-1141137",
+          "core_length": 8,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L8-T7-1120702",
+          "case_b": "L8-T6-1428994",
+          "core_length": 8,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L8-T7-1581973",
+          "case_b": "L8-T6-1428994",
+          "core_length": 8,
+          "anchor_distance": 6
+        },
+        {
+          "case_a": "L8-T8-1788713",
+          "case_b": "L8-T6-1428994",
+          "core_length": 8,
+          "anchor_distance": 6
+        },
+        {
+          "case_a": "L8-T8-1141137",
+          "case_b": "L8-T6-1428994",
+          "core_length": 8,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L8-T7-1120702",
+          "case_b": "L8-T6-676707",
+          "core_length": 8,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L8-T7-1581973",
+          "case_b": "L8-T6-676707",
+          "core_length": 8,
+          "anchor_distance": 6
+        },
+        {
+          "case_a": "L8-T8-1788713",
+          "case_b": "L8-T6-676707",
+          "core_length": 8,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L8-T8-1141137",
+          "case_b": "L8-T6-676707",
+          "core_length": 8,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L8-T6-1428994",
+          "case_b": "L8-T6-676707",
+          "core_length": 8,
+          "anchor_distance": 5
+        }
+      ],
+      "distinct_surviving_core_lower_bound": 1289467,
+      "proof": "Radius-two balls around anchors more than four edits apart are disjoint by the triangle inequality. Filtering preserves disjointness. Cores of lengths seven and eight are distinct; their canonical raw representatives also differ. Summing complete counts in this packing therefore lower-bounds unique surviving guesses in the stated benchmark cohort.",
+      "limitations": "Greedy packing need not maximize this lower bound. It is not a coverage-score bound, a whole-catalog workload estimate, or a runtime projection."
+    },
+    "distance_implementation": {
+      "package": "rapidfuzz",
+      "version": "3.14.5",
+      "function": "distance.DamerauLevenshtein.distance"
+    }
+  },
+  "cases": [
+    {
+      "case_id": "L7-T5-1622349",
+      "core_length": 7,
+      "target_id": 1622349,
+      "target": "putty",
+      "survivor_count": 70179,
+      "count_generation_complete": true,
+      "count_generation_seconds": 0.1933868,
+      "whole_ball_upper_bound": 626,
+      "triangle_closes_against_154": false,
+      "scored_cursor": 17902,
+      "controller_anchor_complete": false
+    },
+    {
+      "case_id": "L7-T5-1627739",
+      "core_length": 7,
+      "target_id": 1627739,
+      "target": "qolqa",
+      "survivor_count": 70179,
+      "count_generation_complete": true,
+      "count_generation_seconds": 0.1864258,
+      "whole_ball_upper_bound": 655,
+      "triangle_closes_against_154": false,
+      "scored_cursor": 17903,
+      "controller_anchor_complete": false
+    },
+    {
+      "case_id": "L7-T6-1752702",
+      "core_length": 7,
+      "target_id": 1752702,
+      "target": "sarazi",
+      "survivor_count": 21376,
+      "count_generation_complete": true,
+      "count_generation_seconds": 0.2321569,
+      "whole_ball_upper_bound": 675,
+      "triangle_closes_against_154": false,
+      "scored_cursor": 5289654,
+      "controller_anchor_complete": false
+    },
+    {
+      "case_id": "L7-T6-323160",
+      "core_length": 7,
+      "target_id": 323160,
+      "target": "carina",
+      "survivor_count": 121179,
+      "count_generation_complete": true,
+      "count_generation_seconds": 0.3604199,
+      "whole_ball_upper_bound": 735,
+      "triangle_closes_against_154": false,
+      "scored_cursor": 17905,
+      "controller_anchor_complete": false
+    },
+    {
+      "case_id": "L7-T7-397320",
+      "core_length": 7,
+      "target_id": 397320,
+      "target": "chuvash",
+      "survivor_count": 73637,
+      "count_generation_complete": true,
+      "count_generation_seconds": 0.1794345,
+      "whole_ball_upper_bound": 377,
+      "triangle_closes_against_154": false,
+      "scored_cursor": 1797,
+      "controller_anchor_complete": false
+    },
+    {
+      "case_id": "L7-T7-1660491",
+      "core_length": 7,
+      "target_id": 1660491,
+      "target": "redbelt",
+      "survivor_count": 73637,
+      "count_generation_complete": true,
+      "count_generation_seconds": 0.1799057,
+      "whole_ball_upper_bound": 424,
+      "triangle_closes_against_154": false,
+      "scored_cursor": 1797,
+      "controller_anchor_complete": false
+    },
+    {
+      "case_id": "L7-T8-962970",
+      "core_length": 7,
+      "target_id": 962970,
+      "target": "j.b.hunt",
+      "survivor_count": 2856,
+      "count_generation_complete": true,
+      "count_generation_seconds": 0.0015652,
+      "whole_ball_upper_bound": 71,
+      "triangle_closes_against_154": true,
+      "scored_cursor": 1793,
+      "controller_anchor_complete": false
+    },
+    {
+      "case_id": "L7-T8-257208",
+      "core_length": 7,
+      "target_id": 257208,
+      "target": "bon-d\u014dr\u014d",
+      "survivor_count": 2857,
+      "count_generation_complete": true,
+      "count_generation_seconds": 0.00148,
+      "whole_ball_upper_bound": 119,
+      "triangle_closes_against_154": true,
+      "scored_cursor": 1793,
+      "controller_anchor_complete": false
+    },
+    {
+      "case_id": "L7-T9-657592",
+      "core_length": 7,
+      "target_id": 657592,
+      "target": "evil-evil",
+      "survivor_count": 36,
+      "count_generation_complete": true,
+      "count_generation_seconds": 8.4e-06,
+      "whole_ball_upper_bound": 52,
+      "triangle_closes_against_154": true,
+      "scored_cursor": 82,
+      "controller_anchor_complete": true
+    },
+    {
+      "case_id": "L7-T9-908601",
+      "core_length": 7,
+      "target_id": 908601,
+      "target": "i/oshield",
+      "survivor_count": 8,
+      "count_generation_complete": true,
+      "count_generation_seconds": 4.6e-06,
+      "whole_ball_upper_bound": 59,
+      "triangle_closes_against_154": true,
+      "scored_cursor": 82,
+      "controller_anchor_complete": true
+    },
+    {
+      "case_id": "L8-T6-676707",
+      "core_length": 8,
+      "target_id": 676707,
+      "target": "fdspet",
+      "survivor_count": 115874,
+      "count_generation_complete": true,
+      "count_generation_seconds": 0.3020838,
+      "whole_ball_upper_bound": 384,
+      "triangle_closes_against_154": false,
+      "scored_cursor": 20263,
+      "controller_anchor_complete": false
+    },
+    {
+      "case_id": "L8-T6-1428994",
+      "core_length": 8,
+      "target_id": 1428994,
+      "target": "noibat",
+      "survivor_count": 115874,
+      "count_generation_complete": true,
+      "count_generation_seconds": 0.307356,
+      "whole_ball_upper_bound": 521,
+      "triangle_closes_against_154": false,
+      "scored_cursor": 20263,
+      "controller_anchor_complete": false
+    },
+    {
+      "case_id": "L8-T7-1120702",
+      "core_length": 8,
+      "target_id": 1120702,
+      "target": "lakeice",
+      "survivor_count": 204024,
+      "count_generation_complete": true,
+      "count_generation_seconds": 0.5873869,
+      "whole_ball_upper_bound": 426,
+      "triangle_closes_against_154": false,
+      "scored_cursor": 20263,
+      "controller_anchor_complete": false
+    },
+    {
+      "case_id": "L8-T7-1581973",
+      "core_length": 8,
+      "target_id": 1581973,
+      "target": "pop-pop",
+      "survivor_count": 204024,
+      "count_generation_complete": true,
+      "count_generation_seconds": 0.5852948,
+      "whole_ball_upper_bound": 261,
+      "triangle_closes_against_154": false,
+      "scored_cursor": 20264,
+      "controller_anchor_complete": false
+    },
+    {
+      "case_id": "L8-T8-1788713",
+      "core_length": 8,
+      "target_id": 1788713,
+      "target": "sevraita",
+      "survivor_count": 121261,
+      "count_generation_complete": true,
+      "count_generation_seconds": 0.280902,
+      "whole_ball_upper_bound": 319,
+      "triangle_closes_against_154": false,
+      "scored_cursor": 1858,
+      "controller_anchor_complete": false
+    },
+    {
+      "case_id": "L8-T8-1141137",
+      "core_length": 8,
+      "target_id": 1141137,
+      "target": "lawmoose",
+      "survivor_count": 119599,
+      "count_generation_complete": true,
+      "count_generation_seconds": 0.2864805,
+      "whole_ball_upper_bound": 218,
+      "triangle_closes_against_154": false,
+      "scored_cursor": 1858,
+      "controller_anchor_complete": false
+    },
+    {
+      "case_id": "L8-T9-1651493",
+      "core_length": 8,
+      "target_id": 1651493,
+      "target": "raulvarga",
+      "survivor_count": 4154,
+      "count_generation_complete": true,
+      "count_generation_seconds": 0.002237,
+      "whole_ball_upper_bound": 121,
+      "triangle_closes_against_154": true,
+      "scored_cursor": 1855,
+      "controller_anchor_complete": false
+    },
+    {
+      "case_id": "L8-T9-1870342",
+      "core_length": 8,
+      "target_id": 1870342,
+      "target": "splitgill",
+      "survivor_count": 3688,
+      "count_generation_complete": true,
+      "count_generation_seconds": 0.002224,
+      "whole_ball_upper_bound": 118,
+      "triangle_closes_against_154": true,
+      "scored_cursor": 1855,
+      "controller_anchor_complete": false
+    },
+    {
+      "case_id": "L8-T10-2138994",
+      "core_length": 8,
+      "target_id": 2138994,
+      "target": "whiteapple",
+      "survivor_count": 37,
+      "count_generation_complete": true,
+      "count_generation_seconds": 9.2e-06,
+      "whole_ball_upper_bound": 116,
+      "triangle_closes_against_154": true,
+      "scored_cursor": 101,
+      "controller_anchor_complete": true
+    },
+    {
+      "case_id": "L8-T10-732685",
+      "core_length": 8,
+      "target_id": 732685,
+      "target": "gabimartin",
+      "survivor_count": 45,
+      "count_generation_complete": true,
+      "count_generation_seconds": 9.1e-06,
+      "whole_ball_upper_bound": 81,
+      "triangle_closes_against_154": true,
+      "scored_cursor": 101,
+      "controller_anchor_complete": true
+    }
+  ],
+  "storage_and_memory": {
+    "survivor_cache_bytes": 1286144,
+    "survivor_cache_retained_rows": 4593,
+    "survivor_cache_main_file_limit_bytes": 52428800,
+    "frozen_baseline_bytes": 14589952,
+    "cache_evicted_rows": 0,
+    "generated_variant_archive_saved": false,
+    "scope": "Native per-process peak working sets are measured, not simultaneous whole-pipeline RAM. The cache cap applies to the main survivor SQLite file; its temporary rollback journal and frozen baseline are separate."
+  },
+  "decision": {
+    "full_rollout_started": false,
+    "recommend_full_rollout_now": false,
+    "reason": "Filtered generation is fast, but complete global scoring remains the measured bottleneck. The pilot leaves substantial candidate volume after filters and does not establish a practical full-catalog runtime.",
+    "next_focus": "Reduce or amortize global scoring, or tighten whole-ball bounds, before scaling the exact controller."
+  },
+  "validation_scope": {
+    "exact_chunk_intervals_replayed": 40,
+    "score_rows_reconstructed_from_retained_cache": 4606,
+    "distinct_scored_inputs_reconstructed": 4593,
+    "independent_full_index_rescores": 65,
+    "full_index_rescore_scope": "64 deterministic saved witnesses plus the maras baseline; not all 4,593 fresh results.",
+    "complete_count_only_neighborhoods_repeated": 4,
+    "count_only_scope": "All20 records checked for identity/schema/completion; four complete native count-only runs independently repeated.",
+    "triangle_unions_independently_recomputed": 20
+  },
+  "limitations": [
+    "The20 fixed anchors are a benchmark design, not a representative sample for whole-catalog runtime projection.",
+    "Per-anchor survivor totals can double-count guesses; the disjoint packing is a separate rigorous lower bound within this cohort.",
+    "Neither benchmark anchor counts nor cursor counts are percentages of the work required to prove optimality.",
+    "Exact scores mean potential historical Deep-cut matches under the chosen model, not observed live-game correction selection."
+  ],
+  "evidence": {
+    "plan": {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\plan.json",
+      "sha256": "c7a4a17777588a84d34430e9362175dfa210c7aac1ce75b8db5df3acc8577a13"
+    },
+    "state": {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\state.json",
+      "sha256": "073a3282f295fccca7894e605224313a7aca606ea9961ac2261536f4d3dc9546"
+    },
+    "count_summary": {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\counts-summary.json",
+      "sha256": "cd54cc72b7fb48be5871a495e78cb11101d3ae0e0c06e696520569d103766dd4"
+    },
+    "runs": [
+      {
+        "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\runs\\1796234124351857200.json",
+        "sha256": "77ca6282e57e1e82b866eff7c2701544ec46a30afd1e0f84fe768b0ce91d7e61"
+      },
+      {
+        "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\runs\\1796234253697027400.json",
+        "sha256": "825c56059427fe7dba92e9a8f6255fde256f0ede3f1383c5edf38b0c3c7839dc"
+      }
+    ],
+    "production_audit": {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\validation\\production-independent.json",
+      "sha256": "883c4c839d9d2cf7a60cf06b63a9fe31790fe75ecafe3618bdfaefa7d9d38cdb"
+    },
+    "audited_state_snapshot": {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\validation\\production-independent.state.json",
+      "sha256": "073a3282f295fccca7894e605224313a7aca606ea9961ac2261536f4d3dc9546"
+    },
+    "native_fixture_audit": {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\validation\\stream-independent.json",
+      "sha256": "b1c819e2b1b3c66d7ef32ffc71c90979207a5733481b7d28b42a218062835f37"
+    },
+    "controller_cache_tests": {
+      "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\validation\\controller-cache-tests.json",
+      "sha256": "c146213552bc7e3be31c8cd0572db47cb9f4dce2a9239b57f725e188d73768d2"
+    },
+    "report_implementation": {
+      "path": "original-workspace\\scripts\\report_anchor_filtered_search.py",
+      "sha256": "51ff63d4d143fa5c3a4cda3e504e2c5c1c1ba940df5306b9b0f7bb676a2be0d7"
+    }
+  }
+}

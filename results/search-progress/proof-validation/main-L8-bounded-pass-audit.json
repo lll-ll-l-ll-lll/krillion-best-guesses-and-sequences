@@ -1,0 +1,128 @@
+{
+  "status": "passed",
+  "mathematical_controls": "Previously passed; not rerun for this source/checkpoint/design audit.",
+  "main_state_audit": {
+    "status": "passed",
+    "snapshot_path": "original-workspace\\outputs\\global-search-max8\\validation\\L8-resume-state-cb0f1e0c7b879fce.json",
+    "snapshot_sha256": "cb0f1e0c7b879fce37507b25139d6e162b8fe69b981fcd6e6678155de3a5075f",
+    "core_length": 8,
+    "source_sha256": "9ae71de46997b48b8c1617f91b6a73e6254cdd63624c0cd5924df9a4f8b92557",
+    "index_identity": "3f8bd879194f6aea957956cf9c77e9d32aa50a54ff01468d37e63ac6d4e1b6fa",
+    "model_version": "global-deepcut-full-damerau-max8-v1",
+    "rules": {
+      "normalization": "Apply once: strip outer whitespace, lowercase, remove leading whole-word the followed by whitespace, remove all whitespace, remove one final s.",
+      "distance": "Unrestricted Damerau-Levenshtein, unit insertion/deletion/substitution/adjacent transposition, including mixed edits.",
+      "allowance": "Raw Unicode codepoints: lengths1-4=>0,5-7=>1,8=>2.",
+      "raw_length_limit": 8,
+      "target_tier": "deepcut",
+      "source": "official only",
+      "coverage": "Count a prompt once if any indexed Deep-cut target matches.",
+      "compact": "Raw input is lowercase and contains no whitespace.",
+      "ideal_normalization": "Allow case, The and whitespace; ignored characters count toward raw length. Padding behavior is conditional, not live verified.",
+      "aliases": "No inferred aliases.",
+      "index_scope": "All normalized Deep-cut targets, with no target-length truncation. This preserves Unicode lowercase expansions."
+    },
+    "native_sha256": "5ee8e9c529a12bb77d4d694c5443e7c43ec3869844cb31af747eb6f5dbcfc26f",
+    "weights_sha256": "10a4043d6255cf9dc5033db3097530309d08fe38e38ce3205a1c3c54c2a71d26",
+    "verified_global_weighted_incumbent": 79,
+    "verified_global_raw": "maras",
+    "verified_global_unweighted_coverage": 154,
+    "certified_weighted_upper_bound": 830,
+    "ignored_prompt_count": 75,
+    "converted_unweighted_upper_bound": 905,
+    "complete": false,
+    "pending_regions": 856,
+    "transitions_independently_replayed": [
+      {
+        "kind": "bound_migration",
+        "frontier_before": 1,
+        "frontier_after": 1,
+        "bounds_version": "896a97abe321ec7f57450a1103a6c4fadae6515f9590437281f8718e424d3452"
+      },
+      {
+        "kind": "bound_migration",
+        "frontier_before": 1,
+        "frontier_after": 1,
+        "bounds_version": "896a97abe321ec7f57450a1103a6c4fadae6515f9590437281f8718e424d3452"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 1,
+        "frontier_after": 196,
+        "bounds_version": "896a97abe321ec7f57450a1103a6c4fadae6515f9590437281f8718e424d3452"
+      },
+      {
+        "kind": "bound_migration",
+        "frontier_before": 196,
+        "frontier_after": 196,
+        "bounds_version": "896a97abe321ec7f57450a1103a6c4fadae6515f9590437281f8718e424d3452"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 196,
+        "frontier_after": 422,
+        "bounds_version": "896a97abe321ec7f57450a1103a6c4fadae6515f9590437281f8718e424d3452"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 422,
+        "frontier_after": 421,
+        "bounds_version": "896a97abe321ec7f57450a1103a6c4fadae6515f9590437281f8718e424d3452"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 421,
+        "frontier_after": 561,
+        "bounds_version": "896a97abe321ec7f57450a1103a6c4fadae6515f9590437281f8718e424d3452"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 561,
+        "frontier_after": 560,
+        "bounds_version": "896a97abe321ec7f57450a1103a6c4fadae6515f9590437281f8718e424d3452"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 560,
+        "frontier_after": 559,
+        "bounds_version": "896a97abe321ec7f57450a1103a6c4fadae6515f9590437281f8718e424d3452"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 559,
+        "frontier_after": 558,
+        "bounds_version": "896a97abe321ec7f57450a1103a6c4fadae6515f9590437281f8718e424d3452"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 558,
+        "frontier_after": 684,
+        "bounds_version": "896a97abe321ec7f57450a1103a6c4fadae6515f9590437281f8718e424d3452"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 684,
+        "frontier_after": 858,
+        "bounds_version": "896a97abe321ec7f57450a1103a6c4fadae6515f9590437281f8718e424d3452"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 858,
+        "frontier_after": 857,
+        "bounds_version": "896a97abe321ec7f57450a1103a6c4fadae6515f9590437281f8718e424d3452"
+      },
+      {
+        "kind": "native_job",
+        "frontier_before": 857,
+        "frontier_after": 856,
+        "bounds_version": "896a97abe321ec7f57450a1103a6c4fadae6515f9590437281f8718e424d3452"
+      }
+    ],
+    "new_distinct_witnesses_independently_scored": 0,
+    "scope": "Independent replay from the root through every imported native job, audited bound migration and prefix prune. Inherited parent bounds retained; partial/failed jobs retain unresolved regions. Only this fixed length is certified. Numerical conversion adds the independently verified ignored-prompt count before mixing weight systems.",
+    "elapsed_seconds": 0.2613411999773234
+  },
+  "created_utc": "2026-12-01T22:25:01.287411+00:00",
+  "validator_sha256": "70baa8ac596650f3c590026b791775dc9b3278c32fdbc9c8468e30bfd36cb562",
+  "elapsed_seconds": 0.2631132999667898
+}

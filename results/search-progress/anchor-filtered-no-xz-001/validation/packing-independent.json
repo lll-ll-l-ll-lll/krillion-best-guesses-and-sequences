@@ -1,0 +1,686 @@
+{
+  "status": "passed",
+  "created_utc": "2026-12-02T18:04:38.728304+00:00",
+  "result": {
+    "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\result.json",
+    "sha256": "bd67098f2f6970bd05a52acb67bdb0f69cd129dd63cd5c721011bf3761c4aa3a"
+  },
+  "production_audit": {
+    "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\validation\\production-independent.json",
+    "sha256": "883c4c839d9d2cf7a60cf06b63a9fe31790fe75ecafe3618bdfaefa7d9d38cdb"
+  },
+  "count_summary": {
+    "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\counts-summary.json",
+    "sha256": "cd54cc72b7fb48be5871a495e78cb11101d3ae0e0c06e696520569d103766dd4"
+  },
+  "triangle_receipt": {
+    "path": "original-workspace\\outputs\\global-search-max8\\anchor-filtered-no-xz-001\\triangle-bounds.json",
+    "sha256": "d30b82d4dae783b15cfdedf1af26c614eb20e681d66edec70710fcad0dbe3072"
+  },
+  "implementation": {
+    "path": "original-workspace\\scripts\\audit_anchor_packing.py",
+    "sha256": "0eaac4a0a5ae99e395b28d0f12c1cf605e22df6974292b3229d177ee085507fb"
+  },
+  "independent_distance_oracle": {
+    "path": "original-workspace\\scripts\\audit_single_threshold_search.py",
+    "sha256": "89b93cf9c591ddd73c18ba77ad588a8af95a16b28bdeb650160ccd3c38e5c541"
+  },
+  "packings": [
+    {
+      "cohort": "all_twenty_anchors",
+      "cohort_anchors": 20,
+      "selected_anchors": 19,
+      "independent_pair_distances": [
+        {
+          "case_a": "L7-T6-323160",
+          "case_b": "L7-T7-1660491",
+          "core_length": 7,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L7-T6-323160",
+          "case_b": "L7-T7-397320",
+          "core_length": 7,
+          "anchor_distance": 6
+        },
+        {
+          "case_a": "L7-T7-1660491",
+          "case_b": "L7-T7-397320",
+          "core_length": 7,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L7-T6-323160",
+          "case_b": "L7-T5-1622349",
+          "core_length": 7,
+          "anchor_distance": 6
+        },
+        {
+          "case_a": "L7-T7-1660491",
+          "case_b": "L7-T5-1622349",
+          "core_length": 7,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L7-T7-397320",
+          "case_b": "L7-T5-1622349",
+          "core_length": 7,
+          "anchor_distance": 6
+        },
+        {
+          "case_a": "L7-T6-323160",
+          "case_b": "L7-T5-1627739",
+          "core_length": 7,
+          "anchor_distance": 5
+        },
+        {
+          "case_a": "L7-T7-1660491",
+          "case_b": "L7-T5-1627739",
+          "core_length": 7,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L7-T7-397320",
+          "case_b": "L7-T5-1627739",
+          "core_length": 7,
+          "anchor_distance": 6
+        },
+        {
+          "case_a": "L7-T5-1622349",
+          "case_b": "L7-T5-1627739",
+          "core_length": 7,
+          "anchor_distance": 5
+        },
+        {
+          "case_a": "L7-T6-323160",
+          "case_b": "L7-T8-257208",
+          "core_length": 7,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L7-T7-1660491",
+          "case_b": "L7-T8-257208",
+          "core_length": 7,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L7-T7-397320",
+          "case_b": "L7-T8-257208",
+          "core_length": 7,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L7-T5-1622349",
+          "case_b": "L7-T8-257208",
+          "core_length": 7,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L7-T5-1627739",
+          "case_b": "L7-T8-257208",
+          "core_length": 7,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L7-T6-323160",
+          "case_b": "L7-T8-962970",
+          "core_length": 7,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L7-T7-1660491",
+          "case_b": "L7-T8-962970",
+          "core_length": 7,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L7-T7-397320",
+          "case_b": "L7-T8-962970",
+          "core_length": 7,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L7-T5-1622349",
+          "case_b": "L7-T8-962970",
+          "core_length": 7,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L7-T5-1627739",
+          "case_b": "L7-T8-962970",
+          "core_length": 7,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L7-T8-257208",
+          "case_b": "L7-T8-962970",
+          "core_length": 7,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L7-T6-323160",
+          "case_b": "L7-T9-657592",
+          "core_length": 7,
+          "anchor_distance": 9
+        },
+        {
+          "case_a": "L7-T7-1660491",
+          "case_b": "L7-T9-657592",
+          "core_length": 7,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L7-T7-397320",
+          "case_b": "L7-T9-657592",
+          "core_length": 7,
+          "anchor_distance": 9
+        },
+        {
+          "case_a": "L7-T5-1622349",
+          "case_b": "L7-T9-657592",
+          "core_length": 7,
+          "anchor_distance": 9
+        },
+        {
+          "case_a": "L7-T5-1627739",
+          "case_b": "L7-T9-657592",
+          "core_length": 7,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L7-T8-257208",
+          "case_b": "L7-T9-657592",
+          "core_length": 7,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L7-T8-962970",
+          "case_b": "L7-T9-657592",
+          "core_length": 7,
+          "anchor_distance": 9
+        },
+        {
+          "case_a": "L7-T6-323160",
+          "case_b": "L7-T9-908601",
+          "core_length": 7,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L7-T7-1660491",
+          "case_b": "L7-T9-908601",
+          "core_length": 7,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L7-T7-397320",
+          "case_b": "L7-T9-908601",
+          "core_length": 7,
+          "anchor_distance": 9
+        },
+        {
+          "case_a": "L7-T5-1622349",
+          "case_b": "L7-T9-908601",
+          "core_length": 7,
+          "anchor_distance": 9
+        },
+        {
+          "case_a": "L7-T5-1627739",
+          "case_b": "L7-T9-908601",
+          "core_length": 7,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L7-T8-257208",
+          "case_b": "L7-T9-908601",
+          "core_length": 7,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L7-T8-962970",
+          "case_b": "L7-T9-908601",
+          "core_length": 7,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L7-T9-657592",
+          "case_b": "L7-T9-908601",
+          "core_length": 7,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L8-T7-1120702",
+          "case_b": "L8-T7-1581973",
+          "core_length": 8,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L8-T7-1120702",
+          "case_b": "L8-T8-1788713",
+          "core_length": 8,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L8-T7-1581973",
+          "case_b": "L8-T8-1788713",
+          "core_length": 8,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L8-T7-1120702",
+          "case_b": "L8-T8-1141137",
+          "core_length": 8,
+          "anchor_distance": 5
+        },
+        {
+          "case_a": "L8-T7-1581973",
+          "case_b": "L8-T8-1141137",
+          "core_length": 8,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L8-T8-1788713",
+          "case_b": "L8-T8-1141137",
+          "core_length": 8,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L8-T7-1120702",
+          "case_b": "L8-T6-1428994",
+          "core_length": 8,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L8-T7-1581973",
+          "case_b": "L8-T6-1428994",
+          "core_length": 8,
+          "anchor_distance": 6
+        },
+        {
+          "case_a": "L8-T8-1788713",
+          "case_b": "L8-T6-1428994",
+          "core_length": 8,
+          "anchor_distance": 6
+        },
+        {
+          "case_a": "L8-T8-1141137",
+          "case_b": "L8-T6-1428994",
+          "core_length": 8,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L8-T7-1120702",
+          "case_b": "L8-T6-676707",
+          "core_length": 8,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L8-T7-1581973",
+          "case_b": "L8-T6-676707",
+          "core_length": 8,
+          "anchor_distance": 6
+        },
+        {
+          "case_a": "L8-T8-1788713",
+          "case_b": "L8-T6-676707",
+          "core_length": 8,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L8-T8-1141137",
+          "case_b": "L8-T6-676707",
+          "core_length": 8,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L8-T6-1428994",
+          "case_b": "L8-T6-676707",
+          "core_length": 8,
+          "anchor_distance": 5
+        },
+        {
+          "case_a": "L8-T7-1120702",
+          "case_b": "L8-T9-1651493",
+          "core_length": 8,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L8-T7-1581973",
+          "case_b": "L8-T9-1651493",
+          "core_length": 8,
+          "anchor_distance": 9
+        },
+        {
+          "case_a": "L8-T8-1788713",
+          "case_b": "L8-T9-1651493",
+          "core_length": 8,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L8-T8-1141137",
+          "case_b": "L8-T9-1651493",
+          "core_length": 8,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L8-T6-1428994",
+          "case_b": "L8-T9-1651493",
+          "core_length": 8,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L8-T6-676707",
+          "case_b": "L8-T9-1651493",
+          "core_length": 8,
+          "anchor_distance": 9
+        },
+        {
+          "case_a": "L8-T7-1120702",
+          "case_b": "L8-T9-1870342",
+          "core_length": 8,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L8-T7-1581973",
+          "case_b": "L8-T9-1870342",
+          "core_length": 8,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L8-T8-1788713",
+          "case_b": "L8-T9-1870342",
+          "core_length": 8,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L8-T8-1141137",
+          "case_b": "L8-T9-1870342",
+          "core_length": 8,
+          "anchor_distance": 9
+        },
+        {
+          "case_a": "L8-T6-1428994",
+          "case_b": "L8-T9-1870342",
+          "core_length": 8,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L8-T6-676707",
+          "case_b": "L8-T9-1870342",
+          "core_length": 8,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L8-T9-1651493",
+          "case_b": "L8-T9-1870342",
+          "core_length": 8,
+          "anchor_distance": 9
+        },
+        {
+          "case_a": "L8-T7-1120702",
+          "case_b": "L8-T10-732685",
+          "core_length": 8,
+          "anchor_distance": 9
+        },
+        {
+          "case_a": "L8-T7-1581973",
+          "case_b": "L8-T10-732685",
+          "core_length": 8,
+          "anchor_distance": 10
+        },
+        {
+          "case_a": "L8-T8-1788713",
+          "case_b": "L8-T10-732685",
+          "core_length": 8,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L8-T8-1141137",
+          "case_b": "L8-T10-732685",
+          "core_length": 8,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L8-T6-1428994",
+          "case_b": "L8-T10-732685",
+          "core_length": 8,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L8-T6-676707",
+          "case_b": "L8-T10-732685",
+          "core_length": 8,
+          "anchor_distance": 9
+        },
+        {
+          "case_a": "L8-T9-1651493",
+          "case_b": "L8-T10-732685",
+          "core_length": 8,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L8-T9-1870342",
+          "case_b": "L8-T10-732685",
+          "core_length": 8,
+          "anchor_distance": 9
+        },
+        {
+          "case_a": "L8-T7-1120702",
+          "case_b": "L8-T10-2138994",
+          "core_length": 8,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L8-T7-1581973",
+          "case_b": "L8-T10-2138994",
+          "core_length": 8,
+          "anchor_distance": 9
+        },
+        {
+          "case_a": "L8-T8-1788713",
+          "case_b": "L8-T10-2138994",
+          "core_length": 8,
+          "anchor_distance": 9
+        },
+        {
+          "case_a": "L8-T8-1141137",
+          "case_b": "L8-T10-2138994",
+          "core_length": 8,
+          "anchor_distance": 9
+        },
+        {
+          "case_a": "L8-T6-1428994",
+          "case_b": "L8-T10-2138994",
+          "core_length": 8,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L8-T6-676707",
+          "case_b": "L8-T10-2138994",
+          "core_length": 8,
+          "anchor_distance": 9
+        },
+        {
+          "case_a": "L8-T9-1651493",
+          "case_b": "L8-T10-2138994",
+          "core_length": 8,
+          "anchor_distance": 9
+        },
+        {
+          "case_a": "L8-T9-1870342",
+          "case_b": "L8-T10-2138994",
+          "core_length": 8,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L8-T10-732685",
+          "case_b": "L8-T10-2138994",
+          "core_length": 8,
+          "anchor_distance": 9
+        }
+      ],
+      "distinct_survivor_lower_bound": 1303148,
+      "summed_cohort_survivors": 1324524
+    },
+    {
+      "cohort": "triangle_unclosed_anchors_only",
+      "cohort_anchors": 12,
+      "selected_anchors": 11,
+      "independent_pair_distances": [
+        {
+          "case_a": "L7-T6-323160",
+          "case_b": "L7-T7-1660491",
+          "core_length": 7,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L7-T6-323160",
+          "case_b": "L7-T7-397320",
+          "core_length": 7,
+          "anchor_distance": 6
+        },
+        {
+          "case_a": "L7-T7-1660491",
+          "case_b": "L7-T7-397320",
+          "core_length": 7,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L7-T6-323160",
+          "case_b": "L7-T5-1622349",
+          "core_length": 7,
+          "anchor_distance": 6
+        },
+        {
+          "case_a": "L7-T7-1660491",
+          "case_b": "L7-T5-1622349",
+          "core_length": 7,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L7-T7-397320",
+          "case_b": "L7-T5-1622349",
+          "core_length": 7,
+          "anchor_distance": 6
+        },
+        {
+          "case_a": "L7-T6-323160",
+          "case_b": "L7-T5-1627739",
+          "core_length": 7,
+          "anchor_distance": 5
+        },
+        {
+          "case_a": "L7-T7-1660491",
+          "case_b": "L7-T5-1627739",
+          "core_length": 7,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L7-T7-397320",
+          "case_b": "L7-T5-1627739",
+          "core_length": 7,
+          "anchor_distance": 6
+        },
+        {
+          "case_a": "L7-T5-1622349",
+          "case_b": "L7-T5-1627739",
+          "core_length": 7,
+          "anchor_distance": 5
+        },
+        {
+          "case_a": "L8-T7-1120702",
+          "case_b": "L8-T7-1581973",
+          "core_length": 8,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L8-T7-1120702",
+          "case_b": "L8-T8-1788713",
+          "core_length": 8,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L8-T7-1581973",
+          "case_b": "L8-T8-1788713",
+          "core_length": 8,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L8-T7-1120702",
+          "case_b": "L8-T8-1141137",
+          "core_length": 8,
+          "anchor_distance": 5
+        },
+        {
+          "case_a": "L8-T7-1581973",
+          "case_b": "L8-T8-1141137",
+          "core_length": 8,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L8-T8-1788713",
+          "case_b": "L8-T8-1141137",
+          "core_length": 8,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L8-T7-1120702",
+          "case_b": "L8-T6-1428994",
+          "core_length": 8,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L8-T7-1581973",
+          "case_b": "L8-T6-1428994",
+          "core_length": 8,
+          "anchor_distance": 6
+        },
+        {
+          "case_a": "L8-T8-1788713",
+          "case_b": "L8-T6-1428994",
+          "core_length": 8,
+          "anchor_distance": 6
+        },
+        {
+          "case_a": "L8-T8-1141137",
+          "case_b": "L8-T6-1428994",
+          "core_length": 8,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L8-T7-1120702",
+          "case_b": "L8-T6-676707",
+          "core_length": 8,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L8-T7-1581973",
+          "case_b": "L8-T6-676707",
+          "core_length": 8,
+          "anchor_distance": 6
+        },
+        {
+          "case_a": "L8-T8-1788713",
+          "case_b": "L8-T6-676707",
+          "core_length": 8,
+          "anchor_distance": 7
+        },
+        {
+          "case_a": "L8-T8-1141137",
+          "case_b": "L8-T6-676707",
+          "core_length": 8,
+          "anchor_distance": 8
+        },
+        {
+          "case_a": "L8-T6-1428994",
+          "case_b": "L8-T6-676707",
+          "core_length": 8,
+          "anchor_distance": 5
+        }
+      ],
+      "distinct_survivor_lower_bound": 1289467,
+      "summed_cohort_survivors": 1310843
+    }
+  ],
+  "proof": "Every two selected same-length anchors are more than four unit unrestricted Damerau edits apart. A common radius-two candidate would contradict the triangle inequality. Final filters preserve disjointness. Across lengths, cores differ in length; canonical length-seven raw representatives end in s and eligible length-eight representatives do not, so raw representatives cannot collide.",
+  "scope": "The1289467 figure is a rigorous lower bound on distinct filtered candidates within the twelve benchmark balls not closed by the separate triangle bounds. It is not a global coverage bound, a number of necessary future score computations, a whole-catalog size estimate, or a runtime projection. It depends on validated complete per-ball counts; four of20 counts were independently rerun in the production audit, with all20 metadata/completion records checked. The greedy packing need not be largest. No generation, global scoring, or search/cache mutation was performed."
+}
