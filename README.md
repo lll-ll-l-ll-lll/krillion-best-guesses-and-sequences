@@ -1,4 +1,4 @@
-# Krillion: best word and string
+# Krillion: best guess and sequences
 
 This repository attempts to predict the best single guess and sequences in order to find "deep-cut" answers through its "autocorrect" feature in the game Krillion (krillion.io). For example, if you guessed "jame", it would autocorrect to "James". Krillion has a number of rules that affect autocorrect that are factored into this. The goal of this project was to find the best sequence of guesses that would yield a deep-cut answer for any given prompt. 
 
