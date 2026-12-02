@@ -2,6 +2,8 @@
 
 This repository attempts to predict the best string and string sequence guesses in order to find "deep-cut" answers through its "autocorrect" feature in the game Krillion (krillion.io). For example, if you guessed "jame", it would autocorrect to "James". Krillion has a number of rules that affect autocorrect that are factored into this. The goal of this project was to find the best sequence of guesses that would yield a deep-cut answer for any given prompt. 
 
+Please note that the actual answer database files are not in this repository because they are too large. A link is at the bottom.
+
 This repository contains the compact answer index, evaluated guesses, best-found results, validation evidence, and tools for scoring guesses and optimizing sequences. The objective is exact coverage of the available historical dataset: a prompt counts once when at least one Deep-cut answer can match. This is independent research, not an official Krillion project or a recovered implementation of its server.
 
 ## Current results
